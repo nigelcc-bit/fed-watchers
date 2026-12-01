@@ -1,0 +1,28 @@
+test_id,hypothesis,statistic,n,p_or_posterior,bh_p,family,timestamp
+H5_b,H5,"slope of r_SPX (%) on d2y (bp), OLS-HAC",262,0.45566546870134195,0.6834982030520129,H5-H8,2026-12-01T07:39:18Z
+H5_c,H5,Hike dummy coefficient,262,0.7927116592126798,0.7927116592126798,H5-H8,2026-12-01T07:39:18Z
+H5_d,H5,Hike x d2y interaction,262,0.28033097846652066,0.5606619569330413,H5-H8,2026-12-01T07:39:18Z
+H5_tail,H5,tail-audit b: OLS -0.0164 vs t -0.0339; nu 2.9,262,WEAK,,,2026-12-01T07:39:18Z
+H6_diff,H6,"bR - bB (real minus breakeven slope), Wald HAC",190,0.012478822231939857,0.07487293339163914,H5-H8,2026-12-01T07:39:19Z
+H6_tail,H6,tail-audit diff: OLS -0.0829 vs t -0.0670,190,HOLDS,,,2026-12-01T07:39:19Z
+H7_first_run_superseded,H7,"first H7 run used the pack's sparse fwd_12m_eps (0% filled 2018-2023): momentum 0 for 12 of 17 events, one false +99% jump; invalid, superseded by rebuilt series",17,"superseded (was INCONCLUSIVE, groups 2/15)",,,2026-12-01T07:39:19Z
+H7_above_mom,H7,"P(63d up) above vs below median (FactSet earnings momentum, expanding median): 8/10 vs 5/7",17,P(above>below) 0.664 -> INCONCLUSIVE (effective N < 8 in a group),,,2026-12-01T07:39:22Z
+H7_above_gb,H7,"P(63d up) above vs below median (guidance_breadth, expanding median): 10/14 vs 3/3",17,P(above>below) 0.256 -> INCONCLUSIVE (effective N < 8 in a group),,,2026-12-01T07:39:22Z
+H7_above_mom_fullsample_median,H7,"P(63d up) above vs below median (momentum, full-sample median (look-ahead)): 8/10 vs 5/7",17,P(above>below) 0.665 -> INCONCLUSIVE (effective N < 8 in a group),,,2026-12-01T07:39:22Z
+H8_HY,H8,"slope of dhy_20 (bp over (t,t+20]) on d2y (bp), OLS-HAC",238,0.1202111273399256,0.3606333820197768,H5-H8,2026-12-01T07:39:28Z
+H8_HY_tail,H8,tail-audit: OLS 1.6176 vs t 0.8617,238,WEAK,,,2026-12-01T07:39:28Z
+H8_CCCBB,H8,"slope of dcccbb_20 (bp over (t,t+20]) on d2y (bp), OLS-HAC",237,0.5727514776889484,0.6873017732267381,H5-H8,2026-12-01T07:39:34Z
+H8_CCCBB_tail,H8,tail-audit: OLS 0.8250 vs t -0.1480,237,KILLED,,,2026-12-01T07:39:34Z
+H8_beta,H8,"credit-to-equity beta, FOMC-day dHY (bp) per 1% S&P: OLS -1.42 vs t -0.85",238,WEAK,,,2026-12-01T07:39:39Z
+S4_Unemployment_Rate,S4,"d2y per 1-sigma surprise, current 36m: -6.79bp (prior -4.14); WEAK",35,0.6943691084324033,0.9812421681212898,S4,2026-12-01T07:40:52Z
+S4_Nonfarm_Payrolls,S4,"d2y per 1-sigma surprise, current 36m: +4.98bp (prior +14.93); KILLED",35,0.06953722681396868,0.31291752066285905,S4,2026-12-01T07:40:52Z
+S4_Core_CPI_MoM,S4,"d2y per 1-sigma surprise, current 36m: +4.37bp (prior +3.09); WEAK",34,0.6106724494650986,0.9812421681212898,S4,2026-12-01T07:40:52Z
+S4_CPI_MoM,S4,"d2y per 1-sigma surprise, current 36m: +4.29bp (prior +3.21); WEAK",34,0.6903385490733187,0.9812421681212898,S4,2026-12-01T07:40:52Z
+S4_ISM_Manufacturing_PMI,S4,"d2y per 1-sigma surprise, current 36m: +3.33bp (prior +2.09); WEAK",36,0.543567053808502,0.9812421681212898,S4,2026-12-01T07:40:52Z
+S4_ISM_Services_PMI,S4,"d2y per 1-sigma surprise, current 36m: +3.18bp (prior +3.12); WEAK",36,0.98124216812129,0.9812421681212898,S4,2026-12-01T07:40:52Z
+S4_JOLTS_Job_Openings,S4,"d2y per 1-sigma surprise, current 36m: +3.14bp (prior +0.56); HOLDS",35,0.018656833066994283,0.16791149760294855,S4,2026-12-01T07:40:52Z
+S4_CPI_YoY,S4,"d2y per 1-sigma surprise, current 36m: +3.11bp (prior +2.91); WEAK",34,0.9312433405783416,0.9812421681212898,S4,2026-12-01T07:40:52Z
+S4_Core_CPI_YoY,S4,"d2y per 1-sigma surprise, current 36m: +2.80bp (prior +2.87); KILLED",34,0.9766632288954722,0.9812421681212898,S4,2026-12-01T07:40:52Z
+S4_joint_NFP+Unemployment,S4,joint same-day fit: Nonfarm_Payrolls +3.99bp; Unemployment_Rate -5.92bp,35,descriptive,,,2026-12-01T07:40:52Z
+S4_joint_CPI MoM+Core CPI MoM,S4,joint same-day fit: CPI_MoM +2.13bp; Core_CPI_MoM +2.88bp,34,descriptive,,,2026-12-01T07:40:52Z
+S4_beta_2y10y,S4,"2y-10y beta, 2026 daily: 0.74",226,descriptive,,,2026-12-01T07:40:52Z
