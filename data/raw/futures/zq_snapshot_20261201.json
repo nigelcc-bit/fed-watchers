@@ -1,0 +1,96 @@
+{
+ "source": "Interactive Brokers MCP get_price_snapshot, CBOT 30-Day Fed Funds (ZQ), delayed quotes",
+ "pulled": "2026-12-01",
+ "rows": [
+  {
+   "conid": "535970161",
+   "exchange": "CBOT",
+   "contract_month": "202612",
+   "bid": 95.93,
+   "ask": 95.9325,
+   "mid": 95.93125,
+   "ts_utc": "2026-12-01T06:59:12Z",
+   "status": "DELAYED"
+  },
+  {
+   "conid": "542225066",
+   "exchange": "CBOT",
+   "contract_month": "202701",
+   "bid": 95.83,
+   "ask": 95.835,
+   "mid": 95.8325,
+   "ts_utc": "2026-12-01T05:14:06Z",
+   "status": "DELAYED"
+  },
+  {
+   "conid": "547336122",
+   "exchange": "CBOT",
+   "contract_month": "202702",
+   "bid": 95.685,
+   "ask": 95.69,
+   "mid": 95.6875,
+   "ts_utc": "2026-12-01T07:15:55Z",
+   "status": "DELAYED"
+  },
+  {
+   "conid": "553809378",
+   "exchange": "CBOT",
+   "contract_month": "202703",
+   "bid": 95.605,
+   "ask": 95.61,
+   "mid": 95.6075,
+   "ts_utc": "2026-12-01T07:19:58Z",
+   "status": "DELAYED"
+  },
+  {
+   "conid": "559306114",
+   "exchange": "CBOT",
+   "contract_month": "202704",
+   "bid": 95.51,
+   "ask": 95.515,
+   "mid": 95.5125,
+   "ts_utc": "2026-12-01T07:11:32Z",
+   "status": "DELAYED"
+  },
+  {
+   "conid": "564976869",
+   "exchange": "CBOT",
+   "contract_month": "202705",
+   "bid": 95.44,
+   "ask": 95.445,
+   "mid": 95.4425,
+   "ts_utc": "2026-12-01T07:19:33Z",
+   "status": "DELAYED"
+  },
+  {
+   "conid": "570640401",
+   "exchange": "CBOT",
+   "contract_month": "202706",
+   "bid": 95.375,
+   "ask": 95.38,
+   "mid": 95.3775,
+   "ts_utc": "2026-12-01T07:15:24Z",
+   "status": "DELAYED"
+  },
+  {
+   "conid": "576721296",
+   "exchange": "CBOT",
+   "contract_month": "202707",
+   "bid": 95.35,
+   "ask": 95.355,
+   "mid": 95.35249999999999,
+   "ts_utc": "2026-12-01T07:19:33Z",
+   "status": "DELAYED"
+  },
+  {
+   "conid": "605997126",
+   "exchange": "CBOT",
+   "contract_month": "202712",
+   "bid": 95.395,
+   "ask": 95.405,
+   "mid": 95.4,
+   "ts_utc": "2026-12-01T04:15:42Z",
+   "status": "DELAYED"
+  }
+ ]
+}

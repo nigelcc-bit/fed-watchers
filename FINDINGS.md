@@ -1,5 +1,5 @@
 # Findings: fed-watchers
-Last updated: 2026-11-27
+Last updated: 2026-12-01
 
 ## domestic/quantitative/2026-11-peak-hawk-or-2018
 Status: complete | Run: 2026-11-25 | Source: domestic/quantitative/2026-11-peak-hawk-or-2018/RESULT.md
@@ -169,3 +169,102 @@ Status: complete | Run: 2026-11-25 | Source: domestic/qualitative/2026-11-25-pea
 
 ## quick-lookups/2026-11-27-token-pricing
 Moved to https://github.com/nigelcc-bit/useless-data/tree/main/quick-lookups/2026-11-27-token-pricing
+
+## domestic/quantitative/2026-12-hike-and-equities
+Status: interim | Run: 2026-12-01 | Source: domestic/quantitative/2026-12-hike-and-equities/RESULT.md
+```yaml
+- id: fw-2026-12-hike-and-equities-h5-surprise-not-hike
+  study: domestic/quantitative/2026-12-hike-and-equities
+  type: quant
+  region: US
+  topic: fed-policy
+  hypothesis: "On Fed decision days, stocks react to the surprise in the expected rate path, and the rate hike itself adds nothing."
+  verdict: weak
+  finding: "Partly: the hike itself adds nothing, and rate-path surprises hurt stocks only modestly, about 0.16% to 0.34% per 10bp, a link that is fragile in fat-tailed data."
+  key_stats:
+    - "about 0.16% lower stocks per 10bp of surprise"
+    - "hike effect about 0.05%, not significant"
+  confidence: "55%"
+  numbers: ["-0.16%", "-0.34%", "+10bp", "-0.05%"]
+  source_file: domestic/quantitative/2026-12-hike-and-equities/RESULT.md
+  run_date: 2026-12-01
+  valid_until: null
+  owner: fx-115
+  links_to: [fw-2026-12-hike-and-equities-h6-real-vs-breakeven]
+  people: []
+- id: fw-2026-12-hike-and-equities-h6-real-vs-breakeven
+  study: domestic/quantitative/2026-12-hike-and-equities
+  type: quant
+  region: US
+  topic: rates
+  hypothesis: "Stocks fall more on Fed days when a rise in the 10-year yield comes from real yields rather than from inflation expectations."
+  verdict: supported
+  finding: "Yes: a 10bp real-yield rise has gone with about 0.19% lower stocks, while a 10bp rise in inflation expectations has gone with about 0.64% higher stocks."
+  key_stats:
+    - "real yields up 10bp: stocks about 0.19% lower"
+    - "inflation expectations up 10bp: stocks about 0.64% higher"
+  confidence: "65%"
+  numbers: ["-0.19%", "+0.64%", "+10bp"]
+  source_file: domestic/quantitative/2026-12-hike-and-equities/RESULT.md
+  run_date: 2026-12-01
+  valid_until: null
+  owner: fx-115
+  links_to: [fw-2026-12-hike-and-equities-h5-surprise-not-hike]
+  people: []
+- id: fw-2026-12-hike-and-equities-h7-earnings-offset
+  study: domestic/quantitative/2026-12-hike-and-equities
+  type: quant
+  region: US
+  topic: equities
+  hypothesis: "After hawkish Fed surprises, stocks do better over the next quarter when earnings forecasts are rising faster."
+  verdict: inconclusive
+  finding: "Too few cases to test: there were 17 hawkish surprises since 2014, and stocks rose over the next quarter in most of them either way."
+  key_stats:
+    - "stocks up after 8 of 10 strong-earnings cases"
+    - "stocks up after 5 of 7 weaker-earnings cases"
+  confidence: "50%"
+  numbers: ["17 events 2014-03-19 to 2026-06-17", "8/10", "5/7"]
+  source_file: domestic/quantitative/2026-12-hike-and-equities/RESULT.md
+  run_date: 2026-12-01
+  valid_until: 2027-02-05
+  owner: fx-115
+  links_to: [fw-2026-11-peak-hawk-or-2018-h3-2018-analogy]
+  people: []
+- id: fw-2026-12-hike-and-equities-h8-credit
+  study: domestic/quantitative/2026-12-hike-and-equities
+  type: quant
+  region: US
+  topic: credit
+  hypothesis: "Hawkish Fed surprises widen high-yield credit spreads over the following month."
+  verdict: weak
+  finding: "Weakly: a 10bp hawkish surprise has gone with about 9bp to 16bp wider junk-bond spreads, but the link is clear only in fat-tailed fits driven by crisis years."
+  key_stats:
+    - "junk spreads about 9bp to 16bp wider per 10bp surprise"
+  confidence: "55%"
+  numbers: ["+9bp to +16bp", "+10bp"]
+  source_file: domestic/quantitative/2026-12-hike-and-equities/RESULT.md
+  run_date: 2026-12-01
+  valid_until: null
+  owner: fx-115
+  links_to: [fw-2026-12-hike-and-equities-h5-surprise-not-hike]
+  people: []
+- id: fw-2026-12-hike-and-equities-payrolls-matter-more
+  study: domestic/quantitative/2026-12-hike-and-equities
+  type: quant
+  region: US
+  topic: rates
+  hypothesis: "Payroll surprises move two-year Treasury yields more now than in the prior three years."
+  verdict: killed
+  finding: "No: the unemployment rate now moves two-year yields most, about 6.8bp per typical surprise, while payrolls move them about a third as much as before."
+  key_stats:
+    - "unemployment rate: 6.8bp per typical surprise"
+    - "payrolls: 5.0 basis points per typical surprise, down from 14.9"
+  confidence: null
+  numbers: ["-6.8bp", "+5.0", "+14.9"]
+  source_file: domestic/quantitative/2026-12-hike-and-equities/RESULT.md
+  run_date: 2026-12-01
+  valid_until: 2026-12-04
+  owner: fx-115
+  links_to: [fw-2026-12-hike-and-equities-h5-surprise-not-hike]
+  people: []
+```
