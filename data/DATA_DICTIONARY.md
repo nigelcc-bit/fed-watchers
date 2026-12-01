@@ -45,3 +45,10 @@
 | processed/peakhawk_h3_events.parquet | derived | H3 events with outcomes O1-O3 (C) | derived | per event | mixed | 2026-11-25 |
 | processed/peakhawk_h3_cards.parquet | derived | H3 beta-binomial cards (C) | derived | n/a | prob | 2026-11-25 |
 | processed/peakhawk_h4_panel.parquet | derived | H4 symptom panel readings (D) | derived | snapshot | mixed | 2026-11-25 |
+| raw/fred/DTB3.csv | DTB3 | 3-month Treasury bill, secondary market | FRED | daily | % | 2026-12-01 |
+| raw/futures/zq_snapshot_20261201.json | ZQ Dec26-Dec27 | CBOT 30-day fed funds futures snapshot (bid/ask, delayed), 07:20 UTC | Interactive Brokers MCP | snapshot | price | 2026-12-01 |
+| raw/fomc_calendar/fomc_meetings_1994_2026.csv | FOMC meetings | Decision dates 1994-2026 with scheduled flag (conference calls, unscheduled, 2003-09-15 special session flagged) | federalreserve.gov fomchistorical/fomccalendars pages | per meeting | date | 2026-12-01 |
+| raw/factset_consensus_ice_crwv/ (gitignored) | FactSet Earnings Insight weekly; Investing.com consensus vs actual; ICE BofA OAS 1996+; BAA10Y 1986+; CRWV press points | User data pack built 1 Dec 2026; see its README (caveats binding) | FactSet, Investing.com, ICE BofA via FRED/Wayback, press | weekly / per release / daily | mixed | 2026-12-01 |
+| processed/hikeeq_fomc_event_panel.parquet | derived | Scheduled FOMC decision days 1994-2026: S&P log return, d2y, d10y, dDFII10, dT10YIE (bp), hike/cut flags | derived (FRED, Yahoo, Fed calendar) | per meeting | %, bp | 2026-12-01 |
+| processed/hikeeq_data_surprise_map.parquet | derived | 2y response per 1-sigma surprise by release, current vs prior 36 months | derived (pack consensus, FRED DGS2) | per release | bp | 2026-12-01 |
+| processed/hikeeq_factset_fwd_eps_rebuilt.parquet | derived | FactSet forward 12m EPS rebuilt as previous-session S&P close / parsed forward P/E, with the pack value alongside | derived (pack, Yahoo) | weekly | index pts | 2026-12-01 |
