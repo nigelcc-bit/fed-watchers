@@ -1,0 +1,17 @@
+{
+ "date": "2026-12-04",
+ "z_nfp": -1.342,
+ "z_ur": -0.961,
+ "sum_of_per_indicator_predictions_bp": 2.43,
+ "note_sum": "each per-indicator prediction includes its own intercept, so the sum counts an intercept twice",
+ "joint_fit": {
+  "n": 35,
+  "intercept": 0.860698972940814,
+  "b_nfp": 3.991094307515927,
+  "b_ur": -5.922747293338335
+ },
+ "joint_prediction_bp": 1.2,
+ "joint_prediction_ex_intercept_bp": 0.34,
+ "actual_d2y_bp": null,
+ "actual_note": "DGS2 not yet published; rerun to fill"
+}
