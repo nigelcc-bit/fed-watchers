@@ -133,6 +133,33 @@ Data: 238 scheduled FOMC days 1997-02-05 to 2026-10-28, ICE BofA OAS rebuilt (pa
 
 Actuals are appended to `outputs/surprise_log.csv` after each release with `run/append_release.py`. **None has been appended yet.**
 
+## Release log (added 6 Dec 2026)
+
+Appended with `run/append_release.py` to `outputs/surprise_log.csv`.
+- **Units checked against the pack:** payrolls and JOLTS are in jobs (for example "92.00K" is stored as 92000), the unemployment rate in percent, and ISM in index points.
+- **z scaling:** z = surprise / SD of the trailing 36 surprises, as in the pack.
+- **Predictions** use the current-window fits.
+
+| Release (4 Dec 2026, 08:30 ET) | Actual | Consensus | z | Predicted 2y move | Actual 2y move |
+|---|---|---|---|---|---|
+| Nonfarm payrolls (Nov) | **-6,000** | 92,000 | **-1.34** | **-5.6bp** | pending (DGS2 not yet published) |
+| Unemployment rate (Nov) | **4.0%** | 4.1% | **-0.96** | **+8.0bp** | pending (DGS2 not yet published) |
+
+Source for both actuals: provided by the user as verified (BLS via CNBC, Fox and Stock Analysis). They were not independently fetched in this session.
+
+**Same-day comparison** (`run/joint_check.py`, `outputs/joint_check_2026-12-04.json`)
+- **Payrolls and unemployment came out together,** so there is one 2y move for both.
+- **Sum of the two per-indicator predictions:** **+2.4bp**. Each includes its own intercept, so the sum counts an intercept twice.
+- **Joint fit** (unemployment -5.9bp, payrolls +4.0bp per 1-sigma; intercept +0.9bp; n = 35): predicts **+1.2bp**, or +0.3bp without the intercept. The dovish payrolls miss and the hawkish drop in unemployment roughly cancel.
+- **Actual 4 Dec DGS2 change:** pending. FRED has DGS2 only through 3 Dec (4.86%). Rerun `run/joint_check.py` and `run/append_release.py` to fill it.
+- **Not in the model:** the revisions (-78k to September plus October) and wages (+3.0% y/y), both as provided by the user. A model that only sees the headline surprises cannot pick these up, so the actual move may differ from both predictions for these reasons.
+
+**Not appended: JOLTS (Oct), ISM manufacturing (Nov), ISM services (Nov).** None could be confirmed from a primary source in this session:
+- **BLS:** the October JOLTS release returned HTTP 403 to this environment.
+- **ISM:** the report pages redirect to a member login.
+
+Secondary reports put the figures at 7.739M, 55.4 and 55.8. They are recorded here as **unconfirmed** and are not in the log.
+
 ## 9 Dec priced path and read-out
 
 **Priced path,** ZQ mid quotes, delayed, 1 Dec 2026 07:20 UTC (before this week's data); EFFR 3.88:
