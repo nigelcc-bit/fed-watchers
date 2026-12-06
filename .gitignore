@@ -24,3 +24,6 @@ Thumbs.db
 # user data pack (FactSet/consensus/ICE/CRWV): raw stays local
 data/raw/factset_consensus_ice_crwv/
 data/raw/fomc_calendar/*.htm
+
+# user data pack (payroll revisions Q5): raw stays local
+data/raw/payroll_revisions_q5/
