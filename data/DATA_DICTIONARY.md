@@ -52,3 +52,15 @@
 | processed/hikeeq_fomc_event_panel.parquet | derived | Scheduled FOMC decision days 1994-2026: S&P log return, d2y, d10y, dDFII10, dT10YIE (bp), hike/cut flags | derived (FRED, Yahoo, Fed calendar) | per meeting | %, bp | 2026-12-01 |
 | processed/hikeeq_data_surprise_map.parquet | derived | 2y response per 1-sigma surprise by release, current vs prior 36 months | derived (pack consensus, FRED DGS2) | per release | bp | 2026-12-01 |
 | processed/hikeeq_factset_fwd_eps_rebuilt.parquet | derived | FactSet forward 12m EPS rebuilt as previous-session S&P close / parsed forward P/E, with the pack value alongside | derived (pack, Yahoo) | weekly | index pts | 2026-12-01 |
+| raw/fred/CE16OV.csv | CE16OV | Household-survey employment level, SA (thousands) | FRED (BLS CPS) | monthly | thousands | 2026-12-06 |
+| raw/fred/CLF16OV.csv | CLF16OV | Civilian labour force level, SA (thousands) | FRED (BLS CPS) | monthly | thousands | 2026-12-06 |
+| raw/fred/CIVPART.csv | CIVPART | Labour force participation rate, SA | FRED (BLS CPS) | monthly | % | 2026-12-06 |
+| raw/fred/UNEMPLOY.csv | UNEMPLOY | Unemployment level, SA (thousands) | FRED (BLS CPS) | monthly | thousands | 2026-12-06 |
+| raw/fred/CES0500000003.csv | CES0500000003 | Average hourly earnings, total private, SA (2006+) | FRED (BLS CES) | monthly | $/hour | 2026-12-06 |
+| raw/fred/PAYEMS.csv | PAYEMS | Total nonfarm payrolls, SA, latest vintage (not first or 3rd estimate) | FRED (BLS CES) | monthly | thousands | 2026-12-06 |
+| raw/fred/USREC.csv | USREC | NBER recession indicator (1 = recession month) | FRED (NBER) | monthly | 0/1 | 2026-12-06 |
+| raw/fred/LNS17900000.csv | LNS17900000 | Labour force flows: unemployed to not in labour force, SA (1990+) | FRED (BLS CPS) | monthly | thousands | 2026-12-06 |
+| raw/fred/LNS17100000.csv | LNS17100000 | Labour force flows: unemployed to employed, SA (1990+) | FRED (BLS CPS) | monthly | thousands | 2026-12-06 |
+| raw/fred/LNS17400000.csv | LNS17400000 | Labour force flows: employed to unemployed, SA (1990+) | FRED (BLS CPS) | monthly | thousands | 2026-12-06 |
+| raw/payroll_revisions_q5/ (gitignored) | CES revisions, birth-death, collection rates, Philly RTDSM vintages, Dallas Fed breakeven, benchmark article | User data pack for the first-print payrolls study; see its README (caveats binding). Not yet received as of 2026-12-06 | BLS, Philadelphia Fed, Dallas Fed | monthly / per vintage | mixed | pending |
+| processed/fpp_fred_monthly.parquet | derived | Monthly FRED labour panel for the first-print payrolls study (P5-P7) | derived (FRED) | monthly | mixed | 2026-12-06 |
