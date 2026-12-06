@@ -268,3 +268,65 @@ Status: interim | Run: 2026-12-01 | Source: domestic/quantitative/2026-12-hike-a
   links_to: [fw-2026-12-hike-and-equities-h5-surprise-not-hike]
   people: []
 ```
+
+## domestic/quantitative/2026-12-first-print-payrolls
+Status: interim | Run: 2026-12-06 | Source: domestic/quantitative/2026-12-first-print-payrolls/RESULT.md
+```yaml
+- id: fw-2026-12-first-print-payrolls-p5-market-fade
+  study: domestic/quantitative/2026-12-first-print-payrolls
+  type: quant
+  region: US
+  topic: labour
+  hypothesis: "The 2y yield's response to a payroll surprise fades by t+3 more than its response to an unemployment surprise."
+  verdict: weak
+  finding: "Barely: the payroll effect keeps 0.86 of its release-day size by t+3 vs 1.17 for unemployment, not significant; since 2023 it grows to 1.41."
+  key_stats:
+    - "fade ratio 0.86 payrolls vs 1.17 unemployment"
+    - "chance the payroll effect fades less than unemployment: 0.19"
+  confidence: "55%"
+  numbers: ["0.86", "1.17", "1.41", "0.19", "2023", "3"]
+  source_file: domestic/quantitative/2026-12-first-print-payrolls/RESULT.md
+  run_date: 2026-12-06
+  valid_until: 2027-01-08
+  owner: fx-115
+  links_to: [fw-2026-12-first-print-payrolls-p6-breakeven]
+  people: []
+- id: fw-2026-12-first-print-payrolls-p6-breakeven
+  study: domestic/quantitative/2026-12-first-print-payrolls
+  type: quant
+  region: US
+  topic: labour
+  hypothesis: "The payroll pace that holds unemployment flat is near zero, as the Dallas Fed estimates."
+  verdict: inconclusive
+  finding: "Cannot tell: a 24-month fit gives about -23k a month, close to the Dallas Fed, but the 90% range runs from -265k to +196k."
+  key_stats:
+    - "breakeven -23k, 90% range -265k to +196k"
+    - "link between payrolls and unemployment not significant, p 0.29"
+  confidence: "60%"
+  numbers: ["-23k", "-265k", "+196k", "90%", "0.29", "24"]
+  source_file: domestic/quantitative/2026-12-first-print-payrolls/RESULT.md
+  run_date: 2026-12-06
+  valid_until: 2027-02-06
+  owner: fx-115
+  links_to: [fw-2026-12-first-print-payrolls-p5-market-fade]
+  people: []
+- id: fw-2026-12-first-print-payrolls-p7-exits
+  study: domestic/quantitative/2026-12-first-print-payrolls
+  type: quant
+  region: US
+  topic: labour
+  hypothesis: "Unemployment falls driven by people leaving the labour force reverse within 6 months more often than other falls."
+  verdict: weak
+  finding: "Not clearly: they reversed in 25% of 74 past cases vs 22% for other falls, and wage growth held up better afterwards."
+  key_stats:
+    - "reversal 25% vs 22%"
+    - "P(exit higher) 0.68"
+  confidence: "60%"
+  numbers: ["25%", "22%", "74", "0.68", "6"]
+  source_file: domestic/quantitative/2026-12-first-print-payrolls/RESULT.md
+  run_date: 2026-12-06
+  valid_until: 2027-01-08
+  owner: fx-115
+  links_to: []
+  people: []
+```

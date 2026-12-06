@@ -1,0 +1,277 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="576pt" height="324pt" viewBox="0 0 576 324" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-06T12:31:36.795454</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 324 
+L 576 324 
+L 576 0 
+L 0 0 
+z
+" style="fill: #fbf6ec"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 41.167109 282.077891 
+L 566.28 282.077891 
+L 566.28 34.0825 
+L 41.167109 34.0825 
+z
+" style="fill: #fbf6ec"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <path d="M 171.119289 282.077891 
+L 171.119289 34.0825 
+" clip-path="url(#p89c51cff5f)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.25; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_2">
+      <defs>
+       <path id="m4302111ff4" d="M 0 0 
+L 0 3.5 
+" style="stroke: #2b2b2b; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m4302111ff4" x="171.119289" y="282.077891" style="fill: #2b2b2b; stroke: #2b2b2b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #2b2b2b" x="171.119289" y="295.916484" transform="rotate(-0 171.119289 295.916484)">UNRATE back at or above its prior level 6m later</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_3">
+      <path d="M 436.32782 282.077891 
+L 436.32782 34.0825 
+" clip-path="url(#p89c51cff5f)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.25; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_4">
+      <g>
+       <use xlink:href="#m4302111ff4" x="436.32782" y="282.077891" style="fill: #2b2b2b; stroke: #2b2b2b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #2b2b2b" x="436.32782" y="295.916484" transform="rotate(-0 436.32782 295.916484)">Wage growth slower over next 6m (2006+)</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_5">
+      <path d="M 41.167109 282.077891 
+L 566.28 282.077891 
+" clip-path="url(#p89c51cff5f)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.25; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_6">
+      <defs>
+       <path id="m524dc71f45" d="M 0 0 
+L -3.5 0 
+" style="stroke: #2b2b2b; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m524dc71f45" x="41.167109" y="282.077891" style="fill: #2b2b2b; stroke: #2b2b2b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #2b2b2b" x="34.167109" y="285.496836" transform="rotate(-0 34.167109 285.496836)">0</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_7">
+      <path d="M 41.167109 241.588847 
+L 566.28 241.588847 
+" clip-path="url(#p89c51cff5f)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.25; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_8">
+      <g>
+       <use xlink:href="#m524dc71f45" x="41.167109" y="241.588847" style="fill: #2b2b2b; stroke: #2b2b2b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_4">
+      <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #2b2b2b" x="34.167109" y="245.007793" transform="rotate(-0 34.167109 245.007793)">10</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_9">
+      <path d="M 41.167109 201.099804 
+L 566.28 201.099804 
+" clip-path="url(#p89c51cff5f)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.25; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_10">
+      <g>
+       <use xlink:href="#m524dc71f45" x="41.167109" y="201.099804" style="fill: #2b2b2b; stroke: #2b2b2b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_5">
+      <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #2b2b2b" x="34.167109" y="204.518749" transform="rotate(-0 34.167109 204.518749)">20</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_11">
+      <path d="M 41.167109 160.610761 
+L 566.28 160.610761 
+" clip-path="url(#p89c51cff5f)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.25; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_12">
+      <g>
+       <use xlink:href="#m524dc71f45" x="41.167109" y="160.610761" style="fill: #2b2b2b; stroke: #2b2b2b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_6">
+      <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #2b2b2b" x="34.167109" y="164.029706" transform="rotate(-0 34.167109 164.029706)">30</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_13">
+      <path d="M 41.167109 120.121717 
+L 566.28 120.121717 
+" clip-path="url(#p89c51cff5f)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.25; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_14">
+      <g>
+       <use xlink:href="#m524dc71f45" x="41.167109" y="120.121717" style="fill: #2b2b2b; stroke: #2b2b2b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_7">
+      <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #2b2b2b" x="34.167109" y="123.540662" transform="rotate(-0 34.167109 123.540662)">40</text>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_15">
+      <path d="M 41.167109 79.632674 
+L 566.28 79.632674 
+" clip-path="url(#p89c51cff5f)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.25; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_16">
+      <g>
+       <use xlink:href="#m524dc71f45" x="41.167109" y="79.632674" style="fill: #2b2b2b; stroke: #2b2b2b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_8">
+      <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #2b2b2b" x="34.167109" y="83.051619" transform="rotate(-0 34.167109 83.051619)">50</text>
+     </g>
+    </g>
+    <g id="ytick_7">
+     <g id="line2d_17">
+      <path d="M 41.167109 39.14363 
+L 566.28 39.14363 
+" clip-path="url(#p89c51cff5f)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.25; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_18">
+      <g>
+       <use xlink:href="#m524dc71f45" x="41.167109" y="39.14363" style="fill: #2b2b2b; stroke: #2b2b2b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_9">
+      <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #2b2b2b" x="34.167109" y="42.562576" transform="rotate(-0 34.167109 42.562576)">60</text>
+     </g>
+    </g>
+    <g id="text_10">
+     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #2b2b2b" x="16.5525" y="158.080195" transform="rotate(-90 16.5525 158.080195)">Posterior mean share (%)</text>
+    </g>
+   </g>
+   <g id="patch_3">
+    <path d="M 65.035877 282.077891 
+L 171.119289 282.077891 
+L 171.119289 180.855282 
+L 65.035877 180.855282 
+z
+" clip-path="url(#p89c51cff5f)" style="fill: #e8762c"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 330.244408 282.077891 
+L 436.32782 282.077891 
+L 436.32782 123.642504 
+L 330.244408 123.642504 
+z
+" clip-path="url(#p89c51cff5f)" style="fill: #e8762c"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 171.119289 282.077891 
+L 277.202702 282.077891 
+L 277.202702 192.102239 
+L 171.119289 192.102239 
+z
+" clip-path="url(#p89c51cff5f)" style="fill: #3b6ea5"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 436.32782 282.077891 
+L 542.411232 282.077891 
+L 542.411232 45.891804 
+L 436.32782 45.891804 
+z
+" clip-path="url(#p89c51cff5f)" style="fill: #3b6ea5"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 41.167109 282.077891 
+L 41.167109 34.0825 
+" style="fill: none; stroke: #8a8a8a; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 41.167109 282.077891 
+L 566.28 282.077891 
+" style="fill: none; stroke: #8a8a8a; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #8a8a8a" x="41.167109" y="29.560554" transform="rotate(-0 41.167109 29.560554)">Posterior means, Beta(1,1). P(exit reversal rate &gt; other) = 0.68; wages point the other way</text>
+   </g>
+   <g id="text_12">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #2b2b2b" x="41.167109" y="18.0825" transform="rotate(-0 41.167109 18.0825)">Exit-driven unemployment falls reverse about as often as others</text>
+   </g>
+   <g id="legend_1">
+    <g id="text_13">
+     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start" x="119.203438" y="49.021094" transform="rotate(-0 119.203438 49.021094)">Conditioning on</text>
+    </g>
+    <g id="patch_9">
+     <path d="M 49.267109 62.521797 
+L 67.267109 62.521797 
+L 67.267109 56.221797 
+L 49.267109 56.221797 
+z
+" style="fill: #e8762c"/>
+    </g>
+    <g id="text_14">
+     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start" x="74.467109" y="62.521797" transform="rotate(-0 74.467109 62.521797)">Exit-driven declines (n=74; wages n=21)</text>
+    </g>
+    <g id="patch_10">
+     <path d="M 49.267109 76.0225 
+L 67.267109 76.0225 
+L 67.267109 69.7225 
+L 49.267109 69.7225 
+z
+" style="fill: #3b6ea5"/>
+    </g>
+    <g id="text_15">
+     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start" x="74.467109" y="76.0225" transform="rotate(-0 74.467109 76.0225)">Other declines (n=259; wages n=58)</text>
+    </g>
+   </g>
+  </g>
+  <g id="text_16">
+   <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #8a8a8a" x="5.76" y="319.078359" transform="rotate(-0 5.76 319.078359)">Method: conditional frequency. Sources: FRED UNRATE, CLF16OV, CE16OV, CES0500000003; 1948 to May 2026, ex January, Mar 2020-Dec 2021, Oct-Nov 2025</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p89c51cff5f">
+   <rect x="41.167109" y="34.0825" width="525.112891" height="247.995391"/>
+  </clipPath>
+ </defs>
+</svg>
