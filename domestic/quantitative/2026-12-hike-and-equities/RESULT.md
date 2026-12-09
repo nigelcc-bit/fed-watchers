@@ -160,6 +160,50 @@ Source for both actuals: provided by the user as verified (BLS via CNBC, Fox and
 
 Secondary reports put the figures at 7.739M, 55.4 and 55.8. They are recorded here as **unconfirmed** and are not in the log.
 
+## Data-surprise map: December FOMC refresh (added 9 Dec 2026)
+
+```
+VERDICT: WEAK | confidence 40%
+Claim: the unemployment rate matters more for the 2y now than in Dec 2020 - Nov 2023 (and payrolls less)
+Method: per-release event regression, d2y on 1-sigma surprise, current vs prior 36 months; same-day joint fit; one out-of-sample jobs day (data-surprise-map | tail-audit | small-sample-truth)
+Data: fits from the 1 Dec run (pack consensus, Investing.com); FRED DGS2/DGS10 to 2026-12-08, pulled 2026-12-09 22:28 UTC | Trials counted: 29 (ledger)
+```
+
+| | Unemployment rate | Nonfarm payrolls | 4 Dec jobs day |
+|---|---|---|---|
+| 2y per 1-sigma, last 36m (prior) | **-6.8bp** (-4.1) | +5.0bp (**+14.9**) | joint call **+1.2bp** |
+| Verdict "matters more now" | WEAK (p 0.69) | **KILLED** | actual **-7.0bp** |
+
+![Data-surprise map, December refresh](outputs/data_surprise_map_dec.png)
+
+**Not refit.** The release regressions need the consensus history in the user's pack, which is not attached in this session, so the 1 Dec fits stand unchanged. This refresh adds only FRED-based pieces (`run/surprise_map_dec_refresh.py`).
+
+**Out-of-sample: 4 Dec jobs report** (one event, not a test)
+- Surprises: payrolls z **-1.34** (dovish), unemployment z **-0.96** (4.0% vs 4.1%, hawkish).
+- Predictions logged before the 2y printed: payrolls-only **-5.6bp**, unemployment-only **+8.0bp**, joint **+1.2bp**.
+- **Actual: 2y -7.0bp, 10y -7.0bp.** Only the payrolls-only call got the sign; the joint model missed by **8.2bp**; the unemployment-only call missed by **15.0bp**.
+- So the market traded the payrolls miss (and, plausibly, the -78k revisions the model cannot see), not the unemployment drop. That cuts against the map's headline ranking. Confidence in "unemployment matters most" is lowered from the 1 Dec read; one day cannot overturn 35 events.
+
+**Usage line** (2y per 1-sigma beat, current window; 10y = **0.75** x 2y, 2026 daily beta to 8 Dec, se 0.035, was 0.74):
+
+| Rank | Release | 2y per 1-sigma | 90% interval | t-fit | Drop largest | Implied 10y |
+|---|---|---|---|---|---|---|
+| 1 | Unemployment rate (higher) | **-6.8bp** | -10.9 to -2.7 | -5.9 | -6.9 | -5.1bp |
+| 2 | Nonfarm payrolls | **+5.0bp** | +1.8 to +8.2 | +4.1 | +6.3 | +3.7bp |
+| 3 | Core CPI m/m | **+4.4bp** | +2.5 to +6.2 | see csv | see csv | +3.3bp |
+| 4 | CPI m/m | +4.3bp | +2.0 to +6.6 | | | +3.2bp |
+| 5 | ISM manufacturing | +3.3bp | +1.2 to +5.4 | | | +2.5bp |
+| 6 | ISM services | +3.2bp | +1.0 to +5.3 | | | +2.4bp |
+| 7 | JOLTS openings | +3.1bp | +2.1 to +4.2 | | | +2.4bp |
+
+Full table with t-fit and drop-largest for every release: `outputs/surprise_map_dec_refresh.csv`.
+
+**For the 27 Jan 2027 meeting:** the releases in between (November CPI, the December jobs report, ISM, JOLTS) are the ones above. Their dates and consensus were not verified in this session; take them from the BLS, BEA and ISM schedules. The December SEP added +50bp to the 2027 median dot, so sensitivities fitted on Dec 2023 - Nov 2026 may not carry into a hiking regime.
+
+- **Would change if:** the December jobs report again moves the 2y with the payrolls surprise against the unemployment surprise (two of two would justify re-opening the ranking); or a refit with the pack, once attached, moves the unemployment slope inside -4bp.
+- **Rival explanation:** revisions, not the headline payrolls number, drove 4 Dec; a model with a revisions term might still rank unemployment first.
+- **Next:** attach the pack and rerun `run/surprise_map.py` with the window extended to Dec 2026; add a revisions surprise when the payroll-revisions pack arrives.
+
 ## 9 Dec priced path and read-out
 
 **Priced path,** ZQ mid quotes, delayed, 1 Dec 2026 07:20 UTC (before this week's data); EFFR 3.88:
