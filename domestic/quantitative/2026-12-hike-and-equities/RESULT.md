@@ -190,13 +190,13 @@ Data: fits from the 1 Dec run (pack consensus, Investing.com); FRED DGS2/DGS10 t
 |---|---|---|---|---|---|---|
 | 1 | Unemployment rate (higher) | **-6.8bp** | -10.9 to -2.7 | -5.9 | -6.9 | -5.1bp |
 | 2 | Nonfarm payrolls | **+5.0bp** | +1.8 to +8.2 | +4.1 | +6.3 | +3.7bp |
-| 3 | Core CPI m/m | **+4.4bp** | +2.5 to +6.2 | see csv | see csv | +3.3bp |
-| 4 | CPI m/m | +4.3bp | +2.0 to +6.6 | | | +3.2bp |
-| 5 | ISM manufacturing | +3.3bp | +1.2 to +5.4 | | | +2.5bp |
-| 6 | ISM services | +3.2bp | +1.0 to +5.3 | | | +2.4bp |
-| 7 | JOLTS openings | +3.1bp | +2.1 to +4.2 | | | +2.4bp |
+| 3 | Core CPI m/m | **+4.4bp** | +2.5 to +6.2 | +4.1 | +4.4 | +3.3bp |
+| 4 | CPI m/m | +4.3bp | +2.0 to +6.6 | +4.1 | +5.2 | +3.2bp |
+| 5 | ISM manufacturing | +3.3bp | +1.2 to +5.4 | +3.3 | +4.8 | +2.5bp |
+| 6 | ISM services | +3.2bp | +1.0 to +5.3 | +2.5 | +3.4 | +2.4bp |
+| 7 | JOLTS openings | +3.1bp | +2.1 to +4.2 | +3.1 | +3.7 | +2.4bp |
 
-Full table with t-fit and drop-largest for every release: `outputs/surprise_map_dec_refresh.csv`.
+Full table, including CPI y/y and core CPI y/y,: `outputs/surprise_map_dec_refresh.csv`.
 
 **For the 27 Jan 2027 meeting:** the releases in between (November CPI, the December jobs report, ISM, JOLTS) are the ones above. Their dates and consensus were not verified in this session; take them from the BLS, BEA and ISM schedules. The December SEP added +50bp to the 2027 median dot, so sensitivities fitted on Dec 2023 - Nov 2026 may not carry into a hiking regime.
 
