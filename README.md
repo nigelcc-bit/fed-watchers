@@ -12,6 +12,32 @@ quantitative studies, economic data, and international economics.
 - FINDINGS.md      machine-readable summary of every study and note (see below)
 - scripts/         repo tooling (check_findings.py)
 
+## Studies
+
+Every study lives in its own folder, named `YYYY-MM-<slug>`. Each one follows the same steps:
+1. `PREREGISTRATION.md` is committed before any outcome is computed.
+2. Scripts in `run/` rerun the study end to end.
+3. `RESULT.md` opens with one verdict card per hypothesis (HOLDS, WEAK, KILLED or INCONCLUSIVE, with a confidence figure).
+4. The study gets a section in `FINDINGS.md`.
+
+Killed results are reported as prominently as survivors.
+
+| Study | Question | Status | Verdicts | Next check |
+|---|---|---|---|---|
+| [2026-11-peak-hawk-or-2018](domestic/quantitative/2026-11-peak-hawk-or-2018/RESULT.md) | Was Waller's 50bp talk peak hawkishness, is the Fed behind the curve, does the Dec 2018 analogy hold, is credit confirming? | Complete (run 25 Nov 2026) | H1 peak hawkishness **KILLED**; H2 behind the curve **INCONCLUSIVE**; H3 2018 analogy **KILLED** (a bounce came 4 of 5 times when the Fed later reversed, 1 of 8 when it did not); H4 credit **WEAK** | 9 Dec FOMC statement and dots |
+| [2026-12-hike-and-equities](domestic/quantitative/2026-12-hike-and-equities/RESULT.md) | Does a Fed hike hurt stocks, and through which channel? | Interim (run 1 Dec 2026) | H5 surprise, not the hike **WEAK**; H6 real yields hurt, breakevens do not **HOLDS** (the only result to survive the false-discovery check); H7 earnings offset **INCONCLUSIVE**; H8 credit transmission **WEAK** | 9 Dec read-out (`run/score_dec9.py`); 4 Dec jobs-day 2y move still to fill; FactSet earnings checks around 8 Jan and 5 Feb 2027 |
+| [2026-12-first-print-payrolls](domestic/quantitative/2026-12-first-print-payrolls/RESULT.md) | How much is a first payroll print worth, and is unemployment the better slack gauge? | Interim (run 6 Dec 2026) | P1-P4 **blocked** (data pack not attached); P5 markets discount the first print **WEAK**; P6 breakeven pace near zero **INCONCLUSIVE**; P7 unemployment fell on exits, not hiring **WEAK** | Rerun P1-P4 with the payroll-revisions pack; next jobs report (date to verify) |
+
+Qualitative notes:
+- [2026-11-25-peak-hawk-debate](domestic/qualitative/2026-11-25-peak-hawk-debate.md): each camp's argument in the November hawkishness debate, and which test above checked it.
+
+Moved out:
+- **Token pricing quick-lookup (27 Nov 2026):** now in [useless-data](https://github.com/nigelcc-bit/useless-data/tree/main/quick-lookups/2026-11-27-token-pricing).
+
+### Data packs
+
+Some inputs come from hand-collected packs (zips) that sessions cannot download themselves: FactSet Earnings Insight, consensus history, ICE BofA OAS and BLS payroll revisions. Unzip each pack to `data/raw/<pack-name>/`, which is gitignored, and follow the README inside it. A study that needs a pack says so in its `PREREGISTRATION.md`. If the pack is missing, the study marks those tests as blocked and does not fill them from memory.
+
 ## Conventions
 - Store tabular data as Parquet where possible.
 - Any single file over ~50 MB needs Git LFS - ask first.
