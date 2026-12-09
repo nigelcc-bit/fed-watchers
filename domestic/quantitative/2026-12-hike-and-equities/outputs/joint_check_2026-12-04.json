@@ -12,6 +12,6 @@
  },
  "joint_prediction_bp": 1.2,
  "joint_prediction_ex_intercept_bp": 0.34,
- "actual_d2y_bp": null,
- "actual_note": "DGS2 not yet published; rerun to fill"
+ "actual_d2y_bp": -7.0,
+ "actual_note": ""
 }

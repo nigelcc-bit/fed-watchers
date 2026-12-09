@@ -1,0 +1,21 @@
+{
+ "date": "2026-12-09",
+ "inputs": {
+  "d2y": null,
+  "d10y": null,
+  "dDFII10": null,
+  "dT10YIE": null,
+  "spx": 0.013503784693025267,
+  "rsp": 0.2293582802648242,
+  "ai_suppliers_ew": 3.9656465534204006,
+  "ai_all20_ew": 2.830334903325849,
+  "hy_max_widening_5d_bp": null,
+  "curve_2s10s_change_bp": null,
+  "dot2027": 4.625
+ },
+ "reads": {},
+ "pending": [
+  "d2y",
+  "hy_5d"
+ ]
+}

@@ -25,7 +25,8 @@ def chg(s, scale=100.0):
 
 
 def ret(sym):
-    s = yahoo(sym, start="2026-10-01", refresh=True)
+    # short refresh kept apart so the long shared caches in data/raw/yahoo are never truncated
+    s = yahoo(sym, start="2026-10-01", refresh=True, subdir="yahoo_dec9")
     if t not in s.index:
         return None
     return float((s[t] / s.loc[: t - pd.Timedelta(days=1)].iloc[-1] - 1) * 100)

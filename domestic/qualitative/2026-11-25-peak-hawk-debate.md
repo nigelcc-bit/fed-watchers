@@ -24,3 +24,13 @@ Official voices in the same window (primary, federalreserve.gov): Cook (20 Nov) 
 - FOMC minutes, Oct 27-28 2026: https://www.federalreserve.gov/monetarypolicy/fomcminutes20261028.htm
 - FOMC statement 30 Jan 2019 (the 2018 "pivot"): https://www.federalreserve.gov/newsevents/pressreleases/monetary20190130a.htm
 - The commentators' own posts were not retrieved; their claims are recorded as the brief summarised them and should be checked against the originals before quoting.
+
+## Refresh after the 9 Dec 2026 FOMC (added 9 Dec 2026)
+
+Numbers from `domestic/quantitative/2026-11-peak-hawk-or-2018/RESULT.md` (refresh section) and the 9 Dec statement and SEP on federalreserve.gov.
+
+- **Peak camp:** still not supported. The Fed hiked to **4.00-4.25%** and raised the median 2027 dot to **4.625%** from **4.125%**.
+- **Not-tight-enough camp:** still unproven.
+  - **56 of 96** rule variants (**58%**) sit above the new **4.125%** midpoint, down from 90% at 3.88%.
+  - The rules still disagree too widely (3.18 / 4.20 / 7.38) to settle it.
+- **Credit camp:** still partly backed. The riskiest junk bonds have widened **+116bp** versus safer junk bonds since the October high, while broad spreads stay near historic lows.

@@ -1,8 +1,8 @@
 # Findings: fed-watchers
-Last updated: 2026-12-01
+Last updated: 2026-12-09
 
 ## domestic/quantitative/2026-11-peak-hawk-or-2018
-Status: complete | Run: 2026-11-25 | Source: domestic/quantitative/2026-11-peak-hawk-or-2018/RESULT.md
+Status: complete | Run: 2026-12-09 | Source: domestic/quantitative/2026-11-peak-hawk-or-2018/RESULT.md
 ```yaml
 - id: fw-2026-11-peak-hawk-or-2018-h1-peak-hawk
   study: domestic/quantitative/2026-11-peak-hawk-or-2018
@@ -11,16 +11,15 @@ Status: complete | Run: 2026-11-25 | Source: domestic/quantitative/2026-11-peak-
   topic: fed-policy
   hypothesis: "Governor Waller's openness to a half-point hike and the October Fed minutes mark the peak of the Fed's tough stance on rates."
   verdict: killed
-  finding: "Not the peak: markets still expect less tightening than Waller floated, and the October minutes sounded tougher than September's, though one scoring method disagreed."
+  finding: "Not the peak: the Fed hiked again on 9 Dec and lifted its median 2027 rate projection to 4.625% from 4.125%, after the October minutes had already sounded tougher."
   key_stats:
-    - "about 41bp of the 50bp Waller floated is priced by January"
-    - "Waller's stance score rose 3.0 points from his earlier speeches"
+    - "median 2027 dot raised to 4.625% from 4.125%"
     - "October minutes scored 2 points tougher than September's"
-  confidence: "55%"
-  numbers: ["41bp", "50bp", "40.9bp", "+3.0", "+2"]
+  confidence: "60%"
+  numbers: ["4.625%", "4.125%", "2027", "9", "+2"]
   source_file: domestic/quantitative/2026-11-peak-hawk-or-2018/RESULT.md
-  run_date: 2026-11-25
-  valid_until: 2026-12-08
+  run_date: 2026-12-09
+  valid_until: 2027-01-27
   owner: fx-115
   links_to: [fw-2026-11-25-peak-hawk-debate-peak-camp]
   people: ["Christopher J. Waller"]
@@ -31,16 +30,16 @@ Status: complete | Run: 2026-11-25 | Source: domestic/quantitative/2026-11-peak-
   topic: fed-policy
   hypothesis: "The Fed's policy rate is below what standard policy rules say it should be, so the Fed is behind the curve."
   verdict: inconclusive
-  finding: "Can't tell: standard policy rules disagree too widely to judge, though most of them point to a rate higher than today's."
+  finding: "Can't tell: policy rules disagree too widely to judge, and after the December hike only 58% of rule versions point above the new 4.125% rate, down from 90%."
   key_stats:
-    - "policy rate of 3.88%"
+    - "policy rate midpoint now 4.125%"
     - "rule estimates range from 3.18 to 7.38 percent"
-    - "90% of rule versions point higher than today's rate"
+    - "56 of 96 rule versions (58%) point higher than the new rate"
   confidence: "55%"
-  numbers: ["3.88%", "3.18 / 4.20 / 7.38", "420bp", "90%"]
+  numbers: ["4.125%", "3.18 / 4.20 / 7.38", "56 of 96", "58%", "90%"]
   source_file: domestic/quantitative/2026-11-peak-hawk-or-2018/RESULT.md
-  run_date: 2026-11-25
-  valid_until: 2026-12-09
+  run_date: 2026-12-09
+  valid_until: 2027-01-27
   owner: fx-115
   links_to: [fw-2026-11-25-peak-hawk-debate-not-tight-enough-camp, fw-2026-11-25-peak-hawk-debate-credit-camp]
   people: []
@@ -59,7 +58,7 @@ Status: complete | Run: 2026-11-25 | Source: domestic/quantitative/2026-11-peak-
   confidence: "60%"
   numbers: ["13 events", "5/13", "4 of 5", "1 of 8", "0.40", "0.45", "10%", "2018"]
   source_file: domestic/quantitative/2026-11-peak-hawk-or-2018/RESULT.md
-  run_date: 2026-11-25
+  run_date: 2026-12-09
   valid_until: null
   owner: fx-115
   links_to: [fw-2026-11-25-peak-hawk-debate-2018-camp]
@@ -73,21 +72,21 @@ Status: complete | Run: 2026-11-25 | Source: domestic/quantitative/2026-11-peak-
   verdict: weak
   finding: "Only partly: stress shows up in the riskiest company bonds and AI stocks, but broad borrowing conditions remain loose and the average stock has barely fallen."
   key_stats:
-    - "riskiest junk bonds widened 139bp versus safer junk bonds"
-    - "typical corporate bond spread up only 13bp"
-    - "equal-weight S&P up 0.8% while the main index fell 7.7%"
+    - "riskiest junk bonds widened 116bp versus safer junk bonds since the October high"
+    - "typical corporate bond spread up only 10bp"
+    - "equal-weight S&P up 2.8% while the main index is down 7.2%"
   confidence: "50%"
-  numbers: ["+139bp", "+13bp", "+0.8%", "-7.7%", "+0.02", "-12bp"]
+  numbers: ["+116bp", "+10bp", "+2.8%", "-7.2%"]
   source_file: domestic/quantitative/2026-11-peak-hawk-or-2018/RESULT.md
-  run_date: 2026-11-25
-  valid_until: 2026-12-09
+  run_date: 2026-12-09
+  valid_until: 2027-01-27
   owner: fx-115
   links_to: [fw-2026-11-25-peak-hawk-debate-credit-camp]
   people: []
 ```
 
 ## domestic/qualitative/2026-11-25-peak-hawk-debate.md
-Status: complete | Run: 2026-11-25 | Source: domestic/qualitative/2026-11-25-peak-hawk-debate.md
+Status: complete | Run: 2026-12-09 | Source: domestic/qualitative/2026-11-25-peak-hawk-debate.md
 ```yaml
 - id: fw-2026-11-25-peak-hawk-debate-2018-camp
   study: domestic/qualitative/2026-11-25-peak-hawk-debate.md
@@ -103,7 +102,7 @@ Status: complete | Run: 2026-11-25 | Source: domestic/qualitative/2026-11-25-pea
   confidence: null
   numbers: ["5/13", "45%", "4/5", "1/8"]
   source_file: domestic/qualitative/2026-11-25-peak-hawk-debate.md
-  run_date: 2026-11-25
+  run_date: 2026-12-09
   valid_until: null
   owner: fx-115
   links_to: [fw-2026-11-peak-hawk-or-2018-h3-2018-analogy]
@@ -117,13 +116,13 @@ Status: complete | Run: 2026-11-25 | Source: domestic/qualitative/2026-11-25-pea
   verdict: weak
   finding: "Partly backed: credit shows stress only in the riskiest bonds, while overall borrowing conditions stay loose, which fits this camp's view that policy is not yet biting."
   key_stats:
-    - "riskiest junk bonds widened 139bp versus safer junk bonds"
-    - "typical corporate bond spreads near their 5th percentile since 2000"
+    - "riskiest junk bonds widened 116bp versus safer junk bonds since the October high"
+    - "broad corporate bond spreads still near historic lows"
   confidence: null
-  numbers: ["+139bp", "5th percentile since 2000"]
+  numbers: ["+116bp"]
   source_file: domestic/qualitative/2026-11-25-peak-hawk-debate.md
-  run_date: 2026-11-25
-  valid_until: 2026-12-09
+  run_date: 2026-12-09
+  valid_until: 2027-01-27
   owner: fx-115
   links_to: [fw-2026-11-peak-hawk-or-2018-h4-credit-confirms, fw-2026-11-peak-hawk-or-2018-h2-behind-curve]
   people: []
@@ -134,15 +133,15 @@ Status: complete | Run: 2026-11-25 | Source: domestic/qualitative/2026-11-25-pea
   topic: fed-policy
   hypothesis: "The October minutes and recent Fed speeches mark the peak of the Fed's tough stance on rates."
   verdict: killed
-  finding: "Not the peak: markets still expect less tightening than officials floated, and the minutes grew tougher rather than softer."
+  finding: "Not the peak: the Fed hiked to 4.00-4.25% on 9 Dec and raised its median 2027 rate projection to 4.625% from 4.125%."
   key_stats:
-    - "about 41bp of a possible 50bp priced by January"
-    - "October minutes scored 2 points tougher than September's"
+    - "median 2027 dot raised to 4.625% from 4.125%"
+    - "policy rate now 4.00-4.25%"
   confidence: null
-  numbers: ["41bp", "50bp", "+2"]
+  numbers: ["4.00-4.25%", "4.625%", "4.125%", "2027", "9"]
   source_file: domestic/qualitative/2026-11-25-peak-hawk-debate.md
-  run_date: 2026-11-25
-  valid_until: 2026-12-08
+  run_date: 2026-12-09
+  valid_until: 2027-01-27
   owner: fx-115
   links_to: [fw-2026-11-peak-hawk-or-2018-h1-peak-hawk]
   people: []
@@ -153,15 +152,15 @@ Status: complete | Run: 2026-11-25 | Source: domestic/qualitative/2026-11-25-pea
   topic: fed-policy
   hypothesis: "The Fed is still not tight enough to bring inflation down."
   verdict: inconclusive
-  finding: "Unproven: standard policy rules disagree too widely to settle it, though most point to a higher rate and markets expect rates to rise."
+  finding: "Unproven: policy rules disagree too widely to settle it, and after the December hike only 58% of rule versions point above the new 4.125% rate."
   key_stats:
-    - "90% of rule versions point above today's 3.88% rate"
-    - "markets expect about 4.5% in a year"
+    - "56 of 96 rule versions (58%) point above the new 4.125% midpoint"
+    - "down from 90% before the hike"
   confidence: null
-  numbers: ["3.18 / 4.20 / 7.38", "90%", "~4.5%", "3.88%"]
+  numbers: ["3.18 / 4.20 / 7.38", "56 of 96", "58%", "4.125%", "90%"]
   source_file: domestic/qualitative/2026-11-25-peak-hawk-debate.md
-  run_date: 2026-11-25
-  valid_until: 2026-12-09
+  run_date: 2026-12-09
+  valid_until: 2027-01-27
   owner: fx-115
   links_to: [fw-2026-11-peak-hawk-or-2018-h2-behind-curve]
   people: []
@@ -171,7 +170,7 @@ Status: complete | Run: 2026-11-25 | Source: domestic/qualitative/2026-11-25-pea
 Moved to https://github.com/nigelcc-bit/useless-data/tree/main/quick-lookups/2026-11-27-token-pricing
 
 ## domestic/quantitative/2026-12-hike-and-equities
-Status: interim | Run: 2026-12-01 | Source: domestic/quantitative/2026-12-hike-and-equities/RESULT.md
+Status: interim | Run: 2026-12-09 | Source: domestic/quantitative/2026-12-hike-and-equities/RESULT.md
 ```yaml
 - id: fw-2026-12-hike-and-equities-h5-surprise-not-hike
   study: domestic/quantitative/2026-12-hike-and-equities
@@ -187,7 +186,7 @@ Status: interim | Run: 2026-12-01 | Source: domestic/quantitative/2026-12-hike-a
   confidence: "55%"
   numbers: ["-0.16%", "-0.34%", "+10bp", "-0.05%"]
   source_file: domestic/quantitative/2026-12-hike-and-equities/RESULT.md
-  run_date: 2026-12-01
+  run_date: 2026-12-09
   valid_until: null
   owner: fx-115
   links_to: [fw-2026-12-hike-and-equities-h6-real-vs-breakeven]
@@ -206,7 +205,7 @@ Status: interim | Run: 2026-12-01 | Source: domestic/quantitative/2026-12-hike-a
   confidence: "65%"
   numbers: ["-0.19%", "+0.64%", "+10bp"]
   source_file: domestic/quantitative/2026-12-hike-and-equities/RESULT.md
-  run_date: 2026-12-01
+  run_date: 2026-12-09
   valid_until: null
   owner: fx-115
   links_to: [fw-2026-12-hike-and-equities-h5-surprise-not-hike]
@@ -225,7 +224,7 @@ Status: interim | Run: 2026-12-01 | Source: domestic/quantitative/2026-12-hike-a
   confidence: "50%"
   numbers: ["17 events 2014-03-19 to 2026-06-17", "8/10", "5/7"]
   source_file: domestic/quantitative/2026-12-hike-and-equities/RESULT.md
-  run_date: 2026-12-01
+  run_date: 2026-12-09
   valid_until: 2027-02-05
   owner: fx-115
   links_to: [fw-2026-11-peak-hawk-or-2018-h3-2018-analogy]
@@ -243,7 +242,7 @@ Status: interim | Run: 2026-12-01 | Source: domestic/quantitative/2026-12-hike-a
   confidence: "55%"
   numbers: ["+9bp to +16bp", "+10bp"]
   source_file: domestic/quantitative/2026-12-hike-and-equities/RESULT.md
-  run_date: 2026-12-01
+  run_date: 2026-12-09
   valid_until: null
   owner: fx-115
   links_to: [fw-2026-12-hike-and-equities-h5-surprise-not-hike]
@@ -259,13 +258,34 @@ Status: interim | Run: 2026-12-01 | Source: domestic/quantitative/2026-12-hike-a
   key_stats:
     - "unemployment rate: 6.8bp per typical surprise"
     - "payrolls: 5.0 basis points per typical surprise, down from 14.9"
+    - "4 Dec jobs day: two-year yield fell 7bp against +1.2bp predicted by the joint fit"
   confidence: null
-  numbers: ["-6.8bp", "+5.0", "+14.9"]
+  numbers: ["-6.8bp", "+5.0", "+14.9", "-7bp", "+1.2bp", "4"]
   source_file: domestic/quantitative/2026-12-hike-and-equities/RESULT.md
-  run_date: 2026-12-01
-  valid_until: 2026-12-04
+  run_date: 2026-12-09
+  valid_until: 2027-01-08
   owner: fx-115
   links_to: [fw-2026-12-hike-and-equities-h5-surprise-not-hike]
+  people: []
+- id: fw-2026-12-hike-and-equities-dec9-reads
+  study: domestic/quantitative/2026-12-hike-and-equities
+  type: quant
+  region: US
+  topic: fed-policy
+  hypothesis: "The 9 Dec market reaction matches one of the pre-registered reads: priced in, guidance shock, growth scare or misattribution."
+  verdict: interim
+  finding: "None hit so far: the 2027 dot rose 50bp, yet the S&P moved +0.01% and AI suppliers beat equal-weight stocks by +3.74pp; the 2y move is pending."
+  key_stats:
+    - "median 2027 dot up 50bp to 4.625"
+    - "S&P +0.01% on the day"
+    - "AI suppliers minus equal-weight S&P +3.74pp"
+  confidence: null
+  numbers: ["50bp", "4.625", "+0.01%", "+3.74pp", "2027", "2"]
+  source_file: domestic/quantitative/2026-12-hike-and-equities/RESULT.md
+  run_date: 2026-12-09
+  valid_until: 2026-12-16
+  owner: fx-115
+  links_to: [fw-2026-11-peak-hawk-or-2018-h1-peak-hawk, fw-2026-12-hike-and-equities-h5-surprise-not-hike]
   people: []
 ```
 

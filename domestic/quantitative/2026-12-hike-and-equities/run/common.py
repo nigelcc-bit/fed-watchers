@@ -39,15 +39,22 @@ def _get(url, ua=False, tries=4):
 def fred(sid, refresh=False):
     f = RAW / "fred" / f"{sid}.csv"
     if refresh or not f.exists():
-        f.write_bytes(_get(f"https://fred.stlouisfed.org/graph/fredgraph.csv?id={sid}"))
+        raw = _get(f"https://fred.stlouisfed.org/graph/fredgraph.csv?id={sid}").decode()
+        if f.exists():  # keep the cache a superset: some FRED series (e.g. ICE OAS) only serve a rolling window
+            lines = raw.splitlines()
+            rows = {ln.split(",", 1)[0]: ln for ln in f.read_text().splitlines()[1:] if ln}
+            rows.update({ln.split(",", 1)[0]: ln for ln in lines[1:] if ln})
+            raw = "\n".join([lines[0]] + [rows[k] for k in sorted(rows)]) + "\n"
+        f.write_text(raw)
     d = pd.read_csv(f)
     d.columns = ["date", sid]
     d["date"] = pd.to_datetime(d["date"])
     return pd.to_numeric(d.set_index("date")[sid], errors="coerce")
 
 
-def yahoo(sym, start="1990-01-01", refresh=False):
-    f = RAW / "yahoo" / f"{sym.replace('^', 'IDX_')}.json"
+def yahoo(sym, start="1990-01-01", refresh=False, subdir="yahoo"):
+    (RAW / subdir).mkdir(parents=True, exist_ok=True)
+    f = RAW / subdir / f"{sym.replace('^', 'IDX_')}.json"
     if refresh or not f.exists():
         p1, p2 = int(pd.Timestamp(start).timestamp()), int(time.time())
         f.write_bytes(_get(f"https://query2.finance.yahoo.com/v8/finance/chart/{sym.replace('^', '%5E')}?period1={p1}&period2={p2}&interval=1d", ua=True))

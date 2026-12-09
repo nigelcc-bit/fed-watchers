@@ -1,3 +1,5 @@
 logged_utc,indicator,release_date_ET,actual,consensus,surprise,z,predicted_d2y_bp,actual_d2y_bp,note
 2026-12-06T12:10:31Z,Nonfarm_Payrolls,2026-12-04,-6000.0,92000.0,-98000.0,-1.342,-5.55,,DGS2 not yet published; rerun to fill
 2026-12-06T12:10:32Z,Unemployment_Rate,2026-12-04,4.0,4.1,-0.09999999999999964,-0.961,7.98,,DGS2 not yet published; rerun to fill
+2026-12-09T21:02:14Z,Nonfarm_Payrolls,2026-12-04,-6000.0,92000.0,-98000.0,-1.342,-5.55,-7.0,supersedes 2026-12-06 row; DGS2 2026-12-03 4.86 -> 2026-12-04 4.79 (FRED)
+2026-12-09T21:02:14Z,Unemployment_Rate,2026-12-04,4.0,4.1,-0.0999999999999996,-0.961,7.98,-7.0,supersedes 2026-12-06 row; DGS2 2026-12-03 4.86 -> 2026-12-04 4.79 (FRED)
