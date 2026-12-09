@@ -1,0 +1,9 @@
+Decisions Regarding Monetary Policy Implementation
+The Federal Reserve has made the following decisions to implement the monetary policy stance announced by the Federal Open Market Committee in its 
+statement
+ on December 9, 2026:
+The Board of Governors of the Federal Reserve System voted unanimously to raise the interest rate paid on reserve balances to 4.15 percent, effective December 10, 2026.
+As part of its policy decision, the Federal Open Market Committee voted to direct the Open Market Desk at the Federal Reserve Bank of New York, until instructed otherwise, to execute transactions in the System Open Market Account in accordance with the following domestic policy directive:
+"Effective December 10, 2026, the Federal Open Market Committee directs the Desk to:
+Undertake open market operations as necessary to maintain the federal funds rate in a target range of 4 to 4-1/4 percent.
+Con

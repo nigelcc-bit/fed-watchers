@@ -30,7 +30,7 @@ p = np.asarray(f.params)
 joint = dict(n=len(w), intercept=float(p[0]), b_nfp=float(p[1]), b_ur=float(p[2]))
 
 log = pd.read_csv(OUT / "surprise_log.csv", parse_dates=["release_date_ET"])
-day = log[log.release_date_ET == t].drop_duplicates("indicator", keep="first").set_index("indicator")
+day = log[log.release_date_ET == t].drop_duplicates("indicator", keep="last").set_index("indicator")
 z_nfp, z_ur = float(day.at["Nonfarm_Payrolls", "z"]), float(day.at["Unemployment_Rate", "z"])
 sum_pred = float(day.loc[pair, "predicted_d2y_bp"].sum())
 joint_pred = joint["intercept"] + joint["b_nfp"] * z_nfp + joint["b_ur"] * z_ur

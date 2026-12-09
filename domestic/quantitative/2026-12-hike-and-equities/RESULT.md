@@ -220,3 +220,126 @@ End-2027 implied: 4.600 (4.465 on 25 Nov). Pricing has drifted hawkish since the
 - The consensus is Investing.com's.
 - CRWV credit is context only and not used.
 - ALFRED vintages were not available.
+
+## 9 Dec scoring (added 9 Dec 2026, after the close; pre-registered rules unchanged)
+
+**Status: partial.**
+
+- **Scored now:** the decision, statement and dots (federalreserve.gov), plus the equity legs (Yahoo closes cross-checked against Interactive Brokers for RSP).
+- **Pending (official):** FRED has not yet published DGS2, DGS10, DFII10 or T10YIE for 8 or 9 Dec.
+- **No verified 2y intraday source was reachable:**
+  - the CBOT 2-year yield index: no market-data permission;
+  - the micro 2-year yield future: one trade all day, before 2 pm;
+  - the Treasury's daily yield curve page: blocked by this environment's network policy.
+- So **d2y is left pending.** The 10y move below is labelled provisional.
+
+### What the Fed did (verified from federalreserve.gov)
+
+- **Decision:** **+25bp to 4.00-4.25%** ("4 to 4-1/4 percent"). Interest on reserves goes to **4.15%** from 10 Dec.
+- **Vote:** **12-0, no dissents.** In October the vote was 10-2, with Cook and Hammack dissenting in favour of a hike.
+- **SEP median fed funds rate** (Table 1; the midpoints are the 1/8-point dot values consistent with the rounded medians):
+
+| End of | December SEP | September SEP | Change |
+|---|---|---|---|
+| 2026 | **4.1** (4.125) | 4.1 (4.125) | 0 |
+| 2027 | **4.6** (4.625) | 4.1 (4.125) | **+50bp** |
+| 2028 | **4.1** (4.125) | 3.9 (3.875) | **+25bp** |
+| 2029 | 3.6 (3.625) | 3.6 (3.625) | 0 |
+| Longer run | **3.4** | 3.2 | +0.2 |
+
+- **Other medians, December vs September:**
+  - core PCE inflation 2027: **2.7** vs 2.5;
+  - GDP growth 2026: **2.9** vs 2.3;
+  - unemployment 2027: 4.2 vs 4.1.
+- **Sources:** `data/raw/fomc_statements/` (statement, implementation note and SEP Table 1 text extracts, 28 Oct, 16 Sep and 9 Dec).
+
+### Statement-delta (December vs October)
+
+| Section | October | December | Score | Why it matters |
+|---|---|---|---|---|
+| Decision | "maintain ... at 3-3/4 to 4 percent" | "raise ... by 1/4 percentage point to 4 to 4-1/4 percent" | +2 | Hike; but about 94% priced on 1 Dec, and the December ZQ barely moved (below) |
+| Economy | "expanding at a strong pace ... Job gains have kept pace with the workforce" | unchanged, word for word | 0 | No change despite the -6k payrolls print |
+| Inflation and guidance | "The accumulation of more information will help the Committee determine the policy stance appropriate to ensure a timely return..." | "Today's policy action will help support a timely return..." | -1 | Drops the wait-and-see sentence, and adds no further-firming language. Read alone, a hike with no signal of more |
+| Vote | 10-2 (two hawkish dissents) | 12-0 | 0 | The dissenters got their hike; mechanical |
+
+- **Net statement score:** +1, mostly the priced hike. **IN LINE** on the statement.
+- **The hawkish news was in the SEP,** not the statement: the 2027 median dot went up 50bp.
+- **Historical analogues:** the repo has no dataset of statement wording changes, so none are quoted.
+
+### Fed funds futures (Kuttner surprise)
+
+- **Deviation:** the 8 Dec ZQ snapshot was not taken. Instead this uses the last trades in the hourly bars from Interactive Brokers (delayed): the 18:00 UTC bar close (pre-release) vs the 20:00 UTC bar close (post-release).
+- **December contract:** 95.9300 to 95.9325, i.e. **-0.25bp**, or **-0.35bp** after scaling by 31/22. The +25bp was fully priced.
+- **February contract** (reads the 27 Jan meeting): 95.685 to 95.675, so **+1.0bp**. A small hawkish move in the near path.
+
+### Market reaction (9 Dec close vs 8 Dec close)
+
+| Leg | Move | Source |
+|---|---|---|
+| d2y | **pending** | FRED DGS2 (no verified intraday source) |
+| d10y | **about -6.7bp, provisional** (5.004 to 4.937) | CBOE 10-year yield index via Yahoo (^TNX), last 14:59 ET; FRED DGS10 pending |
+| dDFII10 / dT10YIE | **pending** | FRED |
+| S&P 500 | **+0.01%** (7257.08 to 7258.06) | Yahoo ^GSPC |
+| RSP | **+0.23%** (217.78 to 218.28) | Yahoo; IBKR daily bars agree |
+| AI suppliers (16, equal weight) | **+3.97%** | Yahoo; `outputs/dec9_cross_section.csv` |
+| AI suppliers minus RSP | **+3.74pp** | |
+| All 20 AI-chain names minus RSP | **+2.60pp** | robustness |
+| Hyperscalers (MSFT, META, AMZN, GOOGL) | **-1.71%** (MSFT -3.98%) | |
+| HY OAS, 5 sessions | **pending** to 16 Dec | FRED / ICE |
+
+**Cohort split:**
+- **Leaders:** MU **+11.1%**, the neoclouds +6.6% (NBIS +8.2%, IREN +7.0%, CRWV +4.6%).
+- **Optics:** +2.8%. **Compute semis:** +2.8% (NVDA +2.3%).
+- **Hyperscalers:** -1.7%.
+- **Confounders:** name-specific news (earnings, guidance, deals) was not checked. A split this wide on a quiet index day is more likely company news than the Fed.
+
+### Pre-registered reads
+
+| Read | Rule | Result |
+|---|---|---|
+| (a) Priced in | abs(d2y) < 5bp **and** 2027 dot unchanged at 4.125 | **MISS.** The dot moved to 4.625, which fails the rule whatever d2y turns out to be |
+| (b) Guidance shock | d2y >= +5bp, with >= 60% of d10y from real yields (d10y > 0) | **Provisional MISS.** The 10y fell (about -6.7bp, provisional), so the d10y > 0 condition fails. Confirm with FRED DGS2, DGS10 and DFII10 |
+| (c) Growth scare | dT10YIE < 0 **and** HY OAS +15bp within 5 sessions **and** 2s10s flattens | **PENDING** (FRED breakeven and 2y; the HY leg completes 16 Dec) |
+| (e) Misattribution | AI cohort minus RSP < -2pp **and** abs(RSP) <= 0.5% | **MISS.** The AI suppliers *outperformed* RSP by +3.74pp |
+| Falsifier | abs(d2y) < 5bp **and** S&P < -2% **and** RSP < -1.5% | **Not triggered.** S&P +0.01%, RSP +0.23% |
+
+- **No read hit.** The hawkish news (+50bp on the 2027 dot) did not show up as a hawkish market reaction:
+  - stocks were flat;
+  - the 10y fell, provisionally;
+  - the Feb fed funds contract priced only about +1bp more.
+- That pattern is closest to "the dots are discounted". It is not one of the pre-registered reads.
+
+### Expected vs actual S&P (H5 slope x d2y)
+
+- **H5 slope:** **-0.016% per bp** (OLS) and **-0.034% per bp** (Student-t fit). The tail-audit label is WEAK.
+- **Expected move:** pending d2y. For any d2y between -10bp and +10bp, the expected S&P move lies between **-0.34% and +0.34%**.
+- **Actual:** **+0.01%.** So the actual is inside the expected range unless the 2y moved by more than about 10bp, which the flat Feb contract makes unlikely.
+- **Scoring:** this will be scored exactly once DGS2 for 9 Dec is on FRED (`run/score_dec9.py --dot2027 4.625`).
+
+### 4 Dec jobs day, filled (supersedes the 6 Dec rows)
+
+- **DGS2:** 4.86% (3 Dec) to **4.79%** (4 Dec), so the 2y moved **-7bp**.
+- **Logging:** two new rows were appended to `outputs/surprise_log.csv` with `run/supersede_release.py`, marked "supersedes 2026-12-06 row". The old rows are untouched.
+
+| | Predicted | Actual |
+|---|---|---|
+| Payrolls alone | -5.55bp | -7bp |
+| Unemployment alone | +7.98bp | -7bp |
+| Sum of both | +2.43bp | -7bp |
+| Joint fit | **+1.2bp** | **-7bp** |
+
+- **The joint fit missed by about 8bp, and in sign.** On the day the market traded the payrolls miss (and the -78k revisions, which the model does not see), not the drop in unemployment.
+- That fits the first-print study's P5 result: in 2023-26 the payroll effect has not faded.
+
+### Housekeeping in this update
+
+- **Scorer cache:** `run/score_dec9.py` now caches its short Yahoo refresh in `data/raw/yahoo_dec9/`. The earlier code overwrote the long shared caches (S&P from 1950, RSP, CRWV) with October-onward data; those were restored from git.
+- **FRED caches:** `common.fred()` now merges a refresh into the existing cache. Some FRED series (the ICE OAS) serve only a rolling 3-year window, and a plain refresh dropped the oldest rows.
+- **Joint check:** `run/joint_check.py` now reads the latest row per indicator (`keep="last"`), so it uses the superseding rows.
+
+### Still to do
+
+- When FRED publishes 9 Dec, rerun `run/score_dec9.py --dot2027 4.625` for d2y, real vs breakeven and the 2s10s, plus reads (a)-(c) formally.
+- On 16 Dec: the HY 5-session leg of (c).
+- On 8 Jan and 5 Feb 2027: the (c) vs (d) FactSet reads.
+- By 27 Jan 2027: the reversal check.

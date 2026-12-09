@@ -222,3 +222,23 @@ python3 B_statement_delta.py && python3 C_small_sample_truth.py && python3 C2_ch
 ```
 
 A1 reads the saved futures snapshot (`data/raw/futures/`); refresh it via the IBKR connector before re-running for the meeting. FRED and Yahoo pulls are cached in `data/raw/`; delete a cached file to refresh it.
+
+## Refresh after the 9 Dec 2026 FOMC (added 9 Dec 2026; verdicts unchanged)
+
+Checked against new data because FINDINGS.md entries had passed their valid_until dates. No pre-registered text or verdict is changed.
+
+- **H1 (peak hawk), still KILLED:**
+  - The Fed raised rates to **4.00-4.25%** (12-0 vote).
+  - It lifted the median 2027 dot to **4.625%** from **4.125%** in September, and 2028 to 4.125% from 3.875%.
+  - Source: federalreserve.gov statement and SEP, 9 Dec 2026.
+  - The tough stance did not peak with Waller and the October minutes.
+- **H2 (behind the curve), still INCONCLUSIVE:**
+  - With the new target midpoint of **4.125%**, **56 of 96** rule variants (**58%**) sit above the policy rate, down from 90% at 3.88%.
+  - The band (3.18 / 4.20 / 7.38) is unchanged, so the rate is now about **7.5bp** below the band median.
+  - The lean toward "behind" is much weaker.
+- **H4 (credit confirms), still WEAK** (FRED, through 8 Dec):
+  - CCC minus BB OAS is **+116bp** since the 6 Oct S&P high (10.29 to 11.45), down from +139bp.
+  - Baa minus 10y is **+10bp** (1.46 to 1.56, 7 Dec), still near the 4th percentile since 2000.
+  - Since the high, the S&P 500 is **-7.2%** and the equal-weight RSP is **+2.8%** (9 Dec closes).
+  - Stress stays in the low-quality pocket, and broad credit and the average stock still do not confirm.
+- **H3 (2018 analogy):** unchanged. The reversal check is due by the 27 Jan 2027 statement; December's dots point away from a reversal.
