@@ -68,3 +68,10 @@
 | raw/fomc_statements/sep_table1_20261209.txt, sep_table1_20260916.txt | SEP Table 1 | Text extracts of the December and September 2026 Summary of Economic Projections, Table 1 (medians, central tendency, range) | federalreserve.gov fomcprojtabl pages | quarterly | % | 2026-12-09 |
 | raw/yahoo_dec9/*.json | ^GSPC, RSP, 20 AI-chain names | Short (Oct 2026+) daily closes for the 9 Dec scoring, kept apart from the long shared caches in raw/yahoo | Yahoo Finance chart API | daily | price | 2026-12-09 |
 | domestic/quantitative/2026-12-hike-and-equities/outputs/dec9_cross_section.csv | derived | 9 Dec vs 8 Dec returns for the AI cohort, S&P 500 and RSP | derived (Yahoo) | snapshot | % | 2026-12-09 |
+| catch/releases.parquet | release series | Release dates (ALFRED vintage dates, FRED calendar, ISM page/rule) with ET time and reference period; append-only | FRED/ALFRED, ISM | per release | date | weekly |
+| catch/observations.parquet | release series + DGS2, DGS10, DFII10, T10YIE, SP500 | Current-vintage values; a new row whenever a value changes (latest row per series/period = current) | FRED fredgraph.csv | mixed | native | weekly |
+| catch/first_prints.parquet | release series | First published value per period, with prior and 12-back values from the same vintage | ALFRED, ISM page, manual | per release | native | weekly |
+| catch/revisions.parquet | release series | Value changes detected between weekly runs | FRED | per run | native | weekly |
+| catch/reactions.parquet | release series | Close-to-close 2y, 10y, real 10y, breakeven 10y (bp) and S&P 500 (%) on release days | FRED | per release | bp / % | weekly |
+| catch/surprises.parquet | release series | Actual (first print, registry transform) minus manual consensus, with z from derived sd | catch/consensus/consensus.csv | per release | surprise unit | weekly |
+| catch/run_log.parquet | n/a | One row per collector run: counts, failures, notes | collector | per run | n/a | weekly |

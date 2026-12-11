@@ -11,6 +11,8 @@ quantitative studies, economic data, and international economics.
 - docs/            methodology and conventions
 - FINDINGS.md      machine-readable summary of every study and note (see below)
 - scripts/         repo tooling (check_findings.py)
+- catch/           data catch: weekly collector of first prints, revisions, manual consensus and market reactions (see catch/README.md; tables in data/catch/, exports in exports/)
+- exports/         machine-readable exports for downstream readers (indicator YAMLs, catch_manifest.json)
 
 ## Studies
 

@@ -1,0 +1,24 @@
+id: ISM_MFG
+name: ISM Manufacturing PMI
+agency: ISM
+fred_series: null
+fred_release_id: null
+frequency: monthly
+units: index (diffusion, 50 = no change)
+default_transform: level
+surprise_unit: index points
+tier: 1
+visibility: public
+actual_scale: 1
+actual_round: 1
+typical_time_et: '10:00'
+pack_indicator: ISM_Manufacturing_PMI
+pack_scale: 1
+schedule_rule: first business day of the month after the reference month (second business day in January), 10:00 ET, unless the NYSE is closed (stated on ismworld.org)
+ism_page: https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/pmi/{month}/
+verified:
+  series_title: null
+  release_name: ISM Manufacturing PMI Report
+  note: 'Not on FRED: fred.stlouisfed.org/series/NAPM redirects to the 2016 notice that ISM data was removed from FRED.'
+  verified_on: '2026-12-11'
+  method: FRED series page check

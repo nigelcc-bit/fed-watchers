@@ -1,0 +1,21 @@
+id: PAYEMS
+name: Nonfarm payrolls
+agency: BLS
+fred_series: PAYEMS
+fred_release_id: 50
+frequency: monthly
+units: thousands of persons, SA
+default_transform: mom_change
+surprise_unit: thousands of jobs (m/m change)
+tier: 1
+visibility: public
+actual_scale: 1
+actual_round: 0
+typical_time_et: '08:30'
+pack_indicator: Nonfarm_Payrolls
+pack_scale: 0.001
+verified:
+  series_title: All Employees, Total Nonfarm
+  release_name: Employment Situation
+  verified_on: '2026-12-11'
+  method: FRED series page title and its rid= release link; release page title (fredgraph/HTML, no API key)
