@@ -20,3 +20,5 @@ jobs:
         run: python -m pytest -q tests/test_check_findings.py
       - name: Test the data catch (offline)
         run: python -m pytest -q catch/tests/
+      - name: Test the data explorer loader
+        run: python -m pytest -q tools/explorer/tests/
