@@ -1,0 +1,16 @@
+id: ISM_SVC
+name: ISM Services PMI
+source: ism
+source_id: ISM_SVC
+tier: 1
+visibility: public
+frequency: monthly
+units: index (diffusion, 50 = no change)
+transforms_available:
+- yoy_pct
+- mom_change
+- mom_pct
+- zscore_10y
+- rebase_100
+note: Not on FRED. Forward actuals only (ISM public report page or manual entry);
+  history is licensed.

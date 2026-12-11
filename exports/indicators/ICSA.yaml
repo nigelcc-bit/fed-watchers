@@ -1,0 +1,14 @@
+id: ICSA
+name: Initial jobless claims
+source: fred
+source_id: ICSA
+tier: 1
+visibility: public
+frequency: weekly
+units: number, SA
+transforms_available:
+- yoy_pct
+- mom_change
+- mom_pct
+- zscore_10y
+- rebase_100

@@ -1,0 +1,14 @@
+id: UNRATE
+name: Unemployment rate
+source: fred
+source_id: UNRATE
+tier: 1
+visibility: public
+frequency: monthly
+units: percent, SA
+transforms_available:
+- yoy_pct
+- mom_change
+- mom_pct
+- zscore_10y
+- rebase_100

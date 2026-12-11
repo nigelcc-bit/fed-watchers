@@ -1,0 +1,14 @@
+id: PAYEMS
+name: Nonfarm payrolls
+source: fred
+source_id: PAYEMS
+tier: 1
+visibility: public
+frequency: monthly
+units: thousands of persons, SA
+transforms_available:
+- yoy_pct
+- mom_change
+- mom_pct
+- zscore_10y
+- rebase_100

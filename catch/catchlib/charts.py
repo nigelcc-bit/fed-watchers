@@ -51,7 +51,8 @@ def surprise_grid(col, stem):
         n_with += int(np.sum(~np.isnan(np.array(vals, dtype=float))))
         ax.axhline(0, color=hc.GREY, lw=0.8)
         last = rows[-1]["actual"] if f.shape[0] else np.nan
-        ax.set_title(f"{sid}\nlatest {last:g} ({e['surprise_unit']})" if not np.isnan(last) else f"{sid}\nno prints",
+        nd = int(e.get("actual_round", 1))
+        ax.set_title(f"{sid}\nlatest {last:,.{nd}f} ({e['surprise_unit']})" if not np.isnan(last) else f"{sid}\nno prints",
                      fontsize=8, loc="left")
         ax.set_xticks(x)
         ax.set_xticklabels(labels, rotation=90, fontsize=6)
@@ -120,7 +121,8 @@ def payrolls_vs_core_cpi(col, stem, months=120):
     ax.set_ylabel("Payrolls m/m change (thousands)")
     ax.axhline(0, color=hc.GREY, lw=0.8)
     ax2 = ax.twinx()
-    ax2.plot(x, df.core_cpi_yoy_pct, color=hc.ORANGE, lw=2, label="Core CPI: y/y %, from index (right, CPILFESL)")
+    ax2.plot(x, df.core_cpi_yoy_pct, color=hc.ORANGE, lw=2, marker="o", ms=2.5,
+             label="Core CPI: y/y %, from index (right, CPILFESL)")
     ax2.set_ylabel("Core CPI y/y (%)", color=hc.ORANGE)
     ax2.spines["top"].set_visible(False)
     step = max(1, len(df) // 10)
@@ -132,10 +134,14 @@ def payrolls_vs_core_cpi(col, stem, months=120):
               fontsize=7.5)
     ax.set_ylim(-600, 1100)
     last = df.dropna().iloc[-1] if len(df.dropna()) else None
-    sub = "Current vintages; payrolls axis clipped at -600k/+1,100k (2020 swings run off the chart)"
+    sub = "Current vintages; payrolls axis clipped at -600k/+1,100k"
     if last is not None:
-        sub += f"; latest {df.dropna().index[-1]:%b %Y}: {last.payrolls_mom_k:+.0f}k, core CPI {last.core_cpi_yoy_pct:.1f}% y/y"
-    hc._finish(fig, ax, "Payrolls m/m change vs core CPI y/y", sub, "FRED PAYEMS, CPILFESL", stem,
+        sub += f"; latest {df.dropna().index[-1]:%b %Y}: {last.payrolls_mom_k:+.0f}k, core {last.core_cpi_yoy_pct:.1f}% y/y"
+    gaps = [d.strftime("%b %Y") for d, v in df.core_cpi_yoy_pct.items() if pd.isna(v)]
+    src = "FRED PAYEMS, CPILFESL"
+    if gaps:
+        src += f". Core CPI y/y missing for {', '.join(gaps)}: the index or its value 12 months earlier is absent on FRED"
+    hc._finish(fig, ax, "Payrolls m/m change vs core CPI y/y", sub, src, stem,
                "dual-axis time series; transforms labelled on each axis")
     return df
 

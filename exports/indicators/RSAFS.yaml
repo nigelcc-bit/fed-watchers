@@ -1,0 +1,14 @@
+id: RSAFS
+name: Retail sales (advance)
+source: fred
+source_id: RSAFS
+tier: 1
+visibility: public
+frequency: monthly
+units: millions of dollars, SA
+transforms_available:
+- yoy_pct
+- mom_change
+- mom_pct
+- zscore_10y
+- rebase_100

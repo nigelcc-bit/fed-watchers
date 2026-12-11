@@ -55,7 +55,9 @@ The key is passed as the `api_key` query parameter, and every request also sends
 | Manufacturing report | `https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/pmi/<month>/` | Public page with the headline PMI ("The Manufacturing PMI registered 55.4 percent in November") and the next release date |
 | Services report | `https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/services/<month>/` | Same, for Services |
 
-Only the current headline is taken, and only going forward. ISM history is licensed and stays local.
+Only the current headline is taken, and only going forward.
+
+**Intermittent login redirect.** On 11 Dec 2026 the same report URL sometimes answered 200 with the full report and sometimes 302-redirected to an SSO login on `ecommerce.ismworld.org`. That host is not on this environment's allowed hosts. When the redirect happens, the run logs an ISM failure and ISM is manual for that week (enter the actual with `--actual`). The collector sends its default client headers and does not try to get around the login. ISM history is licensed and stays local.
 
 **Release timing.** ISM's pages say Manufacturing is released at 10:00 ET on the first business day of the month and Services on the third, with January one business day later, unless the NYSE is closed. The registry encodes this as `schedule_rule`.
 
@@ -72,3 +74,5 @@ DGS2, DGS10, DFII10, T10YIE and SP500. Start dates are in `DEPTH.md`. FRED's SP5
 | `home.treasury.gov` | Blocked by this environment's network proxy. Not needed: Treasury yields come from FRED |
 | Philadelphia Fed Real-Time Data Set (RTDSM) | Optional cross-check. Not attempted, because `www.philadelphiafed.org` is not on this environment's allowed hosts |
 | `api.stlouisfed.org` | Reachable but needs a registered key (none set) |
+| `ecommerce.ismworld.org` | ISM's SSO login, which the report pages sometimes redirect to. Blocked by this environment's network proxy |
+| FRED calendar for 2027 | Lists no dates yet (checked 11 Dec 2026). January 2027 FRED-series releases are therefore not in `releases` until FRED publishes them or a `FRED_API_KEY` is set. ISM's next dates come from ISM's own pages |
