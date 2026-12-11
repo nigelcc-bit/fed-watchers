@@ -1,5 +1,5 @@
 # Findings: fed-watchers
-Last updated: 2026-12-09
+Last updated: 2026-12-11
 
 ## domestic/quantitative/2026-11-peak-hawk-or-2018
 Status: complete | Run: 2026-12-09 | Source: domestic/quantitative/2026-11-peak-hawk-or-2018/RESULT.md
@@ -170,7 +170,7 @@ Status: complete | Run: 2026-12-09 | Source: domestic/qualitative/2026-11-25-pea
 Moved to https://github.com/nigelcc-bit/useless-data/tree/main/quick-lookups/2026-11-27-token-pricing
 
 ## domestic/quantitative/2026-12-hike-and-equities
-Status: interim | Run: 2026-12-09 | Source: domestic/quantitative/2026-12-hike-and-equities/RESULT.md
+Status: interim | Run: 2026-12-11 | Source: domestic/quantitative/2026-12-hike-and-equities/RESULT.md
 ```yaml
 - id: fw-2026-12-hike-and-equities-h5-surprise-not-hike
   study: domestic/quantitative/2026-12-hike-and-equities
@@ -186,7 +186,7 @@ Status: interim | Run: 2026-12-09 | Source: domestic/quantitative/2026-12-hike-a
   confidence: "55%"
   numbers: ["-0.16%", "-0.34%", "+10bp", "-0.05%"]
   source_file: domestic/quantitative/2026-12-hike-and-equities/RESULT.md
-  run_date: 2026-12-09
+  run_date: 2026-12-11
   valid_until: null
   owner: fx-115
   links_to: [fw-2026-12-hike-and-equities-h6-real-vs-breakeven]
@@ -202,10 +202,11 @@ Status: interim | Run: 2026-12-09 | Source: domestic/quantitative/2026-12-hike-a
   key_stats:
     - "real yields up 10bp: stocks about 0.19% lower"
     - "inflation expectations up 10bp: stocks about 0.64% higher"
+    - "gap holds without 2008-09: p 0.015"
   confidence: "65%"
-  numbers: ["-0.19%", "+0.64%", "+10bp"]
+  numbers: ["-0.19%", "+0.64%", "+10bp", "2008-09", "0.015"]
   source_file: domestic/quantitative/2026-12-hike-and-equities/RESULT.md
-  run_date: 2026-12-09
+  run_date: 2026-12-11
   valid_until: null
   owner: fx-115
   links_to: [fw-2026-12-hike-and-equities-h5-surprise-not-hike]
@@ -224,7 +225,7 @@ Status: interim | Run: 2026-12-09 | Source: domestic/quantitative/2026-12-hike-a
   confidence: "50%"
   numbers: ["17 events 2014-03-19 to 2026-06-17", "8/10", "5/7"]
   source_file: domestic/quantitative/2026-12-hike-and-equities/RESULT.md
-  run_date: 2026-12-09
+  run_date: 2026-12-11
   valid_until: 2027-02-05
   owner: fx-115
   links_to: [fw-2026-11-peak-hawk-or-2018-h3-2018-analogy]
@@ -242,7 +243,7 @@ Status: interim | Run: 2026-12-09 | Source: domestic/quantitative/2026-12-hike-a
   confidence: "55%"
   numbers: ["+9bp to +16bp", "+10bp"]
   source_file: domestic/quantitative/2026-12-hike-and-equities/RESULT.md
-  run_date: 2026-12-09
+  run_date: 2026-12-11
   valid_until: null
   owner: fx-115
   links_to: [fw-2026-12-hike-and-equities-h5-surprise-not-hike]
@@ -262,7 +263,7 @@ Status: interim | Run: 2026-12-09 | Source: domestic/quantitative/2026-12-hike-a
   confidence: null
   numbers: ["-6.8bp", "+5.0", "+14.9", "-7bp", "+1.2bp", "4"]
   source_file: domestic/quantitative/2026-12-hike-and-equities/RESULT.md
-  run_date: 2026-12-09
+  run_date: 2026-12-11
   valid_until: 2027-01-08
   owner: fx-115
   links_to: [fw-2026-12-hike-and-equities-h5-surprise-not-hike]
@@ -274,15 +275,15 @@ Status: interim | Run: 2026-12-09 | Source: domestic/quantitative/2026-12-hike-a
   topic: fed-policy
   hypothesis: "The 9 Dec market reaction matches one of the pre-registered reads: priced in, guidance shock, growth scare or misattribution."
   verdict: interim
-  finding: "None hit so far: the 2027 dot rose 50bp, yet the S&P moved +0.01% and AI suppliers beat equal-weight stocks by +3.74pp; the 2y move is pending."
+  finding: "No read hit, but the day looked priced in: the 4.625 dot matched market pricing, the 2y fell 5bp and the S&P moved +0.01%; the growth-scare credit leg is pending."
   key_stats:
-    - "median 2027 dot up 50bp to 4.625"
+    - "2y -5bp, 10y -9bp, of which real yields -7bp"
     - "S&P +0.01% on the day"
-    - "AI suppliers minus equal-weight S&P +3.74pp"
+    - "AI suppliers minus equal-weight S&P +3.75pp, mostly company news"
   confidence: null
-  numbers: ["50bp", "4.625", "+0.01%", "+3.74pp", "2027", "2"]
+  numbers: ["4.625", "-5bp", "+0.01%", "-9bp", "-7bp", "+3.75pp", "2", "10"]
   source_file: domestic/quantitative/2026-12-hike-and-equities/RESULT.md
-  run_date: 2026-12-09
+  run_date: 2026-12-11
   valid_until: 2026-12-16
   owner: fx-115
   links_to: [fw-2026-11-peak-hawk-or-2018-h1-peak-hawk, fw-2026-12-hike-and-equities-h5-surprise-not-hike]

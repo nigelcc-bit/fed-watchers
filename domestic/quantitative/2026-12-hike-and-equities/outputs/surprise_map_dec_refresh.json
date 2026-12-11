@@ -1,0 +1,42 @@
+{
+ "run_utc": "2026-12-09T22:28:08Z",
+ "fred_last_dgs2": "2026-12-08",
+ "dgs2_path_since_1dec": {
+  "2026-12-01": 4.84,
+  "2026-12-02": 4.86,
+  "2026-12-03": 4.86,
+  "2026-12-04": 4.79,
+  "2026-12-07": 4.79,
+  "2026-12-08": 4.83
+ },
+ "beta_2y10y_2026": {
+  "new": 0.75,
+  "se": 0.035,
+  "n": 233,
+  "old": 0.745
+ },
+ "jobs_4dec_out_of_sample": {
+  "date": "2026-12-04",
+  "z_nfp": -1.342,
+  "z_ur": -0.961,
+  "actual_d2y_bp": -7.0,
+  "actual_d10y_bp": -7.0,
+  "predictions_bp": {
+   "payrolls_only": -5.55,
+   "unemployment_only": 7.98,
+   "joint": 1.2
+  },
+  "errors_bp": {
+   "payrolls_only": -1.45,
+   "unemployment_only": -14.98,
+   "joint": -8.2
+  },
+  "sign_right": {
+   "payrolls_only": true,
+   "unemployment_only": false,
+   "joint": false
+  },
+  "not_in_model": "revisions to Sep+Oct (-78k as provided by the user) and wages; one event, not a test"
+ },
+ "fits_source": "outputs/data_surprise_map.csv (run 2026-12-01, pack consensus); not refit: pack not attached"
+}

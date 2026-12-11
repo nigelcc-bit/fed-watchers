@@ -26,3 +26,6 @@ S4_Core_CPI_YoY,S4,"d2y per 1-sigma surprise, current 36m: +2.80bp (prior +2.87)
 S4_joint_NFP+Unemployment,S4,joint same-day fit: Nonfarm_Payrolls +3.99bp; Unemployment_Rate -5.92bp,35,descriptive,,,2026-12-01T07:40:52Z
 S4_joint_CPI MoM+Core CPI MoM,S4,joint same-day fit: CPI_MoM +2.13bp; Core_CPI_MoM +2.88bp,34,descriptive,,,2026-12-01T07:40:52Z
 S4_beta_2y10y,S4,"2y-10y beta, 2026 daily: 0.74",226,descriptive,,,2026-12-01T07:40:52Z
+S4_beta_2y10y_refresh,S4,"2y-10y beta, 2026 daily to 2026-12-08: 0.75 (was 0.74)",233,descriptive,,S4,2026-12-09T22:28:08Z
+S4_oos_jobs_20261204,S4,"4 Dec jobs day out of sample: actual -7.0bp vs joint +1.2, payrolls-only -5.5, unemployment-only +8.0",1,descriptive,,S4,2026-12-09T22:28:08Z
+H6_diff_ex_2008_09,H6,bR - bB ex 2008-09: OLS -0.0760 (p 0.0149) vs t -0.0754; tail HOLDS,174,0.014889065371586296,,H6-robustness,2026-12-11T01:13:22Z

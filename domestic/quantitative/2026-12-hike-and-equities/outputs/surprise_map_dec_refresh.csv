@@ -1,0 +1,10 @@
+rank_current,label,indicator,n_current,b_current,ci90_lo,ci90_hi,b_current_tfit,b_current_drop_largest,b_prior,rank_prior,verdict,p_diff,bh_p_diff,d10y_per_1sigma_bp
+1,Unemployment rate,Unemployment_Rate,35,-6.79,-10.93,-2.66,-5.87,-6.92,-4.14,2,WEAK,0.69,0.98,-5.10
+2,Nonfarm payrolls,Nonfarm_Payrolls,35,4.98,1.75,8.20,4.10,6.35,14.93,1,KILLED,0.07,0.31,3.73
+3,Core CPI m/m,Core_CPI_MoM,34,4.37,2.51,6.22,4.12,4.41,3.09,5,WEAK,0.61,0.98,3.27
+4,CPI m/m,CPI_MoM,34,4.29,1.98,6.60,4.09,5.18,3.21,3,WEAK,0.69,0.98,3.22
+5,ISM manufacturing,ISM_Manufacturing_PMI,36,3.33,1.23,5.42,3.31,4.84,2.09,8,WEAK,0.54,0.98,2.50
+6,ISM services,ISM_Services_PMI,36,3.18,1.01,5.35,2.51,3.41,3.12,4,WEAK,0.98,0.98,2.39
+7,JOLTS openings,JOLTS_Job_Openings,35,3.14,2.09,4.19,3.14,3.74,0.56,9,HOLDS,0.02,0.17,2.36
+8,CPI y/y,CPI_YoY,34,3.11,1.17,5.05,2.82,4.38,2.91,6,WEAK,0.93,0.98,2.33
+9,Core CPI y/y,Core_CPI_YoY,34,2.80,0.57,5.02,2.46,4.40,2.87,7,KILLED,0.98,0.98,2.10
