@@ -1,0 +1,24 @@
+id: ISM_SVC
+name: ISM Services PMI
+agency: ISM
+fred_series: null
+fred_release_id: null
+frequency: monthly
+units: index (diffusion, 50 = no change)
+default_transform: level
+surprise_unit: index points
+tier: 1
+visibility: public
+actual_scale: 1
+actual_round: 1
+typical_time_et: '10:00'
+pack_indicator: ISM_Services_PMI
+pack_scale: 1
+schedule_rule: third business day of the month after the reference month (fourth business day in January), 10:00 ET, unless the NYSE is closed (stated on ismworld.org)
+ism_page: https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/services/{month}/
+verified:
+  series_title: null
+  release_name: ISM Services PMI Report
+  note: Not on FRED (see ISM_MFG).
+  verified_on: '2026-12-11'
+  method: FRED series page check

@@ -1,0 +1,50 @@
+{
+  "generated_at": "2026-12-11T03:24:54Z",
+  "last_run": "2026-12-11T03:24:54Z",
+  "last_run_mode": "week",
+  "tables": {
+    "releases": {
+      "path": "data/catch/releases.parquet",
+      "rows": 4657
+    },
+    "observations": {
+      "path": "data/catch/observations.parquet",
+      "rows": 51802
+    },
+    "first_prints": {
+      "path": "data/catch/first_prints.parquet",
+      "rows": 4404
+    },
+    "revisions": {
+      "path": "data/catch/revisions.parquet",
+      "rows": 0
+    },
+    "reactions": {
+      "path": "data/catch/reactions.parquet",
+      "rows": 3903
+    },
+    "surprises": {
+      "path": "data/catch/surprises.parquet",
+      "rows": 0
+    },
+    "run_log": {
+      "path": "data/catch/run_log.parquet",
+      "rows": 3
+    }
+  },
+  "consensus_csv": "catch/consensus/consensus.csv",
+  "surprise_sd": "catch/derived/surprise_sd.csv",
+  "registry": "catch/registry/",
+  "indicators": [
+    "exports/indicators/CPIAUCSL.yaml",
+    "exports/indicators/CPILFESL.yaml",
+    "exports/indicators/ICSA.yaml",
+    "exports/indicators/ISM_MFG.yaml",
+    "exports/indicators/ISM_SVC.yaml",
+    "exports/indicators/JTSJOL.yaml",
+    "exports/indicators/PAYEMS.yaml",
+    "exports/indicators/PCEPILFE.yaml",
+    "exports/indicators/RSAFS.yaml",
+    "exports/indicators/UNRATE.yaml"
+  ]
+}

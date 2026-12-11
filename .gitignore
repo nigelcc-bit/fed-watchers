@@ -27,3 +27,7 @@ data/raw/fomc_calendar/*.htm
 
 # user data pack (payroll revisions Q5): raw stays local
 data/raw/payroll_revisions_q5/
+
+# pytest
+.pytest_cache/
+*.tmp

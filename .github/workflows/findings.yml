@@ -13,8 +13,10 @@ jobs:
         with:
           python-version: "3.12"
       - name: Install dependencies
-        run: python -m pip install pyyaml pytest
+        run: python -m pip install pyyaml pytest pandas pyarrow requests matplotlib
       - name: Check FINDINGS.md
         run: python scripts/check_findings.py
       - name: Test the checker
         run: python -m pytest -q tests/test_check_findings.py
+      - name: Test the data catch (offline)
+        run: python -m pytest -q catch/tests/

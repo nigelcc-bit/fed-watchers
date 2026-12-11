@@ -1,0 +1,21 @@
+id: JTSJOL
+name: JOLTS job openings
+agency: BLS
+fred_series: JTSJOL
+fred_release_id: 192
+frequency: monthly
+units: thousands, SA
+default_transform: level
+surprise_unit: thousands of openings
+tier: 1
+visibility: public
+actual_scale: 1
+actual_round: 0
+typical_time_et: '10:00'
+pack_indicator: JOLTS_Job_Openings
+pack_scale: 0.001
+verified:
+  series_title: 'Job Openings: Total Nonfarm'
+  release_name: Job Openings and Labor Turnover Survey
+  verified_on: '2026-12-11'
+  method: FRED series page title and its rid= release link; release page title (fredgraph/HTML, no API key)

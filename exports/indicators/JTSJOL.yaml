@@ -1,0 +1,14 @@
+id: JTSJOL
+name: JOLTS job openings
+source: fred
+source_id: JTSJOL
+tier: 1
+visibility: public
+frequency: monthly
+units: thousands, SA
+transforms_available:
+- yoy_pct
+- mom_change
+- mom_pct
+- zscore_10y
+- rebase_100

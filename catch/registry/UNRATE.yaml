@@ -1,0 +1,21 @@
+id: UNRATE
+name: Unemployment rate
+agency: BLS
+fred_series: UNRATE
+fred_release_id: 50
+frequency: monthly
+units: percent, SA
+default_transform: level
+surprise_unit: percent
+tier: 1
+visibility: public
+actual_scale: 1
+actual_round: 1
+typical_time_et: '08:30'
+pack_indicator: Unemployment_Rate
+pack_scale: 1
+verified:
+  series_title: Unemployment Rate
+  release_name: Employment Situation
+  verified_on: '2026-12-11'
+  method: FRED series page title and its rid= release link; release page title (fredgraph/HTML, no API key)

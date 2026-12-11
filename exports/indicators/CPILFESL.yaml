@@ -1,0 +1,14 @@
+id: CPILFESL
+name: Core CPI (less food and energy)
+source: fred
+source_id: CPILFESL
+tier: 1
+visibility: public
+frequency: monthly
+units: index 1982-1984=100, SA
+transforms_available:
+- yoy_pct
+- mom_change
+- mom_pct
+- zscore_10y
+- rebase_100

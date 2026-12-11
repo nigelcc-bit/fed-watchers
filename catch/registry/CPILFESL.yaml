@@ -1,0 +1,21 @@
+id: CPILFESL
+name: Core CPI (less food and energy)
+agency: BLS
+fred_series: CPILFESL
+fred_release_id: 10
+frequency: monthly
+units: index 1982-1984=100, SA
+default_transform: mom_pct
+surprise_unit: percent (m/m)
+tier: 1
+visibility: public
+actual_scale: 1
+actual_round: 1
+typical_time_et: '08:30'
+pack_indicator: Core_CPI_MoM
+pack_scale: 1
+verified:
+  series_title: 'Consumer Price Index for All Urban Consumers: All Items Less Food and Energy in U.S. City Average'
+  release_name: Consumer Price Index
+  verified_on: '2026-12-11'
+  method: FRED series page title and its rid= release link; release page title (fredgraph/HTML, no API key)

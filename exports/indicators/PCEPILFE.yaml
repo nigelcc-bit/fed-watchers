@@ -1,0 +1,14 @@
+id: PCEPILFE
+name: Core PCE price index
+source: fred
+source_id: PCEPILFE
+tier: 1
+visibility: public
+frequency: monthly
+units: index 2017=100, SA
+transforms_available:
+- yoy_pct
+- mom_change
+- mom_pct
+- zscore_10y
+- rebase_100
