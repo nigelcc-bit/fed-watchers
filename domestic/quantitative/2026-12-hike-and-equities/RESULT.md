@@ -387,3 +387,77 @@ End-2027 implied: 4.600 (4.465 on 25 Nov). Pricing has drifted hawkish since the
 - On 16 Dec: the HY 5-session leg of (c).
 - On 8 Jan and 5 Feb 2027: the (c) vs (d) FactSet reads.
 - By 27 Jan 2027: the reversal check.
+
+## 9 Dec scoring, completed with FRED (added 11 Dec 2026; rules unchanged, earlier section not edited)
+
+`run/score_dec9.py --dot2027 4.625` was rerun on 11 Dec after FRED published 9 Dec (`outputs/dec9_scoring.json`).
+
+| Leg (9 Dec vs 8 Dec close) | Move | Source |
+|---|---|---|
+| d2y | **-5bp** (4.83 to 4.78) | FRED DGS2 |
+| d10y | **-9bp** (5.01 to 4.92) | FRED DGS10 |
+| Real 10y (DFII10) | **-7bp** (2.88 to 2.81): **78%** of the 10y fall | FRED |
+| 10y breakeven (T10YIE) | **-2bp** (2.13 to 2.11) | FRED |
+| 2s10s | **-4bp** (flattened) | derived |
+| S&P 500 / RSP | +0.01% / +0.22% | Yahoo |
+| HY OAS | +5bp so far (3.60 on 8 Dec to 3.65 on 9 Dec); the 5-session window ends 16 Dec | FRED / ICE |
+
+The provisional 10y in the 9 Dec section (-6.7bp, CBOE ^TNX) understated the FRED move (-9bp).
+
+| Read | Formal score |
+|---|---|
+| (a) Priced in | **MISS.** The 2027 dot was 4.625, not 4.125. Separately, d2y was exactly -5bp (4.83 to 4.78), which fails the strict "abs(d2y) < 5bp" test. In floating point the scorer computes -4.99999, so the d2y leg alone would wrongly read as met; the dot leg decides the miss either way |
+| (b) Guidance shock | **MISS.** d2y was negative, not >= +5bp, and the 10y fell. Real yields did carry the move (78%), but downward |
+| (c) Growth scare | **2 of 3 legs met:** breakeven down (-2bp) and the curve flattened (-4bp). The HY leg (+15bp within 5 sessions) is **pending until 16 Dec**; +5bp so far |
+| (e) Misattribution | **MISS.** AI suppliers minus RSP was **+3.75pp** (the all-20 robustness: +2.62pp) |
+| Falsifier | **Not triggered.** S&P +0.01% |
+
+- **Expected vs actual S&P (H5 slope x d2y):** OLS **+0.08%** (t-fit +0.17%) vs actual **+0.01%**.
+  - Same sign, and within the +/-1pp band that read (b) would have used.
+  - The H5 sizing was right about the scale: rates fell a little and stocks barely moved.
+
+## Reviewer note (added 11 Dec 2026, post-results; pre-registered scores unchanged)
+
+- **What the rule compared:** read (a) compared the December 2027 dot with the **September SEP** (4.125).
+- **What the market had priced:** about **4.60** for end-2027 before the meeting. That is the ZQ-implied end-2027 rate from the 1 Dec snapshot in the "9 Dec priced path" section; no 8 Dec snapshot was taken.
+- So the **4.625 dot matched pricing**. The +50bp dot shift was news relative to September, but not relative to the market.
+- **Substantively, 9 Dec was closest to (a):**
+  - the hike was fully priced (Kuttner -0.35bp);
+  - the dot matched pricing;
+  - the 2y moved -5bp, right at the threshold, and **down**;
+  - the S&P was flat.
+- **The scores stay as pre-registered:** (a) MISS. This note records that the rule anchored on the wrong comparison, the September SEP instead of market pricing. A future read of this type should compare the dot with the pre-meeting priced path.
+
+## 10 Dec CPI: not appended (added 11 Dec 2026)
+
+- **Pack:** its rows for the 10 Dec release (CPI m/m, core CPI m/m, CPI y/y, core CPI y/y; reference month November) carry **no consensus and no actual**, because the pack was built on 1 Dec.
+- **BLS:** the website and the BLS public API are both blocked by this session's network settings (HTTP 403 at the proxy).
+- **Result:** following the rule "actuals from BLS or the pack only, consensus per pack", nothing was appended to `outputs/surprise_log.csv`, and **no predicted vs actual 2y move** can be reported.
+- **To do:** rerun `run/append_release.py --indicator CPI_MoM --actual <x> --date 2026-12-10` (and the same for Core_CPI_MoM, CPI_YoY, Core_CPI_YoY) once the pack is refreshed with the 10 Dec consensus and actuals.
+
+## H6 robustness: excluding 2008-09 (added 11 Dec 2026; logged deviation, not pre-registered)
+
+- **Run:** `run/h6_ex_crisis.py` on the frozen 1 Dec event panel, dropping the **16** FOMC days in 2008-2009 (n = **174**, vs 190).
+- **Ledger:** one row, family "H6-robustness", outside the pre-registered BH family.
+
+| | Full sample (reproduced) | Ex 2008-09 |
+|---|---|---|
+| bR, real (% S&P per bp) | -0.019 (p 0.20) | **-0.027** (p 0.14) |
+| bB, breakeven | +0.064 (p 0.11) | **+0.049** (p 0.16) |
+| **bR - bB**, OLS-HAC | -0.083 (p 0.012) | **-0.076** (p **0.015**) |
+| bR - bB, t-fit | -0.067 (p 0.0003) | **-0.075** (p **0.0001**) |
+| Tail label | HOLDS | **HOLDS** |
+
+- **The real-vs-breakeven gap holds without the crisis.** It shrinks by **8%** under OLS and grows under the t-fit.
+  - Per 10bp: real **-0.27%**, breakeven **+0.49%**.
+- **The crisis was not driving H6.** The H6 verdict (HOLDS) stands.
+- **9 Dec fits the sign:** real yields carried 78% of a 9bp fall in the 10y, and stocks did not fall.
+
+## Cohort split on 9 Dec: company-specific (added 11 Dec 2026)
+
+The two biggest movers had their own news that day, so the 9 Dec cohort split was mostly company-specific, not a Fed reaction:
+- **MU +11.1%:** the CHIPS Act restriction on share buybacks expired on 9 Dec, freeing its expanded buyback authorization of more than \$35 billion ([CNBC](https://www.cnbc.com/2026/12/09/stocks-moving-the-most-today-live-updates.html), [Motley Fool](https://www.fool.com/coverage/stock-market-today/2026/12/09/stock-market-today-dec-9-micron-jumps-as-chips-act-buyback-restriction-expires/)).
+- **MSFT -4.0%:** fell with a software selloff. Reports cite AI-related cyber concerns and an EU cloud gatekeeper rule ([Forbes](https://www.forbes.com/sites/zacharyfolk/2026/12/09/microsoft-falls-4-as-software-stocks-sink/)).
+- **Without MU,** the 15 other suppliers average about **+3.5%**, so the supplier lead survives MU. But name-specific news for the neoclouds (NBIS, IREN, CRWV) was not checked.
+
+Read (e) was a MISS either way.

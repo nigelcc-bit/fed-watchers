@@ -1,21 +1,45 @@
 {
  "date": "2026-12-09",
  "inputs": {
-  "d2y": null,
-  "d10y": null,
-  "dDFII10": null,
-  "dT10YIE": null,
-  "spx": 0.013503784693025267,
-  "rsp": 0.2293582802648242,
-  "ai_suppliers_ew": 3.9656465534204006,
-  "ai_all20_ew": 2.830334903325849,
+  "d2y": -4.999999999999982,
+  "d10y": -8.999999999999986,
+  "dDFII10": -6.999999999999984,
+  "dT10YIE": -2.0000000000000018,
+  "spx": 0.013638351555922412,
+  "rsp": 0.22040395363649434,
+  "ai_suppliers_ew": 3.9726194634010357,
+  "ai_all20_ew": 2.835913231310357,
   "hy_max_widening_5d_bp": null,
-  "curve_2s10s_change_bp": null,
+  "curve_2s10s_change_bp": -4.0000000000000036,
   "dot2027": 4.625
  },
- "reads": {},
+ "reads": {
+  "a_priced_in": {
+   "hit": false,
+   "needs": "",
+   "sp_beyond_minus1": false
+  },
+  "b_guidance_shock": {
+   "condition_met": false,
+   "real_share_of_d10y": null,
+   "expected_spx_ols": 0.08195759334375323,
+   "expected_spx_tfit": 0.16940314639836548,
+   "hit": false
+  },
+  "c_growth_scare": {
+   "dbe_negative": true,
+   "hy_widens_15bp_5d": null,
+   "curve_flattens": true,
+   "hit": null
+  },
+  "e_misattribution": {
+   "ai_minus_rsp": 3.7522155097645413,
+   "hit": false,
+   "robustness_all20_minus_rsp": 2.615509277673863
+  },
+  "falsifier_kills_a_and_e": false
+ },
  "pending": [
-  "d2y",
   "hy_5d"
  ]
 }
