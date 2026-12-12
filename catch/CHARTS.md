@@ -1,6 +1,6 @@
 # Data catch charts
 
-As of 2026-12-11.
+As of 2026-12-12.
 
 > **Data integrity:** All values come from the stored catch tables (FRED/ALFRED current and first vintages). Consensus is manual only; licensed pack consensus is never charted here.
 
