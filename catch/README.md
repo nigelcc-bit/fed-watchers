@@ -11,15 +11,39 @@ The backfill reaches as far back as free sources allow. A weekly run then keeps 
 
 Data lives in `data/catch/` as tidy Parquet. Every table is **append-only**: nothing stored is ever overwritten, and a correction is a new row. Readers take the latest row per key.
 
-## Weekly command
+## Weekly run: the Action collects, Claude reviews
 
-The scheduled task "fedwatcher data catch" runs every Saturday at 01:40 UTC. It runs this from the repo root, then opens a PR with whatever changed:
+**1. The GitHub Action collects (Saturdays 01:10 UTC).** `.github/workflows/data-catch.yml` runs on a schedule and can also be started by hand (Actions, data-catch, Run workflow). It:
+- installs `catch/requirements.txt` on Python 3.12;
+- runs the weekly command below;
+- runs `scripts/check_findings.py` and `pytest tests/ catch/tests/`;
+- if any data table changed, commits to a branch `data-catch/<date>` and opens a PR against `main`.
+
+The new `run_log` row alone does not count as a change. On a week with no new data, no PR is opened and that run's log stays in the Actions run page. The Action never merges.
+
+**2. The Saturday Claude task reviews (01:40 UTC).** The scheduled task "fedwatcher data catch" no longer collects. It reviews the Action's `data-catch/<date>` PR:
+- reads `WEEKLY.md`: new prints, revisions, reactions and failures;
+- checks that no stored row changed;
+- flags the releases still missing consensus;
+- comments on the PR.
+
+If the Action did not run or failed, the task can run the command itself as a fallback.
+
+**FRED_API_KEY.** The Action reads it from the repository secret `FRED_API_KEY`. If the secret is not set, the key is empty and the collector uses its keyless routes.
+
+The weekly command, run from the repo root:
 
 ```bash
 python catch/collect.py --week
 ```
 
-The command needs Python 3.11 or later, plus pandas, pyarrow, pyyaml, requests and matplotlib. It is idempotent: a repeat run on the same day adds only a `run_log` row.
+To install the dependencies in a fresh environment:
+
+```bash
+pip install -r catch/requirements.txt
+```
+
+The collector needs Python 3.11 or later. It is idempotent: a repeat run on the same day adds only a `run_log` row.
 
 Each run does the following:
 - reads the release calendar;

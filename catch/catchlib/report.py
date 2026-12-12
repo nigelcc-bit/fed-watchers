@@ -21,6 +21,22 @@ def _fmt(x, nd=1):
     return f"{x:,.{nd}f}"
 
 
+REACTION_COLS = [("d2y_bp", 1), ("d10y_bp", 1), ("dreal10_bp", 1), ("dbe10_bp", 1), ("spx_pct", 2)]
+
+
+def reaction_cells(xr):
+    """WEEKLY.md cells for one reaction row: five values, then the status.
+
+    A pending row shows n/a in every column. Its partial values (for example a breakeven
+    published before the nominal yields) are not shown until the whole row is filled.
+    """
+    if xr is None:
+        return ["n/a"] * len(REACTION_COLS) + ["not computed"]
+    if xr["status"] != "filled":
+        return ["n/a"] * len(REACTION_COLS) + [str(xr["status"])]
+    return [_fmt(xr[c], nd) for c, nd in REACTION_COLS] + ["filled"]
+
+
 def add_consensus_cmd(sid, d):
     return f"python catch/add_consensus.py --series {sid} --date {d} --value <x> --source \"<source>\""
 
@@ -54,8 +70,7 @@ def write_weekly(col, path=os.path.join(CATCH_DIR, "WEEKLY.md")):
             r.release_date, r.series_id, r.period[:7] if e["frequency"] == "monthly" else r.period, _fmt(a, nd),
             e["surprise_unit"], _fmt(s.consensus.iloc[0], nd) if len(s) else "none entered",
             _fmt(s.surprise.iloc[0], nd) if len(s) else "n/a",
-            *[_fmt(xr[c], 1) if xr is not None else "n/a" for c in ["d2y_bp", "d10y_bp", "dreal10_bp", "dbe10_bp"]],
-            _fmt(xr["spx_pct"], 2) if xr is not None else "n/a", xr["status"] if xr is not None else "not computed"]) + " |")
+            *reaction_cells(xr)]) + " |")
     lines += ["", "Actuals are computed from the first-print vintage with the registry's default transform "
               "(payrolls m/m change; CPI, core PCE and retail sales m/m %, rounded to 1 dp). Computed m/m % "
               "can differ from the agency's published rounded figure by 0.1.", ""]
