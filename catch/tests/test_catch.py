@@ -268,3 +268,34 @@ def test_alfred_down_falls_back_to_live(env):
     run(env, src=src, today=date(2027, 1, 9))
     fp = Store(env["data_dir"]).read("first_prints")
     assert (fp[(fp.series_id == "PAYEMS") & (fp.period == "2026-12-01")].source == "live").all()
+
+
+# ---- WEEKLY.md reaction cells ------------------------------------------------------
+def test_pending_reaction_shows_na_in_every_column():
+    from catchlib.report import reaction_cells
+
+    pending = pd.Series({"d2y_bp": np.nan, "d10y_bp": np.nan, "dreal10_bp": np.nan, "dbe10_bp": 2.0,
+                         "spx_pct": np.nan, "status": "pending"})
+    assert reaction_cells(pending) == ["n/a"] * 5 + ["pending"]
+    filled = pending.copy()
+    filled[["d2y_bp", "d10y_bp", "dreal10_bp", "spx_pct"]] = [-7.0, -3.0, -2.0, -1.4706]
+    filled["status"] = "filled"
+    assert reaction_cells(filled) == ["-7.0", "-3.0", "-2.0", "2.0", "-1.47", "filled"]
+    assert reaction_cells(None) == ["n/a"] * 5 + ["not computed"]
+
+
+def test_weekly_md_pending_row_has_no_partial_values(env):
+    class PartialMarket(FakeSources):
+        def current(self, sid):
+            df = super().current(sid)
+            if sid != "T10YIE":  # breakeven published for the last day, nominal yields and S&P not yet
+                df = df[df.period < self.mkt[-1]]
+            return df
+
+    src = PartialMarket()
+    src.vints[-1] = src.mkt[-1]  # latest PAYEMS release falls on the last market day
+    run(env, src=src)
+    rows = [l for l in open(env["weekly_path"]).read().splitlines() if l.startswith(f"| {src.mkt[-1]} | PAYEMS")]
+    assert rows, "expected the PAYEMS release row"
+    cells = [c.strip() for c in rows[0].strip("|").split("|")]
+    assert cells[-6:] == ["n/a"] * 5 + ["pending"]
