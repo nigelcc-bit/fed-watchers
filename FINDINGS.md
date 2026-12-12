@@ -351,3 +351,85 @@ Status: interim | Run: 2026-12-06 | Source: domestic/quantitative/2026-12-first-
   links_to: []
   people: []
 ```
+
+## domestic/quantitative/2026-12-hiking-into-supply
+Status: interim | Run: 2026-12-12 | Source: domestic/quantitative/2026-12-hiking-into-supply/RESULT.md
+```yaml
+- id: fw-2026-12-hiking-into-supply-h1-where-we-are
+  study: domestic/quantitative/2026-12-hiking-into-supply
+  type: quant
+  region: US
+  topic: inflation
+  hypothesis: "Demand-driven core PCE inflation is at or above the level consistent with 2% inflation, so the Fed is not hiking into a supply shock."
+  verdict: supported
+  finding: "Yes on the SF Fed split: demand-driven core is 1.27pp, about double its 0.62pp on-target average, rising 3 months in a row; supply's share is 33%."
+  key_stats:
+    - "demand-driven core: 1.27pp"
+    - "on-target average: 0.62pp"
+    - "supply share: 33%, 13th percentile"
+  confidence: "70%"
+  numbers: ["1.27pp", "0.62pp", "3 months in a row", "33%", "13th percentile"]
+  source_file: domestic/quantitative/2026-12-hiking-into-supply/RESULT.md
+  run_date: 2026-12-12
+  valid_until: 2026-12-31
+  owner: fx-115
+  links_to: [fw-2026-12-hiking-into-supply-h4-stress-after-hikes]
+  people: []
+- id: fw-2026-12-hiking-into-supply-h2-momentum
+  study: domestic/quantitative/2026-12-hiking-into-supply
+  type: quant
+  region: US
+  topic: inflation
+  hypothesis: "When inflation is supply-heavy and 3-month core runs below the annual rate, core inflation is more likely to fall 0.3pp within 6 months."
+  verdict: weak
+  finding: "Slightly: falls followed 22/50 such episodes against a 32.6% base rate, which fails the false-discovery check; today meets neither condition."
+  key_stats:
+    - "22/50 episodes vs 32.6% base"
+    - "posterior range 33.1% to 55.6%"
+  confidence: "55%"
+  numbers: ["22/50", "32.6%", "33.1% to 55.6%"]
+  source_file: domestic/quantitative/2026-12-hiking-into-supply/RESULT.md
+  run_date: 2026-12-12
+  valid_until: null
+  owner: fx-115
+  links_to: []
+  people: []
+- id: fw-2026-12-hiking-into-supply-h3-markets
+  study: domestic/quantitative/2026-12-hiking-into-supply
+  type: quant
+  region: US
+  topic: equities
+  hypothesis: "Hawkish rate surprises hurt stocks more on Fed days when inflation is supply-driven."
+  verdict: killed
+  finding: "No: the interaction is +0.041 with an interval of -0.084 to +0.165, and it flips sign in the fat-tail fit."
+  key_stats:
+    - "supply regime: -0.21% per 10bp"
+    - "demand regime: -0.30% per 10bp"
+  confidence: "70%"
+  numbers: ["+0.041", "-0.084 to +0.165", "-0.21%", "-0.30%", "+10bp"]
+  source_file: domestic/quantitative/2026-12-hiking-into-supply/RESULT.md
+  run_date: 2026-12-12
+  valid_until: null
+  owner: fx-115
+  links_to: [fw-2026-12-hike-and-equities-h6-real-vs-breakeven]
+  people: []
+- id: fw-2026-12-hiking-into-supply-h4-stress-after-hikes
+  study: domestic/quantitative/2026-12-hiking-into-supply
+  type: quant
+  region: US
+  topic: financial-conditions
+  hypothesis: "Financial stress rises more after Fed hikes when inflation is supply-driven."
+  verdict: killed
+  finding: "No: after 52 hikes since 1994, financial conditions tightened less in supply regimes, -0.029 on NFCI at 8 weeks, and HY spreads 5.5bp less."
+  key_stats:
+    - "NFCI gap at 8 weeks: -0.029"
+    - "HY spread gap: -5.5bp"
+  confidence: "70%"
+  numbers: ["52 hikes", "since 1994", "-0.029", "-5.5bp", "8 weeks"]
+  source_file: domestic/quantitative/2026-12-hiking-into-supply/RESULT.md
+  run_date: 2026-12-12
+  valid_until: null
+  owner: fx-115
+  links_to: [fw-2026-12-hiking-into-supply-h1-where-we-are]
+  people: []
+```

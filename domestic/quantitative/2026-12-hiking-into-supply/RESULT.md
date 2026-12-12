@@ -1,0 +1,149 @@
+# Result: Hiking into supply?
+
+Run 2026-12-12. Pre-registration: [PREREGISTRATION.md](PREREGISTRATION.md) (committed before any outcome was computed). Charts: [CHARTS.md](CHARTS.md). Every test: [outputs/ledger.csv](outputs/ledger.csv). Code: `run/analysis.py`, `run/charts.py`.
+
+## Conclusion
+
+**No, on the SF Fed split the Fed is not hiking into a supply shock, and in this sample history does not show stress flaring more after hikes in supply-driven regimes.**
+
+- **Today's mix is demand-heavy.** Demand-driven core is **1.27pp** of **3.26%** core PCE (Oct 2026), about double its **0.62pp** average in months when core was on target. The supply share is **33%**, the **13th percentile** since 1969. Reading **(b) persistent demand**.
+- **The "supply-shock mirage" argument is right on its own numbers:** demand alone, at 1.27pp, is above what is consistent with 2% inflation.
+- **Shapiro's stress channel did not show up here.** After 52 hikes since 1994, NFCI tightened *less* in supply regimes (**-0.029** at 8 weeks, p 0.13), and FOMC-day equity reactions do not depend on the supply share (interaction **+0.041**, 90% CI **-0.084 to +0.165**). Nothing survives the false-discovery check (9 tests, BH q = 0.10).
+- **Strongest rival: (d) measurement.** The ambiguous bucket is **0.91pp** (83rd percentile). If it were all supply, supply plus ambiguous would be **61%** of core, which is above the 49% supply-only median used here (not a like-for-like comparison). Revisions also rewrite the split. So "not a supply shock" depends on the SF Fed classification.
+- **(e) AI-category demand is untested.** The SF Fed file has no category detail; BEA NIPA tables 2.4.4U and 2.4.3U would be needed.
+
+**Would change if:**
+- **23 Dec 2026:** the Nov core PCE and the SF Fed update that follows. Demand-driven core **>= 1.35** and rising for a 4th month strengthens the hawks' case; **<= 1.20** strengthens the mirage case (see live test below).
+- **The next stress test:** a repeat of H4 on a different stress measure (for example the ANFCI or CCC-BB spread), or on Shapiro's own event set, finding g > 0.
+
+**Next step:** score the live test after the SF Fed's December update; pull BEA 2.4.4U/2.4.3U to test (e).
+
+**Data flags (binding on every number below):**
+- **Look-ahead:** the SF Fed split is the latest vintage, so historical shares are not what was known at the time. Every FOMC-day and hike-day share is lagged 2 months (m-2), which removes publication look-ahead but not revision look-ahead.
+- **Oct 2025 shutdown:** the latest y/y (Oct 2026) spans Oct 2025. The SF Fed file has no gap; the Atlanta Fed tracker is blank for Oct 2026. Whether median CPI's Oct 2025 value is imputed was not verified.
+- **ICE long history:** the licensed ICE BofA HY OAS file **was available** locally (1996-12-31 to 2026-11-27) and was used for H4; it is not committed. FRED's BAMLH0A0HYM2 only goes back to 2023-11-27.
+- **The 9 Dec 2026 hike is not in any test:** the event panel ends 2026-10-28 and its outcomes are not yet observed.
+
+## H1 Where we are (descriptive)
+
+```
+VERDICT: (b) PERSISTENT DEMAND | confidence 70%
+Claim: Demand-driven core PCE is at or above its target-consistent level, or rising for 3 months.
+Method: SF Fed Shapiro split; target band = months with core PCE 1.75-2.25%.
+Data: SF Fed core contributions Dec 1969 to Oct 2026 | Trials counted: 0 (descriptive)
+```
+
+| Measure | Oct 2026 | 3m change | 6m change | Percentile 1969+ | Percentile 1994+ |
+|---|---|---|---|---|---|
+| Demand-driven (pp) | **1.27** | **+0.12** | **+0.20** | **68th** | **92nd** |
+| Supply-driven (pp) | 1.08 | | | 43rd | |
+| Ambiguous (pp) | 0.91 | | | 83rd | |
+| Supply share of core | **33%** | | | **13th** | |
+
+- **Target-consistent level:** **0.62pp** mean (n = 123 months; 10th-90th percentile **0.25 to 0.93**). Today is above the top of that band.
+- **Path:** 1.15 (Jul), 1.20 (Aug), 1.26 (Sep), 1.27 (Oct): **rising 3 months in a row**. Both (b) triggers fire.
+- **Confidence 70%:** the reading is mechanical, but the split is a model estimate on revised data (cap 80%) and the ambiguous bucket is large.
+
+## H2 Momentum
+
+```
+VERDICT: WEAK | confidence 55%
+Claim: When the supply share is above its median and 3-month core is running below y/y, core y/y is more likely to fall >= 0.3pp within 6 months.
+Method: monthly 1969-2026, greedy thinning to non-overlapping 6-month windows, Beta(1,1) posterior, exact binomial vs the base rate, BH.
+Data: SF Fed core PCE; robustness on median CPI and trimmed-mean PCE | Trials counted: 2 in BH family, 4 robustness
+```
+
+| Claim | Raw c/n (thinned) | Posterior mean | 90% interval | P(> base) | Events to settle | Label |
+|---|---|---|---|---|---|---|
+| Base rate (all 677 months) | 32.6% | | | | | |
+| A: share high and 3m < y/y | **22/50** | **44.2%** | **33.1% to 55.6%** | 0.957 | about 66 more | WEAK (fails BH: p 0.097, BH p 0.39) |
+| B: A and demand rising | **10/25** | 40.7% | 25.8% to 56.4% | 0.80 | about 252 more | WEAK (BH p 0.72) |
+
+- **Effective N:** **50** for A and **25** for B, after thinning 173 and 55 overlapping qualifying months.
+- **A skeptical prior** centred on the base rate (10 virtual observations) gives 42.1% for A (WEAK) and 37.9% for B (KILLED).
+- **Robustness:** trimmed-mean PCE, A: 13/38, posterior 35.0% vs base 20.7%, p 0.046 (HOLDS on its own, not in BH); median CPI, A: 10/28, 36.7% vs 24.4% (WEAK).
+- **Today is in neither A nor B.** The supply share (33%) is below the median (49%), and 3-month core (3.61%) is above y/y (3.26%). So even a true H2 effect would not predict near-term disinflation now.
+
+## H3 Shapiro on markets
+
+```
+VERDICT: KILLED | confidence 70%
+Claim: Hawkish 2y surprises hurt stocks more on FOMC days when inflation is supply-driven (d2y x supply share < 0).
+Method: r_SPX on d2y, lagged supply share, d2y x share; OLS-HAC (NW lag 4) and Student-t EM fit (tail-audit).
+Data: 262 scheduled FOMC days 1994-02-04 to 2026-10-28 | Trials counted: 2 in BH family, 1 logged
+```
+
+| Coef | OLS (t-stat) | t-fit (t-stat) | Change | nu | Hill alpha |
+|---|---|---|---|---|---|
+| d2y (at mean share) | -0.027 (-1.54) | -0.044 (-6.39) | significance changes: WEAK | 2.9 | 3.0 to 3.8 |
+| **d2y x share** | **+0.041 (0.54)** | **-0.010 (-0.21)** | sign flips: KILLED | 2.9 | 3.0 to 3.8 |
+| H3-b: dDFII10 x share (2003+, n 190) | +0.040 (0.47) | -0.039 (-0.66) | sign flips: KILLED | 2.8 | 2.6 to 4.5 |
+
+- **Interaction: +0.041, 90% CI -0.084 to +0.165** (% S&P per bp of 2y per unit of share; p 0.59, BH p 0.72). Wrong sign for Shapiro under OLS, tiny and insignificant under the t-fit.
+- **By regime, per +10bp of 2y surprise:** supply regime **-0.21%** (90% CI -0.61% to +0.19%), demand regime **-0.30%** (90% CI -0.55% to -0.05%). If anything stocks reacted less in supply regimes.
+- **Tails:** nu about 2.9 and the LR test (35.8) rejects normality. Lowest-weight dates are 2008-03-18, 2008-12-16, 2011-08-09, 2007-12-11, 2009-01-28: crisis days, as expected.
+- **H3-b (link to hike-and-equities H6):** the real-yield channel does not depend on the supply share either (BH p 0.72). The breakeven interaction is also insignificant (logged only).
+
+## H4 Financial stress after tightening
+
+```
+VERDICT: KILLED | confidence 70%
+Claim: Financial stress rises more after tightening when inflation is supply-driven (supply minus demand regime > 0).
+Method: NFCI change at 4 and 8 weeks, ICE HY OAS change over 20 sessions; regressed on a supply-regime dummy (share at m-2 above its 1969-2026 median), OLS-HAC and t-fit; beta-binomial on thinned counts.
+Data: 52 target hikes 1994-2026 (25 supply, 27 demand); 41 hawkish FOMC days (d2y >= +5bp; 15 supply, 26 demand) | Trials counted: 5 in BH family, 5 logged
+```
+
+| Treatment | Outcome | Supply mean | Demand mean | **g (supply minus demand)** | p (OLS) | t-fit g | Tail-audit |
+|---|---|---|---|---|---|---|---|
+| Hikes | NFCI 4 weeks | +0.006 | +0.021 | **-0.015** | 0.13 | -0.023 | WEAK |
+| Hikes | NFCI 8 weeks | +0.008 | +0.037 | **-0.029** (90% CI -0.060 to +0.002) | 0.13 | -0.029 | HOLDS |
+| Hikes | HY OAS 20 sessions | -0.7bp | +4.8bp | **-5.5bp** | 0.57 | -7.9bp | WEAK |
+| Hawkish surprise | NFCI 8 weeks | +0.036 | +0.034 | +0.003 | 0.97 | -0.014 | KILLED |
+| Hawkish surprise | HY OAS 20 sessions | +18.0bp | -2.9bp | +20.9bp | 0.43 | -12.0bp | KILLED |
+
+- **Every hike outcome has the wrong sign for Shapiro.** Stress rose less after hikes in supply regimes. None is significant after BH (smallest BH p 0.39).
+- **Hawkish surprises:** the HY point estimate (+20.9bp) is in Shapiro's direction but flips sign under the t-fit (nu at the 2.05 floor; the lowest-weight events are 2008-09-16, 2007-10-31 and 2008-03-18). KILLED.
+- **Small-sample check (NFCI 4 weeks, thinned):** stress rose after **6 of 16** supply-regime hikes vs **14 of 20** demand-regime hikes; P(supply rate > demand rate) = **0.03**. The opposite of Shapiro's prediction, though hikes come from only six cycles.
+- **Secondary 1983+ hikes (94, NFCI only):** g -0.031 (4 weeks) and -0.033 (8 weeks), insignificant.
+- **Caveat on the replication:** this uses the prompt's summary of Shapiro (2023) and public stress measures; it is not his exact specification, which was not checked here.
+
+## H5 Wages (descriptive, no verdict)
+
+```
+VERDICT: DESCRIPTIVE | confidence n/a
+Claim: none (context for H1).
+Method: Pearson correlations of wages with demand-driven core at lags 0-12 (wages leading); percentiles since 1997.
+Data: Atlanta Fed Wage Growth Tracker 1997 to Nov 2026 (Oct 2026 blank) | Trials counted: 0
+```
+
+- **Overall wage growth:** **3.9%** (Nov 2026, 3ma), **58th percentile** since 1997.
+- **Job-switcher premium:** **0.9pp** (switchers 4.4% vs stayers 3.5%, 12ma), **64th percentile**.
+- **Levels:** the correlation with demand-driven core is **0.39** at lag 0 and fades to 0.13 at 12 months. The premium: 0.34 falling to 0.10.
+- **12-month changes:** 0.19 at lag 0, turning negative beyond 3 months (-0.21 at 12). Wages do not lead demand-driven inflation in this data.
+- **Read:** wages are mid-range, not running hot, while demand-driven inflation is high. That argues against a wage-led demand story but says nothing about other demand sources such as (e).
+
+## False-discovery check (BH, q = 0.10, 9 tests)
+
+| Test | p | BH p |
+|---|---|---|
+| H2 A | 0.097 | 0.39 |
+| H2 B | 0.52 | 0.72 |
+| H3 a (d2y x share) | 0.59 | 0.72 |
+| H3 b (dDFII10 x share) | 0.64 | 0.72 |
+| H4 hikes NFCI 4w | 0.13 | 0.39 |
+| H4 hikes NFCI 8w | 0.13 | 0.39 |
+| H4 hikes HY 20d | 0.57 | 0.72 |
+| H4 hawkish NFCI 8w | 0.97 | 0.97 |
+| H4 hawkish HY 20d | 0.43 | 0.72 |
+
+**None survives.** The ledger has 28 rows in all (primary, t-fit, robustness and descriptive).
+
+## Live test (pre-registered; to be scored)
+
+- **Release:** Nov 2026 core PCE on 23 Dec 2026, then the SF Fed update a few days later.
+- **Rule on demand-driven core y/y for Nov:** **>= 1.35 and rising for a 4th month**: hawks' case strengthens. **<= 1.20**: mirage case strengthens. **In between:** no change.
+- **Starting point:** Oct **1.27**, after 1.15, 1.20, 1.26. Score in a dated section below once the SF Fed publishes.
+
+## Skills and routes
+
+All three skills are installed in this environment and were run through the Skill tool: `small-sample-truth` (H2 and the H4 regime counts), `tail-audit` (every H3 and H4 regression, using the hike-and-equities helpers), and `chart-pack` (the six exhibits, rendered with the house_charts library vendored in `catch/catchlib/`).
