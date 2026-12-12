@@ -1,0 +1,29 @@
+test_id,hypothesis,statistic,n,p_or_posterior,bh_p,family,timestamp
+H2_A,H2,"P(core y/y falls >=0.3pp in 6m | cond A) vs base 0.326, thinned, exact binomial",50,0.0971651042021769,0.38820804610635995,BH9,2026-12-12T02:35:38Z
+H2_A_posterior,H2,"posterior mean, Beta(1,1), thinned",50,0.4423076923076923,,desc,2026-12-12T02:35:38Z
+H2_B,H2,"P(core y/y falls >=0.3pp in 6m | cond B) vs base 0.326, thinned, exact binomial",25,0.5224166884034875,0.7182044210118786,BH9,2026-12-12T02:35:38Z
+H2_B_posterior,H2,"posterior mean, Beta(1,1), thinned",25,0.4074074074074074,,desc,2026-12-12T02:35:38Z
+H2_rob_median_cpi_A,H2,"robustness median CPI, exact binomial vs base 0.244",28,0.185001785834718,,robust,2026-12-12T02:35:38Z
+H2_rob_median_cpi_B,H2,"robustness median CPI, exact binomial vs base 0.244",20,0.11780583224611314,,robust,2026-12-12T02:35:38Z
+H2_rob_trimmed_A,H2,"robustness trimmed-mean PCE, exact binomial vs base 0.207",38,0.04585958872753058,,robust,2026-12-12T02:35:38Z
+H2_rob_trimmed_B,H2,"robustness trimmed-mean PCE, exact binomial vs base 0.207",23,0.2990172641978611,,robust,2026-12-12T02:35:38Z
+H3_a,H3,"d2y x s_c interaction, OLS-HAC",262,0.5916781463716693,0.7182044210118786,BH9,2026-12-12T02:35:38Z
+H3_a_tfit,H3,"d2y x s_c interaction, t-fit",262,0.8347477754925103,,tail,2026-12-12T02:35:38Z
+H3_b,H3,"dreal_x_s interaction, OLS-HAC",190,0.6384039297883366,0.7182044210118786,BH9,2026-12-12T02:35:38Z
+H3_b_tfit,H3,"dreal_x_s interaction, t-fit",190,0.5085879979341799,,tail,2026-12-12T02:35:38Z
+H3_b_dbe,H3,"dbe_x_s interaction, OLS-HAC",190,0.5066935465619773,,desc,2026-12-12T02:35:38Z
+H3_b_dbe_tfit,H3,"dbe_x_s interaction, t-fit",190,0.12003925632995616,,tail,2026-12-12T02:35:38Z
+H4_hikes_nfci4,H4,"supply-regime dummy, nfci4 after hikes, OLS-HAC",52,0.1271164042675533,0.38820804610635995,BH9,2026-12-12T02:35:38Z
+H4_hikes_nfci4_tfit,H4,"supply-regime dummy, nfci4 after hikes, t-fit",52,0.013285548745338938,,tail,2026-12-12T02:35:38Z
+H4_hikes_nfci8,H4,"supply-regime dummy, nfci8 after hikes, OLS-HAC",52,0.12940268203545333,0.38820804610635995,BH9,2026-12-12T02:35:38Z
+H4_hikes_nfci8_tfit,H4,"supply-regime dummy, nfci8 after hikes, t-fit",52,0.18100157233096437,,tail,2026-12-12T02:35:38Z
+H4_hikes_hy20,H4,"supply-regime dummy, hy20 after hikes, OLS-HAC",45,0.570733205387504,0.7182044210118786,BH9,2026-12-12T02:35:38Z
+H4_hikes_hy20_tfit,H4,"supply-regime dummy, hy20 after hikes, t-fit",45,0.3676180332724266,,tail,2026-12-12T02:35:38Z
+H4_hawk_nfci4,H4,"supply-regime dummy, nfci4 after hawk, OLS-HAC",41,0.7846545559223244,,desc,2026-12-12T02:35:38Z
+H4_hawk_nfci4_tfit,H4,"supply-regime dummy, nfci4 after hawk, t-fit",41,0.49988379867749333,,tail,2026-12-12T02:35:38Z
+H4_hawk_nfci8,H4,"supply-regime dummy, nfci8 after hawk, OLS-HAC",41,0.9714783319145031,0.971478331914503,BH9,2026-12-12T02:35:38Z
+H4_hawk_nfci8_tfit,H4,"supply-regime dummy, nfci8 after hawk, t-fit",41,0.5545227287737564,,tail,2026-12-12T02:35:38Z
+H4_hawk_hy20,H4,"supply-regime dummy, hy20 after hawk, OLS-HAC",37,0.43152022318452465,0.7182044210118786,BH9,2026-12-12T02:35:38Z
+H4_hawk_hy20_tfit,H4,"supply-regime dummy, hy20 after hawk, t-fit",37,0.2690292701239769,,tail,2026-12-12T02:35:38Z
+H4_hikes1983_nfci4,H4,"secondary 1983+ hikes, supply dummy, nfci4",94,0.411533459985689,,robust,2026-12-12T02:35:38Z
+H4_hikes1983_nfci8,H4,"secondary 1983+ hikes, supply dummy, nfci8",94,0.6499830290459451,,robust,2026-12-12T02:35:38Z

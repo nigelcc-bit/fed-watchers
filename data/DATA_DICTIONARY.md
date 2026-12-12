@@ -75,3 +75,12 @@
 | catch/reactions.parquet | release series | Close-to-close 2y, 10y, real 10y, breakeven 10y (bp) and S&P 500 (%) on release days | FRED | per release | bp / % | weekly |
 | catch/surprises.parquet | release series | Actual (first print, registry transform) minus manual consensus, with z from derived sd | catch/consensus/consensus.csv | per release | surprise unit | weekly |
 | catch/run_log.parquet | n/a | One row per collector run: counts, failures, notes | collector | per run | n/a | weekly |
+| raw/pce_supply_demand_wages/1_sf_fed_supply_demand_pce/sf_fed_supply_demand_pce_tidy_1969_present.csv | demand, supply, ambiguous, total contributions | SF Fed supply- and demand-driven PCE (Shapiro method), core and headline, y/y, m/m and 3m avg of annualised m/m; date strings may carry a leading space | SF Fed (user pack, pulled 12 Dec 2026) | monthly, 1969-01 to 2026-10 | pp | 2026-12-12 |
+| raw/pce_supply_demand_wages/1_sf_fed_supply_demand_pce/supply-demand-pce-inflation.xlsx and chart CSVs | same | Original SF Fed workbook and four chart CSVs; match the tidy file to 0.00 | SF Fed (user pack) | monthly | pp | 2026-12-12 |
+| raw/pce_supply_demand_wages/2_atlanta_fed_wage_growth_tracker/atlanta_fed_wage_growth_tracker_overall_and_subgroups.csv | overall, job stayer/switcher and subgroups | Atlanta Fed Wage Growth Tracker, 3ma, 12ma and non-smoothed; Oct 2026 blank (Oct 2025 CPS not collected) | Atlanta Fed (user pack) | monthly, 1997 to 2026-11 | % | 2026-12-12 |
+| raw/pce_supply_demand_wages/2_atlanta_fed_wage_growth_tracker/wage-growth-data.xlsx | same | Original Atlanta Fed workbook | Atlanta Fed (user pack) | monthly | % | 2026-12-12 |
+| raw/fred/PCEPI.csv | PCEPI | PCE price index (headline) | FRED/BEA | monthly | index | 2026-12-12 |
+| raw/fred/PCETRIM1M158SFRBDAL.csv | PCETRIM1M158SFRBDAL | Dallas Fed trimmed mean PCE, 1-month annualised | FRED/Dallas Fed | monthly | % ann. | 2026-12-12 |
+| raw/fred/MICH.csv | MICH | University of Michigan 1-year inflation expectations | FRED/UMich | monthly | % | 2026-12-12 |
+| raw/fred/T5YIFR.csv | T5YIFR | 5-year, 5-year forward inflation expectation rate | FRED | daily | % | 2026-12-12 |
+| domestic/quantitative/2026-12-hiking-into-supply/outputs/*.csv, results.json | derived | Hiking-into-supply study outputs: monthly SF Fed table with supply share, H4 per-event stress changes (HY OAS changes derived from the licensed ICE file), NFCI paths, wages vs demand, ledger | derived | mixed | mixed | 2026-12-12 |
