@@ -433,3 +433,65 @@ Status: interim | Run: 2026-12-12 | Source: domestic/quantitative/2026-12-hiking
   links_to: [fw-2026-12-hiking-into-supply-h1-where-we-are]
   people: []
 ```
+
+## domestic/quantitative/2026-12-data-lost-its-grip
+Status: interim | Run: 2026-12-14 | Source: domestic/quantitative/2026-12-data-lost-its-grip/RESULT.md
+```yaml
+- id: fw-2026-12-data-lost-its-grip-h1-dampening
+  study: domestic/quantitative/2026-12-data-lost-its-grip
+  type: quant
+  region: US
+  topic: rates
+  hypothesis: "After a Fed hike or hawkish FOMC day, the two-year yield responds less to economic data surprises."
+  verdict: killed
+  finding: "No: in the six weeks after commitment the two-year yield reacts more to data, not less; the sensitivity change is +0.47, and dropping 2022-23 only brings it to -0.03."
+  key_stats:
+    - "sensitivity change after commitment: +0.47"
+    - "171 post-commitment release days"
+  confidence: "70%"
+  numbers: ["+0.47", "-0.03", "171", "2022-23"]
+  source_file: domestic/quantitative/2026-12-data-lost-its-grip/RESULT.md
+  run_date: 2026-12-14
+  valid_until: 2026-12-17
+  owner: fx-115
+  links_to: [fw-2026-12-data-lost-its-grip-h2-asymmetry]
+  people: []
+- id: fw-2026-12-data-lost-its-grip-h2-asymmetry
+  study: domestic/quantitative/2026-12-data-lost-its-grip
+  type: quant
+  region: US
+  topic: rates
+  hypothesis: "After the Fed commits to a hawkish path, dovish data surprises stop pulling the two-year yield down."
+  verdict: killed
+  finding: "No: dovish surprises moved the two-year yield 1.53 bp per bp of expected move after commitment, versus 1.10 normally."
+  key_stats:
+    - "dovish sensitivity after commitment: 1.53"
+    - "dovish sensitivity normally: 1.10"
+  confidence: "70%"
+  numbers: ["1.53", "1.10"]
+  source_file: domestic/quantitative/2026-12-data-lost-its-grip/RESULT.md
+  run_date: 2026-12-14
+  valid_until: null
+  owner: fx-115
+  links_to: [fw-2026-12-data-lost-its-grip-h1-dampening]
+  people: []
+- id: fw-2026-12-data-lost-its-grip-h3-speakers
+  study: domestic/quantitative/2026-12-data-lost-its-grip
+  type: quant
+  region: US
+  topic: fed-policy
+  hypothesis: "After the Fed commits, Fed speeches move the two-year yield more relative to data releases than in normal times."
+  verdict: killed
+  finding: "No: speech days moved the two-year yield 0.78 times as much as release days after commitment, against 0.91 normally."
+  key_stats:
+    - "speech-to-release ratio after commitment: 0.78"
+    - "speech-to-release ratio normally: 0.91"
+  confidence: "65%"
+  numbers: ["0.78", "0.91"]
+  source_file: domestic/quantitative/2026-12-data-lost-its-grip/RESULT.md
+  run_date: 2026-12-14
+  valid_until: null
+  owner: fx-115
+  links_to: []
+  people: []
+```
