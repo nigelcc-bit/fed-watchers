@@ -102,10 +102,10 @@ def snapshot(data_dir):
 
 
 # ---- registry and schema ------------------------------------------------------
-def test_registry_loads_ten_releases():
+def test_registry_loads_eleven_releases():
     reg = registry.load()
     assert set(reg) == {"PAYEMS", "UNRATE", "CPIAUCSL", "CPILFESL", "PCEPILFE", "JTSJOL", "ISM_MFG", "ISM_SVC",
-                        "RSAFS", "ICSA"}
+                        "RSAFS", "ICSA", "PPIFIS"}
     assert reg["ISM_MFG"]["fred_series"] is None and reg["PAYEMS"]["fred_release_id"] == 50
     assert all(e["tier"] == 1 and e["visibility"] == "public" for e in reg.values())
 

@@ -118,6 +118,7 @@ PACK_NOTES = {  # what the licensed packs hold, per the build prompt; verified a
     "Nonfarm_Payrolls": "packs 2008+", "Unemployment_Rate": "packs 2008+", "CPI_MoM": "packs 2008+ (y/y 2012+)",
     "Core_CPI_MoM": "packs 2008+ (y/y 2012+)", "JOLTS_Job_Openings": "packs Aug 2013+",
     "ISM_Manufacturing_PMI": "packs 2008+", "ISM_Services_PMI": "packs 2008+",
+    "PPI_MoM": "packs Feb 2008+", "Retail_Sales_MoM": "packs Feb 2008+",
 }
 
 

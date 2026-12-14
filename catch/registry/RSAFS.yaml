@@ -12,8 +12,8 @@ visibility: public
 actual_scale: 1
 actual_round: 1
 typical_time_et: '08:30'
-pack_indicator: null
-pack_scale: null
+pack_indicator: Retail_Sales_MoM
+pack_scale: 1
 verified:
   series_title: 'Advance Retail Sales: Retail Trade and Food Services'
   release_name: Advance Monthly Sales for Retail and Food Services
