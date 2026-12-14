@@ -1,0 +1,93 @@
+{
+ "placeholder_rows_all": 267,
+ "placeholder_rows_in_sample_with_consensus": 0,
+ "placeholder_by_indicator": {
+  "Retail_Control_MoM": 93,
+  "JOLTS_Job_Openings": 79,
+  "PPI_YoY": 16,
+  "ISM_Manufacturing_PMI": 14,
+  "ISM_Services_PMI": 14,
+  "Core_PCE_Price_Index_MoM": 13,
+  "Core_Retail_Sales_MoM": 13,
+  "Retail_Sales_MoM": 13,
+  "Core_PPI_YoY": 12
+ },
+ "surprise_col_matches_actual_minus_consensus": true,
+ "pack_rolling36_check": {
+  "CPI_MoM": {
+   "n": 200,
+   "max_abs_diff": 4.440892098500626e-16
+  },
+  "Core_CPI_MoM": {
+   "n": 201,
+   "max_abs_diff": 4.440892098500626e-16
+  },
+  "Core_PPI_MoM": {
+   "n": 199,
+   "max_abs_diff": 4.440892098500626e-16
+  },
+  "Core_Retail_Sales_MoM": {
+   "n": 202,
+   "max_abs_diff": 4.440892098500626e-16
+  },
+  "ISM_Manufacturing_PMI": {
+   "n": 202,
+   "max_abs_diff": 4.440892098500626e-16
+  },
+  "Nonfarm_Payrolls": {
+   "n": 201,
+   "max_abs_diff": 7.105427357601002e-15
+  },
+  "PPI_MoM": {
+   "n": 201,
+   "max_abs_diff": 4.440892098500626e-16
+  },
+  "Retail_Sales_MoM": {
+   "n": 201,
+   "max_abs_diff": 1.7763568394002505e-15
+  },
+  "Unemployment_Rate": {
+   "n": 196,
+   "max_abs_diff": 3.552713678800501e-15
+  }
+ },
+ "releases_by_indicator": {
+  "Core_Retail_Sales_MoM": 202,
+  "ISM_Manufacturing_PMI": 202,
+  "Core_CPI_MoM": 201,
+  "Nonfarm_Payrolls": 201,
+  "PPI_MoM": 201,
+  "Retail_Sales_MoM": 201,
+  "CPI_MoM": 200,
+  "Core_PPI_MoM": 199,
+  "Unemployment_Rate": 196
+ },
+ "dgs2_last": "2026-12-10",
+ "dgs2_source": "FRED fredgraph.csv, refreshed at build",
+ "release_days_without_dgs2": [
+  "2017-04-14",
+  "2020-04-10"
+ ],
+ "dec9_d2y_bp": -4.999999999999982,
+ "speech_events": 1548,
+ "speech_days_in_panel": 1111,
+ "panel_days": 4738,
+ "primary_days": 925,
+ "primary_days_zlb_excluded": 438,
+ "primary_days_nonzlb": 487,
+ "post42_primary_days_by_cycle": {
+  "2022-23": 78,
+  "2015-18": 49,
+  "2026": 23,
+  "hawk-2025": 11,
+  "hawk-2019": 5,
+  "hawk-2024": 5
+ },
+ "post21_primary_days": 81,
+ "post42_primary_days": 171,
+ "post63_primary_days": 241,
+ "commitment_events": {
+  "hawkish_day": 41,
+  "hike": 22
+ }
+}

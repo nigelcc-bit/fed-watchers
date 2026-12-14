@@ -1,0 +1,34 @@
+test_id,hypothesis,statistic,n,p_or_posterior,bh_p,family,timestamp
+H1a,H1,"d (E x POST), one-sided d<0, OLS-HAC lag 4",487,0.9121717374505702,0.9121717374505703,BH5,2026-12-14T05:19:10Z
+H1a_tfit,H1,"d, t-fit, one-sided",487,0.880564119574768,,tail,2026-12-14T05:19:10Z
+H1b,H1,"d (E x POST), one-sided d<0, OLS-HAC lag 4",105,0.8834565728727575,0.9121717374505703,BH5,2026-12-14T05:19:10Z
+H1b_tfit,H1,"d, t-fit, one-sided",105,0.8047194906844362,,tail,2026-12-14T05:19:10Z
+H1c,H1,"d (E x POST), one-sided d<0, OLS-HAC lag 4",107,0.35447639126007635,0.9121717374505703,BH5,2026-12-14T05:19:10Z
+H1c_tfit,H1,"d, t-fit, one-sided",107,0.30685171522364496,,tail,2026-12-14T05:19:10Z
+H2,H2,"dp - dm (POST change in gamma+ minus gamma-), one-sided >0, OLS-HAC",487,0.4669292990108237,0.9121717374505703,BH5,2026-12-14T05:19:10Z
+H2_tfit,H2,"dp - dm, t-fit, one-sided",487,0.5523364278294397,,tail,2026-12-14T05:19:10Z
+LOCO_H1a_drop_2015-18,H1,d with cycle dropped,438,0.975267050246348,,loco,2026-12-14T05:19:10Z
+LOCO_H2_drop_2015-18,H2,dp-dm with cycle dropped,438,0.4343815905795424,,loco,2026-12-14T05:19:10Z
+LOCO_H1a_drop_2022-23,H1,d with cycle dropped,409,0.46679829030855646,,loco,2026-12-14T05:19:10Z
+LOCO_H2_drop_2022-23,H2,dp-dm with cycle dropped,409,0.4574676992242003,,loco,2026-12-14T05:19:10Z
+LOCO_H1a_drop_2026,H1,d with cycle dropped,464,0.9624453282712929,,loco,2026-12-14T05:19:10Z
+LOCO_H2_drop_2026,H2,dp-dm with cycle dropped,464,0.5354091005378496,,loco,2026-12-14T05:19:10Z
+LOCO_H1a_drop_hawk-2019,H1,d with cycle dropped,482,0.9292609035625085,,loco,2026-12-14T05:19:10Z
+LOCO_H2_drop_hawk-2019,H2,dp-dm with cycle dropped,482,0.4970820941456493,,loco,2026-12-14T05:19:10Z
+LOCO_H1a_drop_hawk-2024,H1,d with cycle dropped,482,0.8763559905944608,,loco,2026-12-14T05:19:10Z
+LOCO_H2_drop_hawk-2024,H2,dp-dm with cycle dropped,482,0.49562210578562105,,loco,2026-12-14T05:19:10Z
+LOCO_H1a_drop_hawk-2025,H1,d with cycle dropped,476,0.8652150191218575,,loco,2026-12-14T05:19:10Z
+LOCO_H2_drop_hawk-2025,H2,dp-dm with cycle dropped,476,0.34260209946621667,,loco,2026-12-14T05:19:10Z
+H2_count,H2,"P(POST discount rate > normal), Beta(1,1)",120,0.395705,,desc,2026-12-14T05:19:10Z
+H3,H3,"ratio(speech-only |d2y| / primary |d2y|) POST minus normal, month block bootstrap, one-sided >0",2442,0.8554,0.9121717374505703,BH5,2026-12-14T05:19:10Z
+ROB_DGS10_H1a,H1,robustness DGS10: d,487,0.8827333628724912,,robust,2026-12-14T05:19:10Z
+ROB_DGS10_H2,H2,robustness DGS10: dp-dm,487,0.8055077355782434,,robust,2026-12-14T05:19:10Z
+ROB_volscaled_H1a,H1,robustness volscaled: d,487,0.8903463011444956,,robust,2026-12-14T05:19:10Z
+ROB_volscaled_H2,H2,robustness volscaled: dp-dm,487,0.36791980604040775,,robust,2026-12-14T05:19:10Z
+ROB_post21_H1a,H1,robustness post21: d,487,0.7905205112005387,,robust,2026-12-14T05:19:10Z
+ROB_post21_H2,H2,robustness post21: dp-dm,487,0.8484033250187031,,robust,2026-12-14T05:19:10Z
+ROB_post63_H1a,H1,robustness post63: d,487,0.7758073246415911,,robust,2026-12-14T05:19:10Z
+ROB_post63_H2,H2,robustness post63: dp-dm,487,0.45039886127347517,,robust,2026-12-14T05:19:10Z
+ROB_zlb_included_H1a,H1,robustness zlb_included: d,925,0.9737596421437957,,robust,2026-12-14T05:19:10Z
+ROB_headline_H1a,H1,robustness headline: d,487,0.9175395154488943,,robust,2026-12-14T05:19:10Z
+ROB_headline_H2,H2,robustness headline: dp-dm,487,0.18793939587011543,,robust,2026-12-14T05:19:10Z
