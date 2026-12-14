@@ -1,0 +1,21 @@
+id: PPIFIS
+name: PPI, final demand
+agency: BLS
+fred_series: PPIFIS
+fred_release_id: 46
+frequency: monthly
+units: index Nov 2009=100, SA
+default_transform: mom_pct
+surprise_unit: percent (m/m)
+tier: 1
+visibility: public
+actual_scale: 1
+actual_round: 1
+typical_time_et: '08:30'
+pack_indicator: PPI_MoM
+pack_scale: 1
+verified:
+  series_title: 'Producer Price Index by Commodity: Final Demand'
+  release_name: Producer Price Index
+  verified_on: '2026-12-14'
+  method: FRED series page title and its rid= release link; release page title (read via Firecrawl, no API key). collect.py --verify and --backfill not yet run (the session sandbox cannot reach FRED).
