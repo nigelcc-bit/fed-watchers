@@ -274,17 +274,17 @@ Status: interim | Run: 2026-12-11 | Source: domestic/quantitative/2026-12-hike-a
   region: US
   topic: fed-policy
   hypothesis: "The 9 Dec market reaction matches one of the pre-registered reads: priced in, guidance shock, growth scare or misattribution."
-  verdict: interim
-  finding: "No read hit, but the day looked priced in: the 4.625 dot matched market pricing, the 2y fell 5bp and the S&P moved +0.01%; the growth-scare credit leg is pending."
+  verdict: supported
+  finding: "Growth scare hit on all three legs: credit spreads widened +31bp within five sessions, breakevens fell and the curve flattened; rates and stocks barely moved on the day."
   key_stats:
-    - "2y -5bp, 10y -9bp, of which real yields -7bp"
-    - "S&P +0.01% on the day"
-    - "AI suppliers minus equal-weight S&P +3.75pp, mostly company news"
-  confidence: null
-  numbers: ["4.625", "-5bp", "+0.01%", "-9bp", "-7bp", "+3.75pp", "2", "10"]
+    - "HY spread +31bp within five sessions, +5bp on the day"
+    - "2y -5bp, 10y -9bp, S&P +0.01%"
+    - "breakeven -2bp, 2s10s -4bp"
+  confidence: "50%"
+  numbers: ["+31bp", "+5bp", "-5bp", "-9bp", "+0.01%", "-2bp", "-4bp", "2", "10"]
   source_file: domestic/quantitative/2026-12-hike-and-equities/RESULT.md
   run_date: 2026-12-11
-  valid_until: 2026-12-16
+  valid_until: null
   owner: fx-115
   links_to: [fw-2026-11-peak-hawk-or-2018-h1-peak-hawk, fw-2026-12-hike-and-equities-h5-surprise-not-hike]
   people: []

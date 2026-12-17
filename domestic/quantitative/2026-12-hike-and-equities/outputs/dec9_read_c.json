@@ -1,0 +1,42 @@
+{
+ "rule": "dT10YIE < 0 AND HY OAS max widening >= 15bp within 5 sessions of 9 Dec (vs 8 Dec close) AND 2s10s flattens on 9 Dec",
+ "fetched_utc": "2026-12-17T13:10:58Z",
+ "source": "FRED fredgraph.csv: BAMLH0A0HYM2, T10YIE, DGS2, DGS10",
+ "hy_base_8dec_pct": 3.6,
+ "hy_path": {
+  "2026-12-09": {
+   "hy_oas_pct": 3.65,
+   "change_vs_8dec_bp": 5.0
+  },
+  "2026-12-10": {
+   "hy_oas_pct": 3.76,
+   "change_vs_8dec_bp": 16.0
+  },
+  "2026-12-11": {
+   "hy_oas_pct": 3.8,
+   "change_vs_8dec_bp": 20.0
+  },
+  "2026-12-14": {
+   "hy_oas_pct": 3.85,
+   "change_vs_8dec_bp": 25.0
+  },
+  "2026-12-15": {
+   "hy_oas_pct": 3.91,
+   "change_vs_8dec_bp": 31.0
+  }
+ },
+ "hy_last_session_used": "2026-12-15",
+ "sessions_after_9dec_available": 4,
+ "window_complete": false,
+ "hy_max_widening_bp": 31.0,
+ "hy_first_session_at_or_above_15bp": "2026-12-10",
+ "dT10YIE_bp": -2.0,
+ "d2s10s_bp": -4.0,
+ "legs": {
+  "breakeven_down": true,
+  "hy_widens_15bp_5_sessions": true,
+  "curve_flattens": true
+ },
+ "read_c": "HIT",
+ "final": true
+}

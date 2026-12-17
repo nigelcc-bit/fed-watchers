@@ -461,3 +461,35 @@ The two biggest movers had their own news that day, so the 9 Dec cohort split wa
 - **Without MU,** the 15 other suppliers average about **+3.5%**, so the supplier lead survives MU. But name-specific news for the neoclouds (NBIS, IREN, CRWV) was not checked.
 
 Read (e) was a MISS either way.
+
+## Read (c) scored: HY leg (added 17 Dec 2026; pre-registered rule unchanged)
+
+**Read (c) growth scare: HIT, all 3 legs met.** HY OAS widened **+31bp** from the 8 Dec close by 15 Dec. It first crossed +15bp on 10 Dec (**+16bp**).
+
+- **Rule (PREREGISTRATION.md section 5, applied as written):** dT10YIE < 0 on the day, **and** HY OAS widens by >= 15bp within 5 sessions, **and** the 2s10s flattens on the day. All legs are measured against the 8 Dec close.
+- **Scored on 15 Dec, not 16 Dec.** FRED had not published the 16 Dec close when fetched, so this uses 4 of the 5 sessions.
+  - The verdict is final anyway: the rule counts the widest point in the window, and +31bp is already past +15bp. A 16 Dec close cannot undo it.
+- **Source:** FRED `fredgraph.csv` (BAMLH0A0HYM2, T10YIE, DGS2, DGS10), fetched **2026-12-17 13:10 UTC**. The script is `run/score_read_c.py` and its output is `outputs/dec9_read_c.json`.
+
+| Session | HY OAS (%) | Change vs 8 Dec close |
+|---|---|---|
+| 8 Dec (base) | 3.60 | |
+| 9 Dec (t) | 3.65 | +5bp |
+| 10 Dec (t+1) | 3.76 | **+16bp** (first at or above +15bp) |
+| 11 Dec (t+2) | 3.80 | +20bp |
+| 14 Dec (t+3) | 3.85 | +25bp |
+| 15 Dec (t+4) | 3.91 | **+31bp** |
+| 16 Dec (t+5) | not yet published | |
+
+| Leg | Value | Met? |
+|---|---|---|
+| 10y breakeven (T10YIE), 9 Dec vs 8 Dec | **-2bp** (2.13 to 2.11) | Yes |
+| HY OAS, widest point within 5 sessions vs 8 Dec | **+31bp** (threshold +15bp) | Yes |
+| 2s10s, 9 Dec vs 8 Dec | **-4bp** (flattened) | Yes |
+
+**Updated scoreboard:** (a) MISS, (b) MISS, **(c) HIT**, (e) MISS; falsifier not triggered.
+
+**Caveats (the score stands as pre-registered):**
+- **Most of the widening came after the FOMC day.** On 9 Dec itself HY moved only +5bp. The rest came from 10 Dec (CPI day) onward, so other news is mixed into the window. The rule cannot separate Fed-driven widening from the rest.
+- **This sits uneasily with the reviewer note's "priced in" reading** of the day itself. The two can both be true: rates and stocks barely moved on 9 Dec, while credit softened over the following week.
+- **H8's "Would change if" is not triggered.** It asked for 15bp of widening "after a hawkish 9 Dec", but 9 Dec was not hawkish (d2y -5bp). The H8 verdict (WEAK) is unchanged. The 20-session window to about 8 Jan 2027 remains open.
