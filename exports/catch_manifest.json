@@ -1,35 +1,35 @@
 {
-  "generated_at": "2026-12-12T01:40:34Z",
-  "last_run": "2026-12-12T01:40:34Z",
+  "generated_at": "2026-12-18T14:37:39Z",
+  "last_run": "2026-12-18T14:37:39Z",
   "last_run_mode": "week",
   "tables": {
     "releases": {
       "path": "data/catch/releases.parquet",
-      "rows": 4657
+      "rows": 4826
     },
     "observations": {
       "path": "data/catch/observations.parquet",
-      "rows": 51802
+      "rows": 52040
     },
     "first_prints": {
       "path": "data/catch/first_prints.parquet",
-      "rows": 4404
+      "rows": 4561
     },
     "revisions": {
       "path": "data/catch/revisions.parquet",
-      "rows": 0
+      "rows": 5
     },
     "reactions": {
       "path": "data/catch/reactions.parquet",
-      "rows": 3903
+      "rows": 4062
     },
     "surprises": {
       "path": "data/catch/surprises.parquet",
-      "rows": 0
+      "rows": 2
     },
     "run_log": {
       "path": "data/catch/run_log.parquet",
-      "rows": 4
+      "rows": 5
     }
   },
   "consensus_csv": "catch/consensus/consensus.csv",
@@ -44,6 +44,7 @@
     "exports/indicators/JTSJOL.yaml",
     "exports/indicators/PAYEMS.yaml",
     "exports/indicators/PCEPILFE.yaml",
+    "exports/indicators/PPIFIS.yaml",
     "exports/indicators/RSAFS.yaml",
     "exports/indicators/UNRATE.yaml"
   ]

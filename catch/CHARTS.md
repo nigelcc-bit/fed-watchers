@@ -1,6 +1,6 @@
 # Data catch charts
 
-As of 2026-12-12.
+As of 2026-12-18.
 
 > **Data integrity:** All values come from the stored catch tables (FRED/ALFRED current and first vintages). Consensus is manual only; licensed pack consensus is never charted here.
 
@@ -16,7 +16,7 @@ As of 2026-12-12.
 
 ![Exhibit 1: Surprise vs consensus, last 12 releases per series](charts/ex1_surprises.svg)
 
-- **Takeaway:** 0 of 98 recent releases have a consensus entry; bars fill in as consensus.csv is kept up.
+- **Takeaway:** 2 of 99 recent releases have a consensus entry; bars fill in as consensus.csv is kept up.
 - **Method:** first print minus manual consensus
 - **Sources:** FRED/ALFRED, ISM page, catch/consensus/consensus.csv
 - **Data:** [ex1_surprises.csv](charts/ex1_surprises.csv)
