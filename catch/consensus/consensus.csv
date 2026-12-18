@@ -1,3 +1,4 @@
 release_date,series_id,consensus,unit,source_note,entered_by,entered_at,actual
 2026-12-15,PPIFIS,-0.2,percent (m/m),"Investing.com economic calendar (PPI MoM, event 238), read 2026-12-14",claude,2026-12-14T04:33:58Z,
 2026-12-16,RSAFS,0,percent (m/m),"Investing.com economic calendar (Retail Sales MoM, event 256), read 2026-12-14",claude,2026-12-14T04:33:58Z,
+2026-12-17,ICSA,195,thousands of claims,"Investing.com economic calendar (Initial Jobless Claims, event 294): entered 18 Dec after the release, from Investing.com's recorded pre-release forecast",claude,2026-12-18T14:46:07Z,

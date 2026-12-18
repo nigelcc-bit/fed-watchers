@@ -452,7 +452,7 @@ Status: interim | Run: 2026-12-14 | Source: domestic/quantitative/2026-12-data-l
   numbers: ["+0.47", "-0.03", "171", "2022-23"]
   source_file: domestic/quantitative/2026-12-data-lost-its-grip/RESULT.md
   run_date: 2026-12-14
-  valid_until: 2026-12-17
+  valid_until: null
   owner: fx-115
   links_to: [fw-2026-12-data-lost-its-grip-h2-asymmetry]
   people: []
