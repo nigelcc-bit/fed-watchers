@@ -1,19 +1,20 @@
 # Data depth
 
-Verified from the stored tables on 2026-12-11 (run 2026-12-11T03:28:07Z). Dates are the earliest row actually held in `data/catch/`, not a source's claim.
+Verified from the stored tables on 2026-12-18 (run 2026-12-18T14:37:39Z). Dates are the earliest row actually held in `data/catch/`, not a source's claim.
 
 | Release | Current-vintage history from | First-print history from (period, released) | Release-date history from | Consensus | Reaction coverage |
 |---|---|---|---|---|---|
-| CPIAUCSL | 1947-01-01 | 1972-07 (released 1972-08-22; source alfred) | 1972-08-22 | packs 2008+ (y/y 2012+); local pack verified from 2008-03-14 (licensed, local only); manual rows: 0 | 2y/10y from 1976-06-22; all five from 2016-12-15 |
-| CPILFESL | 1957-01-01 | 1996-12 (released 1997-01-14; source alfred) | 1997-01-14 | packs 2008+ (y/y 2012+); local pack verified from 2008-02-20 (licensed, local only); manual rows: 0 | 2y/10y from 1997-01-14; all five from 2016-12-15 |
+| CPIAUCSL | 1947-01-01 | 1972-07 (released 1972-08-22; source alfred) | 1972-08-22 | packs 2008+ (y/y 2012+) (licensed, local only; pack not present here, unverified); manual rows: 0 | 2y/10y from 1976-06-22; all five from 2016-12-15 |
+| CPILFESL | 1957-01-01 | 1996-12 (released 1997-01-14; source alfred) | 1997-01-14 | packs 2008+ (y/y 2012+) (licensed, local only; pack not present here, unverified); manual rows: 0 | 2y/10y from 1997-01-14; all five from 2016-12-15 |
 | ICSA | 1967-01-07 | 2009-05 (released 2009-06-04; source alfred) | 2009-06-04 | no pack history; manual entries only; manual rows: 0 | 2y/10y from 2009-06-04; all five from 2016-12-15 |
-| ISM_MFG | not held (licensed; local only) | 2026-11 (released 2026-12-01; source ism_web) | 2026-12-01 | packs 2008+; local pack verified from 2008-03-03 (licensed, local only); manual rows: 0 | 2y/10y from 2026-12-01; all five from 2026-12-01 |
-| ISM_SVC | not held (licensed; local only) | 2026-11 (released 2026-12-03; source ism_web) | 2026-12-03 | packs 2008+; local pack verified from 2008-03-05 (licensed, local only); manual rows: 0 | 2y/10y from 2026-12-03; all five from 2026-12-03 |
-| JTSJOL | 2000-12-01 | 2010-07 (released 2010-09-08; source alfred) | 2010-09-08 | packs Aug 2013+; local pack verified from 2013-08-06 (licensed, local only); manual rows: 0 | 2y/10y from 2010-09-08; all five from 2017-01-10 |
-| PAYEMS | 1939-01-01 | 1955-05 (released 1955-06-07; source alfred) | 1955-06-07 | packs 2008+; local pack verified from 2008-03-07 (licensed, local only); manual rows: 0 | 2y/10y from 1976-06-04; all five from 2017-01-06 |
+| ISM_MFG | not held (licensed; local only) | 2026-10 (released 2026-11-02; source ism_web) | 2026-11-02 | packs 2008+ (licensed, local only; pack not present here, unverified); manual rows: 0 | 2y/10y from 2026-11-02; all five from 2026-11-02 |
+| ISM_SVC | not held (licensed; local only) | 2026-11 (released 2026-12-03; source ism_web) | 2026-12-03 | packs 2008+ (licensed, local only; pack not present here, unverified); manual rows: 0 | 2y/10y from 2026-12-03; all five from 2026-12-03 |
+| JTSJOL | 2000-12-01 | 2010-07 (released 2010-09-08; source alfred) | 2010-09-08 | packs Aug 2013+ (licensed, local only; pack not present here, unverified); manual rows: 0 | 2y/10y from 2010-09-08; all five from 2017-01-10 |
+| PAYEMS | 1939-01-01 | 1955-05 (released 1955-06-07; source alfred) | 1955-06-07 | packs 2008+ (licensed, local only; pack not present here, unverified); manual rows: 0 | 2y/10y from 1976-06-04; all five from 2017-01-06 |
 | PCEPILFE | 1959-01-01 | 2000-07 (released 2000-08-28; source alfred) | 2000-08-28 | no pack history; manual entries only; manual rows: 0 | 2y/10y from 2000-08-28; all five from 2016-12-22 |
-| RSAFS | 1992-01-01 | 2001-06 (released 2001-07-13; source alfred) | 2001-07-13 | no pack history; manual entries only; manual rows: 0 | 2y/10y from 2001-07-13; all five from 2016-12-14 |
-| UNRATE | 1948-01-01 | 1960-03 (released 1960-04-12; source alfred) | 1960-04-12 | packs 2008+; local pack verified from 2008-08-01 (licensed, local only); manual rows: 0 | 2y/10y from 1976-06-04; all five from 2017-01-06 |
+| PPIFIS | 2009-11-01 | 2014-02 (released 2014-03-14; source alfred) | 2014-03-14 | packs Feb 2008+ (licensed, local only; pack not present here, unverified); manual rows: 1 | 2y/10y from 2014-03-14; all five from 2016-12-14 |
+| RSAFS | 1992-01-01 | 2001-06 (released 2001-07-13; source alfred) | 2001-07-13 | packs Feb 2008+ (licensed, local only; pack not present here, unverified); manual rows: 1 | 2y/10y from 2001-07-13; all five from 2016-12-14 |
+| UNRATE | 1948-01-01 | 1960-03 (released 1960-04-12; source alfred) | 1960-04-12 | packs 2008+ (licensed, local only; pack not present here, unverified); manual rows: 0 | 2y/10y from 1976-06-04; all five from 2017-01-06 |
 
 ## Market series used for reactions (FRED, close to close)
 
