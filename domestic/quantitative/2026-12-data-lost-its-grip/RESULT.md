@@ -157,9 +157,32 @@ Because d came out positive, the "POST" prediction here is *larger* than the nor
 - **Weak test, stated in advance:** core PPI (b 1.13) and core retail sales (b 0.60) have small sensitivities, and typical daily 2y noise is several bp. These days are scored, not used to change any verdict.
 - Full table: `outputs/live_test_predictions.csv`.
 
-## Live test scored
+## Live test scored (added 18 Dec 2026; pre-registered rule unchanged)
 
-*Placeholder. Not scored in this run: FRED has not yet published DGS2 for 15-16 Dec 2026.*
+**Outcome: one release closer to normal sensitivity (core PPI), one closer to POST (core retail sales, by 0.09bp), headline PPI closer to normal, headline retail a tie. No dovish surprise, so H2 gets 0 points.** These are weak tests by design, as stated in advance: core PPI and core retail sales have small b_i, and on both days the 2y moved several bp against the predicted direction or far beyond it. **No verdict changes.**
+
+**Sources and fetch**
+- **2y:** FRED DGS2 (`fredgraph.csv`), fetched **2026-12-18 14:45 UTC**: 4.72 (14 Dec), 4.67 (15 Dec), 4.71 (16 Dec).
+- **Prints:** Nov m/m first prints computed from the FRED seasonally adjusted index levels (PPIFES, PPIFIS, RSFSXMV, RSAFS), rounded to one decimal as published. The ALFRED vintage of 17 Dec gives the same levels.
+  - BLS and Census could not be reached directly from this session (BLS is blocked at the proxy; Census is not on the allowlist).
+  - The two primary prints match Investing.com's release history (core PPI **0.4%** vs 0.2%; core retail sales **0.0%** vs -0.1%), read via Firecrawl on 18 Dec.
+- **Consensus:** the pending rows in the 14 Dec pack, as written into PREREGISTRATION.md section 7.
+- **Script:** `run/score_live_test.py`, output `outputs/live_test_scored.json`.
+
+| Date | Release | Print vs consensus | z (trailing-36 sd) | Normal g E | POST (g + d) E | **Actual d2y** | Abs error normal / POST | Closer to | H2 point |
+|---|---|---|---|---|---|---|---|---|---|
+| 15 Dec | **Core PPI m/m** (primary) | **0.4%** vs 0.2% | **+0.62** (sd 0.32) | +0.70bp | +1.03bp | **-5bp** | 5.70 / 6.03 | **Normal** | 0 (hawkish) |
+| 15 Dec | PPI m/m (headline) | -0.1% vs -0.2% | +0.27 (sd 0.37) | +0.24bp | +0.37bp | -5bp | 5.24 / 5.37 | Normal | 0 (hawkish) |
+| 16 Dec | **Core retail sales m/m** (primary) | **0.0%** vs -0.1% | **+0.29** (sd 0.34) | +0.17bp | +0.26bp | **+4bp** | 3.83 / 3.74 | **POST** | 0 (hawkish) |
+| 16 Dec | Retail sales m/m (headline) | 0.0% vs 0.0% | 0.00 | 0bp | 0bp | +4bp | 4.00 / 4.00 | Tie | 0 (no surprise) |
+
+**Read**
+- **Both "closer to" calls are decided by fractions of a bp, against errors of 4 to 6bp.**
+  - On 15 Dec the 2y fell **5bp** on a hawkish core PPI beat. Something other than PPI drove the day.
+  - On 16 Dec the 2y rose **4bp** on an in-line to slightly firm retail report.
+  - Neither day says anything about sensitivity.
+- **Contamination check:** no other primary release (core CPI, payrolls, unemployment, ISM manufacturing) printed on 15 or 16 Dec.
+- **This is exactly the weak test the pre-registration warned about.** The scores are recorded; H1a, H1b, H2 and H3 stay KILLED and H1c stays WEAK.
 
 ## Skills and routes
 
