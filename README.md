@@ -1,4 +1,6 @@
-﻿# fed-watchers
+# fed-watchers
+
+> **Part of Nigel's research stack.** Map of every repo: [ATLAS.md](https://github.com/nigelcc-bit/octopus-brain/blob/main/ATLAS.md). AI agents: read [AGENTS.md](AGENTS.md) first.
 
 Research archive for Fed-watching and macro work: bot reports,
 quantitative studies, economic data, and international economics.
