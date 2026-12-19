@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-18T14:37:39Z",
-  "last_run": "2026-12-18T14:37:39Z",
+  "generated_at": "2026-12-19T04:01:38Z",
+  "last_run": "2026-12-19T04:01:38Z",
   "last_run_mode": "week",
   "tables": {
     "releases": {
@@ -9,7 +9,7 @@
     },
     "observations": {
       "path": "data/catch/observations.parquet",
-      "rows": 52040
+      "rows": 52042
     },
     "first_prints": {
       "path": "data/catch/first_prints.parquet",
@@ -21,15 +21,15 @@
     },
     "reactions": {
       "path": "data/catch/reactions.parquet",
-      "rows": 4062
+      "rows": 4063
     },
     "surprises": {
       "path": "data/catch/surprises.parquet",
-      "rows": 2
+      "rows": 3
     },
     "run_log": {
       "path": "data/catch/run_log.parquet",
-      "rows": 5
+      "rows": 6
     }
   },
   "consensus_csv": "catch/consensus/consensus.csv",
