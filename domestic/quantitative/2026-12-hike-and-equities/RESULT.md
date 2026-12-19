@@ -493,3 +493,33 @@ Read (e) was a MISS either way.
 - **Most of the widening came after the FOMC day.** On 9 Dec itself HY moved only +5bp. The rest came from 10 Dec (CPI day) onward, so other news is mixed into the window. The rule cannot separate Fed-driven widening from the rest.
 - **This sits uneasily with the reviewer note's "priced in" reading** of the day itself. The two can both be true: rates and stocks barely moved on 9 Dec, while credit softened over the following week.
 - **H8's "Would change if" is not triggered.** It asked for 15bp of widening "after a hawkish 9 Dec", but 9 Dec was not hawkish (d2y -5bp). The H8 verdict (WEAK) is unchanged. The 20-session window to about 8 Jan 2027 remains open.
+
+## 10 Dec CPI: descriptive context (added 19 Dec 2026; no pre-registered rule covers it)
+
+**No pre-registered rule scores this release, so it is recorded as context only. No verdict changes.**
+- Section 4's per-release logging rule names only the 1-4 Dec releases (JOLTS, the two ISM reports, payrolls).
+- Section 4's verdicts compare current and prior 36-month windows; they do not score a single print.
+- This section closes the "10 Dec CPI: not appended" to-do above.
+
+**Surprise.** Both prints matched consensus exactly.
+
+| Release (Nov 2026) | Print (first print, m/m) | Consensus | Surprise | z |
+|---|---|---|---|---|
+| CPI m/m (CPIAUCSL) | **-0.1%** | -0.1% | **0.0** | **0.00** |
+| Core CPI m/m (CPILFESL) | **0.2%** | 0.2% | **0.0** | **0.00** |
+
+**Reaction, 10 Dec close vs 9 Dec close** (`data/catch/reactions.parquet`, latest row per release and series, recorded 2026-12-18T14:37:39Z):
+
+| 2y | 10y | Real 10y | 10y breakeven | S&P 500 |
+|---|---|---|---|---|
+| **0bp** | **+1bp** | **-1bp** | **+2bp** | **-2.91%** |
+
+**Read.**
+- **The rates reaction fits a zero surprise.** The 2y was unchanged and the 10y barely moved.
+- **The S&P fall of 2.91% came on a day with no data surprise and no rate move.** CPI cannot explain it, and neither can H5's rate-path channel: the H5 slope times a 0bp move predicts about 0%. Something other than CPI or the Fed drove the equity move that day. It was not investigated here.
+- **Claims (ICSA)** printed the same day. Its reaction row is identical because it is the same close-to-close window.
+
+**Sources.**
+- **Consensus:** the 14 Dec Investing.com pack (gitignored), backfilled to `catch/consensus/consensus.csv` on 19 Dec.
+- **Prints:** the ALFRED first-print vintage in `data/catch/first_prints.parquet`.
+- **Surprises:** appended to `data/catch/surprises.parquet` by the collector's own `update_surprises` step. The sd comes from `catch/derived/surprise_sd.csv` (as of 2026-11-10).
