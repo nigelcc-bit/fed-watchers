@@ -1,12 +1,12 @@
 # Data depth
 
-Verified from the stored tables on 2026-12-18 (run 2026-12-18T14:37:39Z). Dates are the earliest row actually held in `data/catch/`, not a source's claim.
+Verified from the stored tables on 2026-12-19 (run 2026-12-19T04:01:38Z). Dates are the earliest row actually held in `data/catch/`, not a source's claim.
 
 | Release | Current-vintage history from | First-print history from (period, released) | Release-date history from | Consensus | Reaction coverage |
 |---|---|---|---|---|---|
 | CPIAUCSL | 1947-01-01 | 1972-07 (released 1972-08-22; source alfred) | 1972-08-22 | packs 2008+ (y/y 2012+) (licensed, local only; pack not present here, unverified); manual rows: 0 | 2y/10y from 1976-06-22; all five from 2016-12-15 |
 | CPILFESL | 1957-01-01 | 1996-12 (released 1997-01-14; source alfred) | 1997-01-14 | packs 2008+ (y/y 2012+) (licensed, local only; pack not present here, unverified); manual rows: 0 | 2y/10y from 1997-01-14; all five from 2016-12-15 |
-| ICSA | 1967-01-07 | 2009-05 (released 2009-06-04; source alfred) | 2009-06-04 | no pack history; manual entries only; manual rows: 0 | 2y/10y from 2009-06-04; all five from 2016-12-15 |
+| ICSA | 1967-01-07 | 2009-05 (released 2009-06-04; source alfred) | 2009-06-04 | no pack history; manual entries only; manual rows: 1 | 2y/10y from 2009-06-04; all five from 2016-12-15 |
 | ISM_MFG | not held (licensed; local only) | 2026-10 (released 2026-11-02; source ism_web) | 2026-11-02 | packs 2008+ (licensed, local only; pack not present here, unverified); manual rows: 0 | 2y/10y from 2026-11-02; all five from 2026-11-02 |
 | ISM_SVC | not held (licensed; local only) | 2026-11 (released 2026-12-03; source ism_web) | 2026-12-03 | packs 2008+ (licensed, local only; pack not present here, unverified); manual rows: 0 | 2y/10y from 2026-12-03; all five from 2026-12-03 |
 | JTSJOL | 2000-12-01 | 2010-07 (released 2010-09-08; source alfred) | 2010-09-08 | packs Aug 2013+ (licensed, local only; pack not present here, unverified); manual rows: 0 | 2y/10y from 2010-09-08; all five from 2017-01-10 |
