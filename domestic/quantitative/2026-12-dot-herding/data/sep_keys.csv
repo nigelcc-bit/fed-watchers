@@ -1,0 +1,613 @@
+meeting,participant,name,affiliation,person
+20120125,1,Eric Rosengren,Boston FRB,rosengren
+20120125,2,Sandra Pianalto,Cleveland FRB,pianalto
+20120125,3,Sarah Bloom Raskin,Board of Governors,raskin
+20120125,4,Chairman Bernanke,Board of Governors,bernanke
+20120125,5,Dennis P Lockhart,Atlanta FRB,lockhart
+20120125,6,Jeffrey Lacker,Richmond FRB,lacker
+20120125,7,Elizabeth A Duke,Board of Governors,duke
+20120125,8,John C Williams,San Francisco FRB,williams
+20120125,9,Janet Yellen,Board of Governors,yellen
+20120125,10,Narayana Kocherlakota,Minneapolis FRB,kocherlakota
+20120125,11,James Bullard,St. Louis FRB,bullard
+20120125,12,William Dudley,New York FRB,dudley
+20120125,13,Charles L Evans,Chicago FRB,evans
+20120125,14,Richard Fisher,Dallas FRB,fisher
+20120125,15,Esther George,Kansas City FRB,george
+20120125,16,Daniel Tarullo,Board of Governors,tarullo
+20120125,17,Charles Plosser,Philadelphia FRB,plosser
+20120425,1,Chairman Bernanke,Board of Governors,bernanke
+20120425,2,Eric Rosengren,Boston FRB,rosengren
+20120425,3,Janet Yellen,Board of Governors,yellen
+20120425,4,Charles L Evans,Chicago FRB,evans
+20120425,5,Daniel Tarullo,Board of Governors,tarullo
+20120425,6,William Dudley,New York FRB,dudley
+20120425,7,Esther George,Kansas City FRB,george
+20120425,8,Jeffrey Lacker,Richmond FRB,lacker
+20120425,9,Dennis P Lockhart,Atlanta FRB,lockhart
+20120425,10,Charles Plosser,Philadelphia FRB,plosser
+20120425,11,Sandra Pianalto,Cleveland FRB,pianalto
+20120425,12,James Bullard,St. Louis FRB,bullard
+20120425,13,Elizabeth A Duke,Board of Governors,duke
+20120425,14,John C Williams,San Francisco FRB,williams
+20120425,15,Sarah Bloom Raskin,Board of Governors,raskin
+20120425,16,Narayana Kocherlakota,Minneapolis FRB,kocherlakota
+20120425,17,Richard Fisher,Dallas FRB,fisher
+20120620,1,Charles L Evans,Chicago FRB,evans
+20120620,2,Esther George,Kansas City FRB,george
+20120620,3,William Dudley,New York FRB,dudley
+20120620,4,Janet Yellen,Board of Governors,yellen
+20120620,5,Sarah Bloom Raskin,Board of Governors,raskin
+20120620,6,Daniel Tarullo,Board of Governors,tarullo
+20120620,7,Narayana Kocherlakota,Minneapolis FRB,kocherlakota
+20120620,8,James Bullard,St. Louis FRB,bullard
+20120620,9,Jeffrey Lacker,Richmond FRB,lacker
+20120620,10,Charles Plosser,Philadelphia FRB,plosser
+20120620,11,Elizabeth A Duke,Board of Governors,duke
+20120620,12,Chairman Bernanke,Board of Governors,bernanke
+20120620,13,Jerome Powell,Board of Governors,powell
+20120620,14,John C Williams,San Francisco FRB,williams
+20120620,15,Sandra Pianalto,Cleveland FRB,pianalto
+20120620,16,Eric Rosengren,Boston FRB,rosengren
+20120620,17,Dennis P Lockhart,Atlanta FRB,lockhart
+20120620,18,Jeremy C Stein,Board of Governors,stein
+20120620,19,Richard Fisher,Dallas FRB,fisher
+20120913,1,Daniel Tarullo,Board of Governors,tarullo
+20120913,2,Sandra Pianalto,Cleveland FRB,pianalto
+20120913,3,Sarah Bloom Raskin,Board of Governors,raskin
+20120913,4,Esther George,Kansas City FRB,george
+20120913,5,James Bullard,St. Louis FRB,bullard
+20120913,6,John C Williams,San Francisco FRB,williams
+20120913,7,Jerome Powell,Board of Governors,powell
+20120913,8,Chairman Bernanke,Board of Governors,bernanke
+20120913,9,Jeffrey Lacker,Richmond FRB,lacker
+20120913,10,Elizabeth A Duke,Board of Governors,duke
+20120913,11,Charles Plosser,Philadelphia FRB,plosser
+20120913,12,Dennis P Lockhart,Atlanta FRB,lockhart
+20120913,13,Narayana Kocherlakota,Minneapolis FRB,kocherlakota
+20120913,14,Richard Fisher,Dallas FRB,fisher
+20120913,15,Charles L Evans,Chicago FRB,evans
+20120913,16,Eric Rosengren,Boston FRB,rosengren
+20120913,17,William Dudley,New York FRB,dudley
+20120913,18,Janet Yellen,Board of Governors,yellen
+20120913,19,Jeremy C Stein,Board of Governors,stein
+20121212,1,William Dudley,New York FRB,dudley
+20121212,2,Narayana Kocherlakota,Minneapolis FRB,kocherlakota
+20121212,3,Daniel Tarullo,Board of Governors,tarullo
+20121212,4,Sarah Bloom Raskin,Board of Governors,raskin
+20121212,5,Charles L Evans,Chicago FRB,evans
+20121212,6,James Bullard,St. Louis FRB,bullard
+20121212,7,Eric Rosengren,Boston FRB,rosengren
+20121212,8,Esther George,Kansas City FRB,george
+20121212,9,Dennis P Lockhart,Atlanta FRB,lockhart
+20121212,10,Chairman Bernanke,Board of Governors,bernanke
+20121212,11,Elizabeth A Duke,Board of Governors,duke
+20121212,12,Richard Fisher,Dallas FRB,fisher
+20121212,13,Sandra Pianalto,Cleveland FRB,pianalto
+20121212,14,Janet Yellen,Board of Governors,yellen
+20121212,15,Jerome Powell,Board of Governors,powell
+20121212,16,John C Williams,San Francisco FRB,williams
+20121212,17,Jeffrey Lacker,Richmond FRB,lacker
+20121212,18,Charles Plosser,Philadelphia FRB,plosser
+20121212,19,Jeremy C Stein,Board of Governors,stein
+20130320,1,Charles L Evans,Chicago FRB,evans
+20130320,2,John C Williams,San Francisco FRB,williams
+20130320,3,Eric Rosengren,Boston FRB,rosengren
+20130320,4,Elizabeth A Duke,Board of Governors,duke
+20130320,5,Jeremy C Stein,Board of Governors,stein
+20130320,6,Janet Yellen,Board of Governors,yellen
+20130320,7,Jeffrey Lacker,Richmond FRB,lacker
+20130320,8,Dennis P Lockhart,Atlanta FRB,lockhart
+20130320,9,Sarah Bloom Raskin,Board of Governors,raskin
+20130320,10,Chairman Bernanke,Board of Governors,bernanke
+20130320,11,Daniel Tarullo,Board of Governors,tarullo
+20130320,12,Esther George,Kansas City FRB,george
+20130320,13,Jerome Powell,Board of Governors,powell
+20130320,14,William Dudley,New York FRB,dudley
+20130320,15,Sandra Pianalto,Cleveland FRB,pianalto
+20130320,16,Richard Fisher,Dallas FRB,fisher
+20130320,17,Charles Plosser,Philadelphia FRB,plosser
+20130320,18,James Bullard,St. Louis FRB,bullard
+20130320,19,Narayana Kocherlakota,Minneapolis FRB,kocherlakota
+20130619,1,John C Williams,San Francisco FRB,williams
+20130619,2,Richard Fisher,Dallas FRB,fisher
+20130619,3,Sandra Pianalto,Cleveland FRB,pianalto
+20130619,4,Charles L Evans,Chicago FRB,evans
+20130619,5,Daniel Tarullo,Board of Governors,tarullo
+20130619,6,Eric Rosengren,Boston FRB,rosengren
+20130619,7,Dennis P Lockhart,Atlanta FRB,lockhart
+20130619,8,Janet Yellen,Board of Governors,yellen
+20130619,9,Chairman Bernanke,Board of Governors,bernanke
+20130619,10,Sarah Bloom Raskin,Board of Governors,raskin
+20130619,11,Jeffrey Lacker,Richmond FRB,lacker
+20130619,12,Jeremy C Stein,Board of Governors,stein
+20130619,13,Elizabeth A Duke,Board of Governors,duke
+20130619,14,Charles Plosser,Philadelphia FRB,plosser
+20130619,15,Jerome Powell,Board of Governors,powell
+20130619,16,William Dudley,New York FRB,dudley
+20130619,17,Narayana Kocherlakota,Minneapolis FRB,kocherlakota
+20130619,18,James Bullard,St. Louis FRB,bullard
+20130619,19,Esther George,Kansas City FRB,george
+20130918,1,Esther George,Kansas City FRB,george
+20130918,2,Chairman Bernanke,Board of Governors,bernanke
+20130918,3,Dennis P Lockhart,Atlanta FRB,lockhart
+20130918,4,Eric Rosengren,Boston FRB,rosengren
+20130918,5,Jeremy C Stein,Board of Governors,stein
+20130918,6,John C Williams,San Francisco FRB,williams
+20130918,7,Sandra Pianalto,Cleveland FRB,pianalto
+20130918,8,Daniel Tarullo,Board of Governors,tarullo
+20130918,9,Richard Fisher,Dallas FRB,fisher
+20130918,10,Jeffrey Lacker,Richmond FRB,lacker
+20130918,11,Janet Yellen,Board of Governors,yellen
+20130918,12,James Bullard,St. Louis FRB,bullard
+20130918,13,Charles Plosser,Philadelphia FRB,plosser
+20130918,14,Charles L Evans,Chicago FRB,evans
+20130918,15,Jerome Powell,Board of Governors,powell
+20130918,16,Narayana Kocherlakota,Minneapolis FRB,kocherlakota
+20130918,17,William Dudley,New York FRB,dudley
+20131218,1,James Bullard,St. Louis Reserve Bank,bullard
+20131218,2,Dennis P Lockhart,Atlanta Reserve Bank,lockhart
+20131218,3,Richard Fisher,Dallas Reserve Bank,fisher
+20131218,4,William Dudley,New York Reserve Bank,dudley
+20131218,5,Janet Yellen,Office of Board Members,yellen
+20131218,6,Charles Plosser,Philadelphia Reserve Bank,plosser
+20131218,7,Jeffrey Lacker,Richmond Reserve Bank,lacker
+20131218,8,John C Williams,San Francisco Reserve Bank,williams
+20131218,9,Sandra Pianalto,Cleveland Reserve Bank,pianalto
+20131218,10,Charles L Evans,Chicago Reserve Bank,evans
+20131218,11,Eric Rosengren,Boston Reserve Bank,rosengren
+20131218,12,Jerome Powell,Office of Board Members,powell
+20131218,13,Jeremy C Stein,Office of Board Members,stein
+20131218,14,Esther George,Kansas City Reserve Bank,george
+20131218,15,Chairman Bernanke,Office of Board Members,bernanke
+20131218,16,Narayana Kocherlakota,Minneapolis Reserve Bank,kocherlakota
+20131218,17,Daniel Tarullo,Office of Board Members,tarullo
+20140319,1,Sandra Pianalto,Cleveland Reserve Bank,pianalto
+20140319,2,Daniel Tarullo,Office of Board Members,tarullo
+20140319,3,Dennis P Lockhart,Atlanta Reserve Bank,lockhart
+20140319,4,James Bullard,St. Louis Reserve Bank,bullard
+20140319,5,Jeffrey Lacker,Richmond Reserve Bank,lacker
+20140319,6,John C Williams,San Francisco Reserve Bank,williams
+20140319,7,Eric Rosengren,Boston Reserve Bank,rosengren
+20140319,8,William Dudley,New York Reserve Bank,dudley
+20140319,9,Richard Fisher,Dallas Reserve Bank,fisher
+20140319,10,Jeremy C Stein,Office of Board Members,stein
+20140319,11,Charles Plosser,Philadelphia Reserve Bank,plosser
+20140319,12,Esther George,Kansas City Reserve Bank,george
+20140319,13,Narayana Kocherlakota,Minneapolis Reserve Bank,kocherlakota
+20140319,14,Janet Yellen,Office of Board Members,yellen
+20140319,15,Jerome Powell,Office of Board Members,powell
+20140319,16,Charles L Evans,Chicago Reserve Bank,evans
+20140618,1,Jerome Powell,Office of Board Members,powell
+20140618,2,John C Williams,San Francisco Reserve Bank,williams
+20140618,3,Daniel Tarullo,Office of Board Members,tarullo
+20140618,4,Charles Plosser,Philadelphia Reserve Bank,plosser
+20140618,5,Stanley Fischer,Office of Board Members,fischer
+20140618,6,Jeffrey Lacker,Richmond Reserve Bank,lacker
+20140618,7,Eric Rosengren,Boston Reserve Bank,rosengren
+20140618,8,Loretta Mester,Cleveland Reserve Bank,mester
+20140618,9,Narayana Kocherlakota,Minneapolis Reserve Bank,kocherlakota
+20140618,10,Dennis P Lockhart,Atlanta Reserve Bank,lockhart
+20140618,11,James Bullard,St. Louis Reserve Bank,bullard
+20140618,12,Charles L Evans,Chicago Reserve Bank,evans
+20140618,13,Esther George,Kansas City Reserve Bank,george
+20140618,14,Janet Yellen,Office of Board Members,yellen
+20140618,15,William Dudley,New York Reserve Bank,dudley
+20140618,16,Richard Fisher,Dallas Reserve Bank,fisher
+20140917,1,Richard Fisher,Dallas Reserve Bank,fisher
+20140917,2,Charles Plosser,Philadelphia Reserve Bank,plosser
+20140917,3,Jerome Powell,Office of Board Members,powell
+20140917,4,Jeffrey Lacker,Richmond Reserve Bank,lacker
+20140917,5,Chairman Yellen,Office of Board Members,yellen
+20140917,6,Narayana Kocherlakota,Minneapolis Reserve Bank,kocherlakota
+20140917,7,Esther George,Kansas City Reserve Bank,george
+20140917,8,Loretta J Mester,Cleveland Reserve Bank,mester
+20140917,9,Charles L Evans,Chicago Reserve Bank,evans
+20140917,10,John C Williams,San Francisco Reserve Bank,williams
+20140917,11,Dennis P Lockhart,Atlanta Reserve Bank,lockhart
+20140917,12,Lael Brainard,Office of Board Members,brainard
+20140917,13,William Dudley,New York Reserve Bank,dudley
+20140917,14,Stanley Fischer,Office of Board Members,fischer
+20140917,15,James Bullard,St. Louis Reserve Bank,bullard
+20140917,16,Eric Rosengren,Boston Reserve Bank,rosengren
+20140917,17,Daniel Tarullo,Office of Board Members,tarullo
+20141217,1,Esther George,Kansas City Reserve Bank,george
+20141217,2,William Dudley,New York Reserve Bank,dudley
+20141217,3,Jerome Powell,Office of Board Members,powell
+20141217,4,Dennis P Lockhart,Atlanta Reserve Bank,lockhart
+20141217,5,John C Williams,San Francisco Reserve Bank,williams
+20141217,6,Chair Yellen,Office of Board Members,yellen
+20141217,7,Loretta J Mester,Cleveland Reserve Bank,mester
+20141217,8,Charles L Evans,Chicago Reserve Bank,evans
+20141217,9,Stanley Fischer,Office of Board Members,fischer
+20141217,10,Narayana Kocherlakota,Minneapolis Reserve Bank,kocherlakota
+20141217,11,Lael Brainard,Office of Board Members,brainard
+20141217,12,Daniel Tarullo,Office of Board Members,tarullo
+20141217,13,Eric Rosengren,Boston Reserve Bank,rosengren
+20141217,14,Charles Plosser,Philadelphia Reserve Bank,plosser
+20141217,15,Richard Fisher,Dallas Reserve Bank,fisher
+20141217,16,James Bullard,St. Louis Reserve Bank,bullard
+20141217,17,Jeffrey Lacker,Richmond Reserve Bank,lacker
+20150318,1,Daniel Tarullo,Office of Board Members,tarullo
+20150318,2,Jerome Powell,Office of Board Members,powell
+20150318,3,Lael Brainard,Office of Board Members,brainard
+20150318,4,Blake Prichard,Philadelphia Reserve Bank,prichard
+20150318,5,James Bullard,St. Louis Reserve Bank,bullard
+20150318,6,Eric Rosengren,Boston Reserve Bank,rosengren
+20150318,7,Loretta J Mester,Cleveland Reserve Bank,mester
+20150318,8,Narayana Kocherlakota,Minneapolis Reserve Bank,kocherlakota
+20150318,9,Chairman Yellen,Office of Board Members,yellen
+20150318,10,Dennis P Lockhart,Atlanta Reserve Bank,lockhart
+20150318,11,John C Williams,San Francisco Reserve Bank,williams
+20150318,12,Stanley Fischer,Office of Board Members,fischer
+20150318,13,Esther George,Kansas City Reserve Bank,george
+20150318,14,William Dudley,New York Reserve Bank,dudley
+20150318,15,Charles L Evans,Chicago Reserve Bank,evans
+20150318,16,Helen Holcomb,Dallas Reserve Bank,holcomb
+20150318,17,Jeffrey Lacker,Richmond Reserve Bank,lacker
+20150617,1,Blake Prichard,Philadelphia Reserve Bank,prichard
+20150617,2,James Bullard,St. Louis Reserve Bank,bullard
+20150617,3,Stanley Fischer,Office of Board Members,fischer
+20150617,4,Esther George,Kansas City Reserve Bank,george
+20150617,5,Daniel Tarullo,Office of Board Members,tarullo
+20150617,6,Narayana Kocherlakota,Minneapolis Reserve Bank,kocherlakota
+20150617,7,Eric Rosengren,Boston Reserve Bank,rosengren
+20150617,8,Jeffrey Lacker,Richmond Reserve Bank,lacker
+20150617,9,Loretta J Mester,Cleveland Reserve Bank,mester
+20150617,10,Chairman Yellen,Office of Board Members,yellen
+20150617,11,John C Williams,San Francisco Reserve Bank,williams
+20150617,12,Charles L Evans,Chicago Reserve Bank,evans
+20150617,13,Helen Holcomb,Dallas Reserve Bank,holcomb
+20150617,14,Lael Brainard,Office of Board Members,brainard
+20150617,15,Jerome Powell,Office of Board Members,powell
+20150617,16,Dennis P Lockhart,Atlanta Reserve Bank,lockhart
+20150617,17,William Dudley,New York Reserve Bank,dudley
+20150917,1,Chairman Yellen,Office of Board Members,yellen
+20150917,2,Jerome Powell,Office of Board Members,powell
+20150917,3,James Bullard,St. Louis Reserve Bank,bullard
+20150917,4,Esther George,Kansas City Reserve Bank,george
+20150917,5,Dennis P Lockhart,Atlanta Reserve Bank,lockhart
+20150917,6,John C Williams,San Francisco Reserve Bank,williams
+20150917,7,Lael Brainard,Office of Board Members,brainard
+20150917,8,Daniel Tarullo,Office of Board Members,tarullo
+20150917,9,Eric Rosengren,Boston Reserve Bank,rosengren
+20150917,10,Loretta J Mester,Cleveland Reserve Bank,mester
+20150917,11,Patrick Harker,Philadelphia Reserve Bank,harker
+20150917,12,Robert Kaplan,Dallas Reserve Bank,kaplan
+20150917,13,Narayana Kocherlakota,Minneapolis Reserve Bank,kocherlakota
+20150917,14,Jeffrey Lacker,Richmond Reserve Bank,lacker
+20150917,15,Stanley Fischer,Office of Board Members,fischer
+20150917,16,William Dudley,New York Reserve Bank,dudley
+20150917,17,Charles L Evans,Chicago Reserve Bank,evans
+20151216,1,Robert Kaplan,Dallas Reserve Bank,kaplan
+20151216,2,Stanley Fischer,Office of Board Members,fischer
+20151216,3,James Bullard,St. Louis Reserve Bank,bullard
+20151216,4,Lael Brainard,Office of Board Members,brainard
+20151216,5,Daniel Tarullo,Office of Board Members,tarullo
+20151216,6,William Dudley,New York Reserve Bank,dudley
+20151216,7,Loretta J Mester,Cleveland Reserve Bank,mester
+20151216,8,Dennis P. Lockhart,Atlanta Reserve Bank,lockhart
+20151216,9,Charles L Evans,Chicago Reserve Bank,evans
+20151216,10,James Lyon,Minneapolis Reserve Bank,lyon
+20151216,11,Jeffrey Lacker,Richmond Reserve Bank,lacker
+20151216,12,Patrick T. Harker,Philadelphia Reserve Bank,harker
+20151216,13,Jerome Powell,Office of Board Members,powell
+20151216,14,Eric Rosengren,Boston Reserve Bank,rosengren
+20151216,15,Esther George,Kansas City Reserve Bank,george
+20151216,16,John C Williams,San Francisco Reserve Bank,williams
+20151216,17,Chair Yellen,Office of Board Members,yellen
+20160316,1,Charles L Evans,Chicago Reserve Bank,evans
+20160316,2,Lael Brainard,Office of Board Members,brainard
+20160316,3,Neel Kashkari,Minneapolis Reserve Bank,kashkari
+20160316,4,John C Williams,San Francisco Reserve Bank,williams
+20160316,5,Loretta J Mester,Cleveland Reserve Bank,mester
+20160316,6,Daniel Tarullo,Office of Board Members,tarullo
+20160316,7,Esther George,Kansas City Reserve Bank,george
+20160316,8,Stanley Fischer,Office of Board Members,fischer
+20160316,9,Jeffrey Lacker,Richmond Reserve Bank,lacker
+20160316,10,William Dudley,New York Reserve Bank,dudley
+20160316,11,Patrick T. Harker,Philadelphia Reserve Bank,harker
+20160316,12,Chair Yellen,Office of Board Members,yellen
+20160316,13,Eric Rosengren,Boston Reserve Bank,rosengren
+20160316,14,Dennis P Lockhart,Atlanta Reserve Bank,lockhart
+20160316,15,Jerome Powell,Office of Board Members,powell
+20160316,16,Robert S. Kaplan,Dallas Reserve Bank,kaplan
+20160316,17,James Bullard,St. Louis Reserve Bank,bullard
+20160615,1,Robert S. Kaplan,Dallas Reserve Bank,kaplan
+20160615,2,Neel Kashkari,Minneapolis Reserve Bank,kashkari
+20160615,3,Jerome Powell,Office of Board Members,powell
+20160615,4,Stanley Fischer,Office of Board Members,fischer
+20160615,5,Patrick T. Harker,Philadelphia Reserve Bank,harker
+20160615,6,Charles L Evans,Chicago Reserve Bank,evans
+20160615,7,Eric Rosengren,Boston Reserve Bank,rosengren
+20160615,8,Dennis P Lockhart,Atlanta Reserve Bank,lockhart
+20160615,9,Loretta J Mester,Cleveland Reserve Bank,mester
+20160615,10,Daniel Tarullo,Office of Board Members,tarullo
+20160615,11,Chair Yellen,Office of Board Members,yellen
+20160615,12,Esther George,Kansas City Reserve Bank,george
+20160615,13,James Bullard,St. Louis Reserve Bank,bullard
+20160615,14,Jeffrey Lacker,Richmond Reserve Bank,lacker
+20160615,15,Lael Brainard,Office of Board Members,brainard
+20160615,16,John C Williams,San Francisco Reserve Bank,williams
+20160615,17,William Dudley,New York Reserve Bank,dudley
+20160921,1,Eric Rosengren,Boston Reserve Bank,rosengren
+20160921,2,Chair Yellen,Office of Board Members,yellen
+20160921,3,Neel Kashkari,Minneapolis Reserve Bank,kashkari
+20160921,4,Daniel Tarullo,Office of Board Members,tarullo
+20160921,5,Patrick T. Harker,Philadelphia Reserve Bank,harker
+20160921,6,William Dudley,New York Reserve Bank,dudley
+20160921,7,Stanley Fischer,Office of Board Members,fischer
+20160921,8,Lael Brainard,Office of Board Members,brainard
+20160921,9,Loretta J Mester,Cleveland Reserve Bank,mester
+20160921,10,Jerome Powell,Office of Board Members,powell
+20160921,11,Charles L Evans,Chicago Reserve Bank,evans
+20160921,12,Robert S. Kaplan,Dallas Reserve Bank,kaplan
+20160921,13,John C Williams,San Francisco Reserve Bank,williams
+20160921,14,Dennis P Lockhart,Atlanta Reserve Bank,lockhart
+20160921,15,James Bullard,St. Louis Reserve Bank,bullard
+20160921,16,Esther George,Kansas City Reserve Bank,george
+20160921,17,Jeffrey Lacker,Richmond Reserve Bank,lacker
+20161214,1,Stanley Fischer,Office of Board Members,fischer
+20161214,2,Eric Rosengren,Boston Reserve Bank,rosengren
+20161214,3,William Dudley,New York Reserve Bank,dudley
+20161214,4,Neel Kashkari,Minneapolis Reserve Bank,kashkari
+20161214,5,Dennis P Lockhart,Atlanta Reserve Bank,lockhart
+20161214,6,Jeffrey Lacker,Richmond Reserve Bank,lacker
+20161214,7,Loretta J Mester,Cleveland Reserve Bank,mester
+20161214,8,Charles L Evans,Chicago Reserve Bank,evans
+20161214,9,Chair Yellen,Office of Board Members,yellen
+20161214,10,Jerome Powell,Office of Board Members,powell
+20161214,11,Daniel Tarullo,Office of Board Members,tarullo
+20161214,12,Patrick T. Harker,Philadelphia Reserve Bank,harker
+20161214,13,Lael Brainard,Office of Board Members,brainard
+20161214,14,John C Williams,San Francisco Reserve Bank,williams
+20161214,15,James Bullard,St. Louis Reserve Bank,bullard
+20161214,16,Esther George,Kansas City Reserve Bank,george
+20161214,17,Robert S. Kaplan,Dallas Reserve Bank,kaplan
+20170315,1,Lael Brainard,Office of Board Members,brainard
+20170315,2,John C Williams,San Francisco Reserve Bank,williams
+20170315,3,Charles L Evans,Chicago Reserve Bank,evans
+20170315,4,Esther George,Kansas City Reserve Bank,george
+20170315,5,Jeffrey Lacker,Richmond Reserve Bank,lacker
+20170315,6,Stanley Fischer,Office of Board Members,fischer
+20170315,7,William Dudley,New York Reserve Bank,dudley
+20170315,8,Daniel Tarullo,Office of Board Members,tarullo
+20170315,9,Chair Yellen,Office of Board Members,yellen
+20170315,10,Neel Kashkari,Minneapolis Reserve Bank,kashkari
+20170315,11,Patrick T. Harker,Philadelphia Reserve Bank,harker
+20170315,12,James Bullard,St. Louis Reserve Bank,bullard
+20170315,13,Robert S. Kaplan,Dallas Reserve Bank,kaplan
+20170315,14,Jerome Powell,Office of Board Members,powell
+20170315,15,Eric Rosengren,Boston Reserve Bank,rosengren
+20170315,16,Marie Gooding,Atlanta Reserve Bank,gooding
+20170315,17,Loretta J Mester,Cleveland Reserve Bank,mester
+20170614,1,Lael Brainard,Office of Board Members,brainard
+20170614,2,Charles L Evans,Chicago Reserve Bank,evans
+20170614,3,Loretta J Mester,Cleveland Reserve Bank,mester
+20170614,4,William Dudley,New York Reserve Bank,dudley
+20170614,5,Chair Yellen,Office of Board Members,yellen
+20170614,6,Mark L. Mullinix,Richmond Reserve Bank,mullinix
+20170614,7,Patrick T. Harker,Philadelphia Reserve Bank,harker
+20170614,8,Jerome Powell,Office of Board Members,powell
+20170614,9,Robert S. Kaplan,Dallas Reserve Bank,kaplan
+20170614,10,Esther George,Kansas City Reserve Bank,george
+20170614,11,Raphael Bostic,Atlanta Reserve Bank,bostic
+20170614,12,James Bullard,St. Louis Reserve Bank,bullard
+20170614,13,Stanley Fischer,Office of Board Members,fischer
+20170614,14,Neel Kashkari,Minneapolis Reserve Bank,kashkari
+20170614,15,John C Williams,San Francisco Reserve Bank,williams
+20170614,16,Eric Rosengren,Boston Reserve Bank,rosengren
+20170920,1,Chair Yellen,Office of Board Members,yellen
+20170920,2,Stanley Fischer,Office of Board Members,fischer
+20170920,3,Esther George,Kansas City Reserve Bank,george
+20170920,4,Jerome Powell,Office of Board Members,powell
+20170920,5,Neel Kashkari,Minneapolis Reserve Bank,kashkari
+20170920,6,Robert S. Kaplan,Dallas Reserve Bank,kaplan
+20170920,7,Charles L Evans,Chicago Reserve Bank,evans
+20170920,8,Eric Rosengren,Boston Reserve Bank,rosengren
+20170920,9,Mark L. Mullinix,Richmond Reserve Bank,mullinix
+20170920,10,William Dudley,New York Reserve Bank,dudley
+20170920,11,Patrick T. Harker,Philadelphia Reserve Bank,harker
+20170920,12,James Bullard,St. Louis Reserve Bank,bullard
+20170920,13,Raphael Bostic,Atlanta Reserve Bank,bostic
+20170920,14,Lael Brainard,Office of Board Members,brainard
+20170920,15,Loretta J Mester,Cleveland Reserve Bank,mester
+20170920,16,John C Williams,San Francisco Reserve Bank,williams
+20171213,1,Mark L. Mullinix,Richmond Reserve Bank,mullinix
+20171213,2,Patrick T. Harker,Philadelphia Reserve Bank,harker
+20171213,3,James Bullard,St. Louis Reserve Bank,bullard
+20171213,4,Charles L Evans,Chicago Reserve Bank,evans
+20171213,5,Neel Kashkari,Minneapolis Reserve Bank,kashkari
+20171213,6,Randal Quarles,Office of Board Members,quarles
+20171213,7,Jerome Powell,Office of Board Members,powell
+20171213,8,John C Williams,San Francisco Reserve Bank,williams
+20171213,9,Robert S. Kaplan,Dallas Reserve Bank,kaplan
+20171213,10,Esther George,Kansas City Reserve Bank,george
+20171213,11,Eric Rosengren,Boston Reserve Bank,rosengren
+20171213,12,William Dudley,New York Reserve Bank,dudley
+20171213,13,Chair Yellen,Office of Board Members,yellen
+20171213,14,Lael Brainard,Office of Board Members,brainard
+20171213,15,Loretta J Mester,Cleveland Reserve Bank,mester
+20171213,16,Raphael Bostic,Atlanta Reserve Bank,bostic
+20180321,1,Charles L. Evans,Chicago Reserve Bank,evans
+20180321,2,Raphael Bostic,Atlanta Reserve Bank,bostic
+20180321,3,Robert S. Kaplan,Dallas Reserve Bank,kaplan
+20180321,4,Randal Quarles,Office of Board Members,quarles
+20180321,5,John C. Williams,San Francisco Reserve Bank,williams
+20180321,6,James Bullard,St. Louis Reserve Bank,bullard
+20180321,7,Thomas I. Barkin,Richmond Reserve Bank,barkin
+20180321,8,Eric Rosengren,Boston Reserve Bank,rosengren
+20180321,9,William Dudley,New York Reserve Bank,dudley
+20180321,10,Esther George,Kansas City Reserve Bank,george
+20180321,11,Neel Kashkari,Minneapolis Reserve Bank,kashkari
+20180321,12,Chairman Powell,Office of Board Members,powell
+20180321,13,Loretta J. Mester,Cleveland Reserve Bank,mester
+20180321,14,Lael Brainard,Office of Board Members,brainard
+20180321,15,Patrick T. Harker,Philadelphia Reserve Bank,harker
+20180613,1,Robert S. Kaplan,Dallas Reserve Bank,kaplan
+20180613,2,Raphael Bostic,Atlanta Reserve Bank,bostic
+20180613,3,Thomas I. Barkin,Richmond Reserve Bank,barkin
+20180613,4,Neel Kashkari,Minneapolis Reserve Bank,kashkari
+20180613,5,Eric Rosengren,Boston Reserve Bank,rosengren
+20180613,6,John C Williams,San Francisco Reserve Bank,williams
+20180613,7,Patrick T. Harker,Philadelphia Reserve Bank,harker
+20180613,8,Charles L Evans,Chicago Reserve Bank,evans
+20180613,9,Randal Quarles,Office of Board Members,quarles
+20180613,10,Loretta J Mester,Cleveland Reserve Bank,mester
+20180613,11,Chairman Powell,Office of Board Members,powell
+20180613,12,James Bullard,St. Louis Reserve Bank,bullard
+20180613,13,Lael Brainard,Office of Board Members,brainard
+20180613,14,William Dudley,New York Reserve Bank,dudley
+20180613,15,Esther George,Kansas City Reserve Bank,george
+20180926,1,Neel Kashkari,Minneapolis Reserve Bank,kashkari
+20180926,2,Robert S. Kaplan,Dallas Reserve Bank,kaplan
+20180926,3,Patrick T. Harker,Philadelphia Reserve Bank,harker
+20180926,4,James Bullard,St. Louis Reserve Bank,bullard
+20180926,5,Raphael Bostic,Atlanta Reserve Bank,bostic
+20180926,6,Esther George,Kansas City Reserve Bank,george
+20180926,7,Eric Rosengren,Boston Reserve Bank,rosengren
+20180926,8,Thomas I. Barkin,Richmond Reserve Bank,barkin
+20180926,9,Chairman Powell,Office of Board Members,powell
+20180926,10,John C. Williams,New York Reserve Bank,williams
+20180926,11,Richard Clarida,Office of Board Members,clarida
+20180926,12,Loretta J Mester,Cleveland Reserve Bank,mester
+20180926,13,Lael Brainard,Office of Board Members,brainard
+20180926,14,Randal Quarles,Office of Board Members,quarles
+20180926,15,Charles L Evans,Chicago Reserve Bank,evans
+20180926,16,Mark Gould,San Francisco Reserve Bank,gould
+20181219,1,Neel Kashkari,Minneapolis Reserve Bank,kashkari
+20181219,2,Lael Brainard,Office of Board Members,brainard
+20181219,3,John C. Williams,New York Reserve Bank,williams
+20181219,4,Richard Clarida,Office of Board Members,clarida
+20181219,5,James Bullard,St. Louis Reserve Bank,bullard
+20181219,6,Thomas I. Barkin,Richmond Reserve Bank,barkin
+20181219,7,Mary Daly,San Francisco Reserve Bank,daly
+20181219,8,Michelle Bowman,Office of Board Members,bowman
+20181219,9,Robert S. Kaplan,Dallas Reserve Bank,kaplan
+20181219,10,Esther George,Kansas City Reserve Bank,george
+20181219,11,Randal Quarles,Office of Board Members,quarles
+20181219,12,Chairman Powell,Office of Board Members,powell
+20181219,13,Eric Rosengren,Boston Reserve Bank,rosengren
+20181219,14,Loretta J Mester,Cleveland Reserve Bank,mester
+20181219,15,Patrick T. Harker,Philadelphia Reserve Bank,harker
+20181219,16,Charles L Evans,Chicago Reserve Bank,evans
+20181219,17,Raphael Bostic,Atlanta Reserve Bank,bostic
+20190320,1,Michelle Bowman,Office of Board Members,bowman
+20190320,2,Mary Daly,San Francisco Reserve Bank,daly
+20190320,3,Charles L Evans,Chicago Reserve Bank,evans
+20190320,4,Randal Quarles,Office of Board Members,quarles
+20190320,5,Esther George,Kansas City Reserve Bank,george
+20190320,6,Loretta J Mester,Cleveland Reserve Bank,mester
+20190320,7,Chairman Powell,Office of Board Members,powell
+20190320,8,John C. Williams,New York Reserve Bank,williams
+20190320,9,Raphael Bostic,Atlanta Reserve Bank,bostic
+20190320,10,Lael Brainard,Office of Board Members,brainard
+20190320,11,Thomas I. Barkin,Richmond Reserve Bank,barkin
+20190320,12,Patrick T. Harker,Philadelphia Reserve Bank,harker
+20190320,13,James Bullard,St. Louis Reserve Bank,bullard
+20190320,14,Robert S. Kaplan,Dallas Reserve Bank,kaplan
+20190320,15,Eric Rosengren,Boston Reserve Bank,rosengren
+20190320,16,Richard Clarida,Office of Board Members,clarida
+20190320,17,Neel Kashkari,Minneapolis Reserve Bank,kashkari
+20190619,1,John C. Williams,New York Reserve Bank,williams
+20190619,2,Richard Clarida,Office of Board Members,clarida
+20190619,3,Lael Brainard,Office of Board Members,brainard
+20190619,4,Charles L Evans,Chicago Reserve Bank,evans
+20190619,5,Chair Powell,Office of Board Members,powell
+20190619,6,Raphael Bostic,Atlanta Reserve Bank,bostic
+20190619,7,Eric Rosengren,Boston Reserve Bank,rosengren
+20190619,8,Thomas I. Barkin,Richmond Reserve Bank,barkin
+20190619,9,Randal Quarles,Office of Board Members,quarles
+20190619,10,Esther George,Kansas City Reserve Bank,george
+20190619,11,Michelle Bowman,Office of Board Members,bowman
+20190619,12,James Bullard,St. Louis Reserve Bank,bullard
+20190619,13,Loretta J Mester,Cleveland Reserve Bank,mester
+20190619,14,Robert S. Kaplan,Dallas Reserve Bank,kaplan
+20190619,15,Patrick T. Harker,Philadelphia Reserve Bank,harker
+20190619,16,Mary Daly,San Francisco Reserve Bank,daly
+20190619,17,Neel Kashkari,Minneapolis Reserve Bank,kashkari
+20190918,1,Randal Quarles,Office of Board Members,quarles
+20190918,2,Mary Daly,San Francisco Reserve Bank,daly
+20190918,3,John C. Williams,New York Reserve Bank,williams
+20190918,4,Michelle Bowman,Office of Board Members,bowman
+20190918,5,Richard Clarida,Office of Board Members,clarida
+20190918,6,Eric Rosengren,Boston Reserve Bank,rosengren
+20190918,7,Chair Powell,Office of Board Members,powell
+20190918,8,Raphael Bostic,Atlanta Reserve Bank,bostic
+20190918,9,Thomas I. Barkin,Richmond Reserve Bank,barkin
+20190918,10,Patrick T. Harker,Philadelphia Reserve Bank,harker
+20190918,11,Charles L Evans,Chicago Reserve Bank,evans
+20190918,12,Loretta J Mester,Cleveland Reserve Bank,mester
+20190918,13,Esther George,Kansas City Reserve Bank,george
+20190918,14,Lael Brainard,Office of Board Members,brainard
+20190918,15,James Bullard,St. Louis Reserve Bank,bullard
+20190918,16,Robert S. Kaplan,Dallas Reserve Bank,kaplan
+20190918,17,Neel Kashkari,Minneapolis Reserve Bank,kashkari
+20191211,1,James Bullard,St. Louis Reserve Bank,bullard
+20191211,2,Lael Brainard,Office of Board Members,brainard
+20191211,3,Michelle Bowman,Office of Board Members,bowman
+20191211,4,Patrick T. Harker,Philadelphia Reserve Bank,harker
+20191211,5,John C. Williams,New York Reserve Bank,williams
+20191211,6,Eric Rosengren,Boston Reserve Bank,rosengren
+20191211,7,Loretta J. Mester,Cleveland Reserve Bank,mester
+20191211,8,Robert S. Kaplan,Dallas Reserve Bank,kaplan
+20191211,9,Chair Powell,Office of Board Members,powell
+20191211,10,Randal Quarles,Office of Board Members,quarles
+20191211,11,Esther George,Kansas City Reserve Bank,george
+20191211,12,Neel Kashkari,Minneapolis Reserve Bank,kashkari
+20191211,13,Thomas I. Barkin,Richmond Reserve Bank,barkin
+20191211,14,Richard Clarida,Office of Board Members,clarida
+20191211,15,Mary Daly,San Francisco Reserve Bank,daly
+20191211,16,Charles L. Evans,Chicago Reserve Bank,evans
+20191211,17,Raphael Bostic,Atlanta Reserve Bank,bostic
+20200610,1,James Bullard,St. Louis Reserve Bank,bullard
+20200610,2,John C. Williams,New York Reserve Bank,williams
+20200610,3,Randal Quarles,Office of Board Members,quarles
+20200610,4,Richard Clarida,Office of Board Members,clarida
+20200610,5,Thomas I. Barkin,Richmond Reserve Bank,barkin
+20200610,6,Esther George,Kansas City Reserve Bank,george
+20200610,7,Loretta J Mester,Cleveland Reserve Bank,mester
+20200610,8,Patrick T. Harker,Philadelphia Reserve Bank,harker
+20200610,9,Charles L Evans,Chicago Reserve Bank,evans
+20200610,10,Neel Kashkari,Minneapolis Reserve Bank,kashkari
+20200610,11,Chair Powell,Office of Board Members,powell
+20200610,12,Mary Daly,San Francisco Reserve Bank,daly
+20200610,13,Lael Brainard,Office of Board Members,brainard
+20200610,14,Robert S. Kaplan,Dallas Reserve Bank,kaplan
+20200610,15,Eric Rosengren,Boston Reserve Bank,rosengren
+20200610,16,Raphael Bostic,Atlanta Reserve Bank,bostic
+20200610,17,Michelle Bowman,Office of Board Members,bowman
+20200916,1,Mary Daly,San Francisco Reserve Bank,daly
+20200916,2,James Bullard,St. Louis Reserve Bank,bullard
+20200916,3,Michelle Bowman,Office of Board Members,bowman
+20200916,4,Raphael Bostic,Atlanta Reserve Bank,bostic
+20200916,5,Thomas I. Barkin,Richmond Reserve Bank,barkin
+20200916,6,Robert S. Kaplan,Dallas Reserve Bank,kaplan
+20200916,7,Richard Clarida,Office of Board Members,clarida
+20200916,8,Loretta J Mester,Cleveland Reserve Bank,mester
+20200916,9,Eric Rosengren,Boston Reserve Bank,rosengren
+20200916,10,Esther George,Kansas City Reserve Bank,george
+20200916,11,Neel Kashkari,Minneapolis Reserve Bank,kashkari
+20200916,12,John C. Williams,New York Reserve Bank,williams
+20200916,13,Patrick T. Harker,Philadelphia Reserve Bank,harker
+20200916,14,Randal Quarles,Office of Board Members,quarles
+20200916,15,Chair Powell,Office of Board Members,powell
+20200916,16,Charles L Evans,Chicago Reserve Bank,evans
+20200916,17,Lael Brainard,Office of Board Members,brainard
+20201216,1,Chair Powell,Office of Board Members,powell
+20201216,2,Thomas I. Barkin,Richmond Reserve Bank,barkin
+20201216,3,Charles L. Evans,Chicago Reserve Bank,evans
+20201216,4,Neel Kashkari,Minneapolis Reserve Bank,kashkari
+20201216,5,Loretta J. Mester,Cleveland Reserve Bank,mester
+20201216,6,Richard Clarida,Office of Board Members,clarida
+20201216,7,Mary Daly,San Francisco Reserve Bank,daly
+20201216,8,Robert S. Kaplan,Dallas Reserve Bank,kaplan
+20201216,9,Lael Brainard,Office of Board Members,brainard
+20201216,10,John C. Williams,New York Reserve Bank,williams
+20201216,11,Esther George,Kansas City Reserve Bank,george
+20201216,12,James Bullard,St. Louis Reserve Bank,bullard
+20201216,13,Randal Quarles,Office of Board Members,quarles
+20201216,14,Michelle Bowman,Office of Board Members,bowman
+20201216,15,Patrick T. Harker,Philadelphia Reserve Bank,harker
+20201216,16,Eric Rosengren,Boston Reserve Bank,rosengren
+20201216,17,Raphael Bostic,Atlanta Reserve Bank,bostic

@@ -1,0 +1,18 @@
+test_id,description,statistic,n,p,direction,family,note,timestamp,bh_p,verdict
+T1a,Dec 2026 rate SD rank among 2012-2025 Decembers (low = compressed),0.2914915440650687,14,0.5333333333333333,low,BH16,,2026-12-21T14:15:54Z,0.7757575757575758,KILLED
+T1b,Dec 2026 rate SD / core PCE SD rank (low = compressed),1.3078709094514918,14,0.4,low,BH16,,2026-12-21T14:15:54Z,0.6666666666666667,KILLED
+T1c,Dec 2026 rate SD / unemployment SD rank,1.4163943093313278,14,0.4,low,BH16,,2026-12-21T14:15:54Z,0.6666666666666667,KILLED
+T1d,Dec 2026 rate IQR rank,0.25,14,0.6,low,BH16,,2026-12-21T14:15:54Z,0.7999999999999999,KILLED
+T1e,Dec 2026 25bp cluster share rank (high = clustered),0.9444444444444444,14,0.2,high,BH16,,2026-12-21T14:15:54Z,0.5875706214689266,KILLED
+T1f,Dec 2026 rate/core ratio rank among all SEPs 2012-Sep 2026,1.3078709094514918,58,0.22033898305084745,low,BH16,,2026-12-21T14:15:54Z,0.5875706214689266,KILLED
+T1g,"rate/core ratio rank, ZLB-constrained Decembers excluded",1.3078709094514918,11,0.4166666666666667,low,BH16,,2026-12-21T14:15:54Z,0.6666666666666667,KILLED
+T1h,"Dec 2026 rate SD vs prediction from core and unemployment SD (n=14 Decembers), two-sided",-0.0345321408243521,14,0.9730714759558262,two-sided,BH16,,2026-12-21T14:15:54Z,1.0,H0 consistent
+T2a,"pooled excess tightness ratio, leave-one-meeting-out rule (Decembers); p = share of bootstrap >= 1",1.816330708590144,149,1.0,low,BH16,,2026-12-21T14:15:54Z,1.0,KILLED
+T2b,"pooled excess tightness ratio, leave-one-meeting-out rule (all SEPs); p = share of bootstrap >= 1",1.6466317072318981,594,1.0,low,BH16,,2026-12-21T14:15:54Z,1.0,KILLED
+T2c,"Dec 2026 excess tightness ratio (observed / rule-predicted SD, historical correlations) rank among 2012-2020 Dec ratios",1.4213292447525543,9,0.4,low,BH16,,2026-12-21T14:15:54Z,0.6666666666666667,KILLED
+T2c_D2,post-hoc: T2c vs historical ratios built the same approximate way,1.4213292447525543,9,0.4,low,post_hoc,"D2, not pre-registered",2026-12-21T14:15:54Z,,POST-HOC (not a verdict)
+T3a,"revision pull toward previous median, g (one-sided g>0), transition FE, cluster by person",0.242221193214601,557,6.570507738497107e-30,high,BH16,,2026-12-21T14:15:54Z,5.256406190797685e-29,HOLDS
+T3b,placebo: g vs pull toward a random peer's previous dot (p = share of placebo g >= g),0.12258492353485057,557,0.0,high,BH16,,2026-12-21T14:15:54Z,0.0,HOLDS
+T3c,T3a excluding ZLB-constrained transitions,0.21365594200111704,349,1.0034305182525294e-17,high,BH16,,2026-12-21T14:15:54Z,5.351629430680157e-17,HOLDS
+T4a,SPF Q4 2026 SD(T-bill) / SD(core PCE) rank among Q4 2012-2025,1.5599497347114082,14,0.8,low,BH16,,2026-12-21T14:15:54Z,0.9846153846153847,KILLED
+T4b,"FOMC ratio / SPF ratio for 2026, rank among 2012-2025",0.8384058026673845,14,0.2,low,BH16,,2026-12-21T14:15:54Z,0.5875706214689266,KILLED
