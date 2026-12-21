@@ -187,3 +187,4 @@ The brief would drop T3 if participant numbers were reassigned. They are, but th
 ## 8. Deviations log
 
 - **D1 (written before results):** T3 runs with linkage through the Fed's published participant key, although participant numbers are randomized per meeting (G1). This departs from the brief's literal "drop T3" rule; the rule's purpose (linkage) is met by the key.
+- **D4 (appended 2026-12-21, after results, in the follow-up PR):** section 5 says T2b uses the same bootstrap as T2a (2,000 draws). `run/analysis.py` used 2,000 draws for T2a but **500** for T2b. The original T2b result is kept unchanged. A post-hoc rerun with 2,000 draws (seed 7, `run/t2b_rerun.py`, `outputs/t2b_rerun_2000.json`) gives the same p (1.0); the comparison is reported in RESULT.md.

@@ -6,8 +6,11 @@ ROOT = Path(__file__).resolve().parents[4]; ST = Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT / "catch/catchlib")); import house_charts as hc
 O = ST / "outputs"; C = ST / "charts"; R = json.load(open(O / "results.json"))
 SRC = "Federal Reserve SEP compilations 2012-2020 and accessible SEP tables 2021-2026"
-ev = pd.read_csv(O / "events.csv", dtype={"meeting": str}); t2 = pd.read_csv(O / "t2_meetings.csv", dtype={"meeting": str})
-ev = ev.merge(t2.rename(columns={"n": "t2_n", "sd_dot": "t2_sd_dot", "sd_fit": "t2_sd_fit", "ratio": "t2_excess_tightness_lomo"}), on="meeting", how="left")
+ev = pd.read_csv(O / "events.csv", dtype={"meeting": str})
+ev = ev[[c for c in ev.columns if not c.startswith("t2_")]]  # idempotent: drop T2 columns from any earlier merge
+for fn, tag in [("t2_meetings_allsep_rule.csv", "allsep_rule"), ("t2_meetings_dec_rule.csv", "dec_rule")]:
+    t2 = pd.read_csv(O / fn, dtype={"meeting": str})
+    ev = ev.merge(t2.rename(columns={"n": f"t2_n_{tag}", "sd_dot": f"t2_sd_dot_{tag}", "sd_fit": f"t2_sd_fit_{tag}", "ratio": f"t2_ratio_{tag}"}), on="meeting", how="left")
 ev.to_csv(O / "events.csv", index=False)
 dec = ev[ev.december == True].copy(); dec["year"] = dec.meeting.str[:4]; is26 = dec.meeting == "20261209"
 

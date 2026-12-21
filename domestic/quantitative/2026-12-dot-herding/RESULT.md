@@ -6,11 +6,12 @@ Run 2026-12-21.
 - **Every test:** [outputs/tests.csv](outputs/tests.csv).
 - **Per-SEP table:** [outputs/events.csv](outputs/events.csv).
 - **Charts:** [CHARTS.md](CHARTS.md).
-- **Code:** `run/parse_*.py`, `run/gates.py`, `run/analysis.py`, `run/charts.py`.
+- **Code:** `run/parse_*.py`, `run/gates.py`, `run/analysis.py`, `run/charts.py`; follow-up checks in `run/t2b_rerun.py` and `scripts/trim_*.py`.
+- **Follow-up (21 Dec 2026, post-results):** corrections and disclosures are in [the last section](#follow-up-corrections-and-disclosures-added-2026-12-21-post-results). No pre-registered number, verdict or test result changed.
 
-## Verdict: H0. The December 2026 cluster is not unusually tight.
+## Verdict: H0 not rejected; the study has low power at N=14
 
-**The Dec 2026 dots are about as dispersed as history predicts from the dispersion of participants' own macro forecasts.**
+**The Dec 2026 dots are about as dispersed as history predicts from the dispersion of participants' own macro forecasts. With 14 historical Decembers, the data do not support H0 over modest herding: they fail to reject it.** See the power note in the follow-up section.
 
 - **Rate dots:** the year-ahead rate SD is **0.29pp**, rank **8 of 15** Decembers (**50th percentile**).
 - **Relative to inflation views:** the rate SD divided by the core PCE SD is **1.31**, rank **6 of 15** (**36th percentile**).
@@ -35,13 +36,13 @@ Run 2026-12-21.
 
 | Hypothesis | Status | Deciding numbers |
 |---|---|---|
-| **H0** no anomaly | **SURVIVES (verdict)** | T1h t **-0.03**, p **0.97**; T1a and T1b BH p **0.78** and **0.67** |
+| **H0** no anomaly | **NOT REJECTED (verdict; low power at N=14)** | T1h t **-0.03**, p **0.97**; T1a and T1b BH p **0.78** and **0.67** |
 | **H1** herding | **KILLED** | Not compressed: T1b rank **6 of 15**; T2c 2026 ratio **1.42** sits inside the 2012-2020 range. Revision pull is real (T3a **HOLDS**) but is only one leg |
 | **H2** shared rule shift | Not reached (H0 wins first); not killed | Dots are **more** dispersed than the rule predicts (pooled **1.82**); 2026 projection **1.42** is not below every past December |
 | **H3** common information | **KILLED** | SPF 2026 rate/inflation ratio **1.56**, above its 2012-2025 median **1.24** (rank **12 of 15**) |
 
 **Confidence: 65%.**
-- The rule-based verdict is clear: no T1 measure comes near significance.
+- No T1 measure comes near significance, but the tests could not have cleared the bar on rank alone (power note below). This is a failure to reject, not evidence for H0.
 - But **N = 14** historical Decembers, 2026 is aggregate-only, and T2c leans on past correlations.
 - Three of the 14 historical Decembers (2012, 2013, 2020) sit at the zero bound, and in 2020 every dot is at the floor.
 
@@ -109,7 +110,7 @@ Data: 9 December SEPs (149 participant rows), 36 SEPs (594 rows), Fed participan
   - The **within-meeting R-squared is 0.27**: own forecasts explain about a quarter of the cross-sectional spread of dots. All 36 SEPs give 0.33, with core **1.15** and longer-run **0.31**.
 - **T2a, pooled December excess tightness ratio: 1.82** (90% bootstrap CI **1.45 to 2.06**; p for a ratio below 1 is **1.00**). Dots are almost twice as dispersed as own forecasts imply. **No compression.**
 - **T2b, all 36 SEPs: 1.65** (90% CI **1.47 to 1.76**).
-- **By December:**
+- **By December** (December rule, from `outputs/t2_meetings_dec_rule.csv`; this also feeds `charts/03-excess-tightness.csv` and T2c):
 
   | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 |
   |---|---|---|---|---|---|---|---|---|
@@ -166,6 +167,7 @@ The family has 16 tests, as pre-registered. No test was prior-only: T1g kept 11 
 - **D1 (pre-registered, before results):** T3 links participants through the Fed's published participant key. The participant numbers themselves are randomized at each meeting (G1).
 - **D2 (post-hoc, logged, not a verdict):** a like-for-like rebuild of the T2c comparison ratios. It does not change the rank.
 - **D3 (parser fix after the gates commit):** the participant-key parser split two rows wrongly (a name and affiliation separated by a single space in two 2012-2013 keys). It was fixed by matching affiliations against the 12 Reserve Bank cities before any analysis ran. The gate claims are unchanged: 37 people, key counts equal SEP counts, no duplicate person within a meeting. `data/sep_keys.csv` is regenerated.
+- **D4 (appended after results):** T2b used 500 bootstrap draws, not the pre-registered 2,000. A rerun with 2,000 draws gives the same p (1.0). Details in the follow-up section.
 
 ## Honest limits
 
@@ -178,3 +180,87 @@ The family has 16 tests, as pre-registered. No test was prior-only: T1g kept 11 
 - **Zero bound:** 2012, 2013 and 2020 Decembers have dots stuck at the floor. T1g and T3c exclude them, with the same conclusions.
 - **Learning vs conformity:** T3 cannot tell herding from learning; both pull toward the median.
 - **Related work:** the market side is in `2026-12-data-lost-its-grip`, where the 2y did not lose its sensitivity to data after commitment. The dot shift to **4.625%** for 2027 is recorded in `2026-11-peak-hawk-or-2018`.
+
+## Follow-up corrections and disclosures (added 2026-12-21, post-results)
+
+Added in the follow-up PR after review of PR #25. **No pre-registered number, verdict or test result is changed**: `outputs/results.json` and `outputs/tests.csv` are byte-identical to the PR #25 versions. Everything new here is **POST-HOC**, outside the BH family, and does not change the verdict.
+
+### 1. Power note: what "H0 not rejected" means at N=14
+
+- **The rank floor.** The December rank tests compare 2026 with 14 earlier Decembers, so the smallest possible rank p is **1/15 = 0.067**. This applies to T1a-e, T4a and T4b.
+- **What BH needs at that p.** Under BH at q = 0.10 over 16 tests, a p of 0.067 clears only if **at least 11** of the 16 tests sit at p <= 0.067.
+  - There are only seven such rank tests.
+  - Even if all seven had sat at the floor alongside T3's three tiny p-values, that makes 10 tests, so none of the seven could clear.
+  - T1g (floor 1/12) and T2c (floor 1/10) are weaker still.
+  - **Only T1f** (ranked among 58 SEPs, floor 1/59 = 0.017, which needs 3 tests at or below it) and the non-rank tests (T1h, T2a, T2b) could have cleared BH.
+- **T1h is wide.** Its 90% prediction interval for the 2026 rate SD is **0.09 to 0.50** around a prediction of 0.30. Any 2026 value between about a third and about one and two-thirds of the prediction would have looked "normal".
+- **Reading:** the study fails to reject H0. **The data do not support H0 over modest herding.** A real but modest compression would very likely have produced the same result. The headline, FINDINGS and README now say "H0 not rejected; the study has low power at N=14".
+
+### 2. D4: T2b bootstrap draws
+
+- **The deviation:** PREREGISTRATION.md section 5 says T2b uses the same bootstrap as T2a (2,000 draws). `run/analysis.py` used **500** for T2b. This is logged as **D4**, appended to the pre-registration's deviations log.
+- **The original stays:** 500 draws, 90% CI **1.47 to 1.76**, p **1.0**, unchanged in `results.json` and `tests.csv`.
+- **The rerun:** 2,000 draws, seed 7, `run/t2b_rerun.py` reusing analysis.py's T2 functions unchanged, output `outputs/t2b_rerun_2000.json`.
+  - pooled ratio **1.65** (identical);
+  - 90% CI **1.47 to 1.77**;
+  - **p 1.0**.
+- **p does not change.**
+
+### 3. Which T2 file feeds which number (fixes a mismatch)
+
+The old `outputs/t2_meetings.csv` held per-meeting ratios from the **all-SEP rule** (Dec 2012 = **0.737**). The RESULT.md table, `charts/03-excess-tightness.csv` and T2c use the **December rule** (Dec 2012 = **1.005**). The file is now split:
+
+| File | Rule | Feeds |
+|---|---|---|
+| `outputs/t2_meetings_dec_rule.csv` (new) | December rule (T2a, 9 Decembers) | the "By December" table above, `charts/03-excess-tightness.csv`, T2c's historical ratios |
+| `outputs/t2_meetings_allsep_rule.csv` (renamed from `t2_meetings.csv`, content unchanged) | all-SEP rule (T2b, 36 SEPs) | T2b only |
+
+- **`outputs/events.csv` now carries both** (`t2_ratio_dec_rule`, `t2_ratio_allsep_rule`).
+- **A second bug is fixed in the same place.** `run/charts.py` merged the T2 columns into `events.csv` on every run, so a second run had left duplicate `_x`/`_y` columns. The merge is now idempotent.
+- **The analysis code** now writes both files instead of the old one.
+
+### 4. Degenerate decision-rule legs
+
+- **The problem:** the Dec 2020 December-rule ratio is **0.00**. Every 2020 dot sat at the floor, so the observed SD is 0. No ratio can be below 0, which makes "T2c below every 2012-2020 December ratio" **impossible**. Three consequences:
+  - **H2's kill leg** "T2c below every 2012-2020 ratio" can never fire.
+  - **H1's kill leg** "T2c inside the 2012-2020 range" fires for any 2026 ratio from 0.00 up to 3.94, so it is close to automatic.
+  - **Step 3 of the decision rule** needed T2c below every past ratio, so **H1 could never have been the verdict** under the pre-registered rule. This is a design flaw, disclosed here; the rule is not rewritten.
+- **The verdict does not depend on these legs:**
+  - **H0 is decided at step 1:** no T1a or T1b BH p is below 0.10, and T1h does not reject.
+  - **The H1 kill stands separately on T1b:** the rate/core ratio is at the **36th percentile** (rank 6 of 15), not at or below the 2/15 compression threshold.
+- **A better rule** would have compared T2c with the non-zero-bound Decembers only. That is noted for future studies and not applied here.
+
+### 5. POST-HOC trimmed-dissenter sensitivity (one rule only)
+
+- **Motivation:** the 2026 SD is driven by a single dissenting dot at 3.625. This check was requested in review after the results were seen, so it is **post-hoc and selection-prone by construction**.
+- **Rule:** in every December 2012-2026, drop the **single** year-ahead dot farthest from that meeting's median, then recompute the rate SD, the rate/core ratio (untrimmed core SD) and the T1h-style regression. **Only this one rule was run.**
+- **Code:** the reference script supplied with the review is pasted into `scripts/trim_sensitivity.py` (only file paths changed), output `outputs/post_hoc_trim_sensitivity.csv`. An independent re-implementation is in `scripts/trim_check.py`, output `outputs/post_hoc_trim_check.json`.
+- **Result:** both reproduce the reviewer's figures exactly.
+
+| Measure | Untrimmed (study) | Trimmed (post-hoc) |
+|---|---|---|
+| Dec 2026 rate SD | 0.29 (rank 8 of 15) | **0.129** (rank **4 of 15**) |
+| Rate/core ratio rank | 6 of 15 | **3 of 15** (rank p 0.20) |
+| T1h-style regression, 2026 predicted vs actual | 0.295 vs 0.291 | **0.245 vs 0.129** |
+| 90% prediction interval | 0.09 to 0.50 | 0.03 to 0.46 (t -0.99, two-sided p 0.34) |
+
+- **Reading:** without the lone dissenter, 2026 moves toward the tight end (rank 3 of 15 on the ratio) but stays above the pre-registered 2/15 threshold, and inside the regression's prediction interval. It is consistent with the low-power reading: mild compression is plausible and not detectable here.
+- **It changes no verdict** and is not in the BH family.
+- **Tie disclosure:** in Dec 2023 two dots are equally far from the median. The reference script drops the first (trimmed SD 0.335; the other choice gives 0.312). Either way, 2023 stays above 2026's trimmed SD, so no rank changes.
+
+### 6. Timing disclosure
+
+- **The commits:**
+  - gates **6cb336a** at 14:11:24Z;
+  - pre-registration **96e1052** at 14:13:37Z (**2 minutes** later);
+  - results **86d428c** at 14:23:17Z (**10 minutes** after the pre-registration).
+- **Commit order cannot prove** that outcomes were not computed before the pre-registration was written. It shows only the order in which files were committed.
+- **The Dec 2026 dot counts** (8 at 4.875, 9 at 4.625, 1 at 3.625) were known when the study prompt was written. The Dec 2026 histogram counts were printed while building the parser, before the pre-registration; this was disclosed in its section 2.
+
+### 7. H4 strategic signalling (pre-registered, not run)
+
+`PREREGISTRATION_H4.md` pre-registers a strategic-signalling test on the 2021 compilations. Participants would push dots away from the median in the direction their forecasts point. H4 is **not run** in this PR.
+
+### 8. Pending resolution
+
+**DH-C5 resolves when the Dec 2021 SEP compilation is published (about Jan 2027).** That release also feeds the H4 test and the T2/T3 extension.
