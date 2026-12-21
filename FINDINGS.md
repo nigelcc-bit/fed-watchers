@@ -495,3 +495,64 @@ Status: interim | Run: 2026-12-14 | Source: domestic/quantitative/2026-12-data-l
   links_to: []
   people: []
 ```
+
+## domestic/quantitative/2026-12-dot-herding
+Status: complete | Run: 2026-12-21 | Source: domestic/quantitative/2026-12-dot-herding/RESULT.md
+```yaml
+- id: fw-2026-12-dot-herding-h1-compression
+  study: domestic/quantitative/2026-12-dot-herding
+  type: quant
+  region: US
+  topic: fed-policy
+  hypothesis: "The December 2026 cluster of Fed rate projections is tighter than participants' own economic forecasts imply, a sign of herding."
+  verdict: killed
+  finding: "No: the dots are as dispersed as history predicts from forecast dispersion, 0.29 actual versus 0.30 predicted, mid-ranked among past December projections."
+  key_stats:
+    - "rate dispersion 0.29pp, 50th percentile"
+    - "dots 1.82 times as dispersed as own forecasts imply"
+  confidence: "65%"
+  numbers: ["0.29", "0.30", "0.29pp", "50th percentile", "1.82"]
+  source_file: domestic/quantitative/2026-12-dot-herding/RESULT.md
+  run_date: 2026-12-21
+  valid_until: null
+  owner: fx-115
+  links_to: [fw-2026-12-dot-herding-revision-pull, fw-2026-12-data-lost-its-grip-h1-dampening]
+  people: []
+- id: fw-2026-12-dot-herding-revision-pull
+  study: domestic/quantitative/2026-12-dot-herding
+  type: quant
+  region: US
+  topic: fed-policy
+  hypothesis: "Fed participants revise their rate projections toward the previous median by more than their own forecast changes explain."
+  verdict: supported
+  finding: "Yes, but only at the margin: revisions close 0.24 of the gap to the median versus 0.12 toward a random colleague, without compressing dots overall."
+  key_stats:
+    - "pull toward median 0.24, placebo 0.12"
+    - "0.21 without zero-bound years"
+  confidence: "70%"
+  numbers: ["0.24", "0.12", "0.21"]
+  source_file: domestic/quantitative/2026-12-dot-herding/RESULT.md
+  run_date: 2026-12-21
+  valid_until: null
+  owner: fx-115
+  links_to: [fw-2026-12-dot-herding-h1-compression]
+  people: []
+- id: fw-2026-12-dot-herding-h3-common-information
+  study: domestic/quantitative/2026-12-dot-herding
+  type: quant
+  region: US
+  topic: fed-policy
+  hypothesis: "Private forecasters show the same 2026 rate compression as Fed participants, pointing to common information."
+  verdict: killed
+  finding: "No: private forecasters' rate dispersion relative to inflation dispersion is 1.56 this year, above their 1.24 historical median."
+  key_stats:
+    - "SPF ratio 1.56 versus median 1.24"
+  confidence: "60%"
+  numbers: ["1.56", "1.24"]
+  source_file: domestic/quantitative/2026-12-dot-herding/RESULT.md
+  run_date: 2026-12-21
+  valid_until: null
+  owner: fx-115
+  links_to: [fw-2026-12-dot-herding-h1-compression]
+  people: []
+```

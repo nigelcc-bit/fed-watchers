@@ -5,7 +5,8 @@ import re, subprocess
 from pathlib import Path
 import pandas as pd
 ST = Path(__file__).resolve().parents[1]; RAW = ST / "data/raw/sep_keys"
-ROW = re.compile(r"^\s*(\d{1,2})\s{2,}(.+?)\s{2,}(\S.*?)\s*$")
+CITY = r"(?:Boston|New York|Philadelphia|Cleveland|Richmond|Atlanta|Chicago|St\. Louis|Minneapolis|Kansas City|Dallas|San Francisco)"
+ROW = re.compile(r"^\s*(\d{1,2})\s+(.+?)\s+(" + CITY + r" (?:FRB|Reserve Bank)|Board of Governors|Office of Board Members)\s*$")
 def pid(name):
     n = re.sub(r"\b(Chair|Chairman|Vice|Governor|Jr\.?|Sr\.?|III|II)\b", "", name)
     toks = [t for t in re.split(r"[\s.,]+", n) if t]
