@@ -1,3 +1,5 @@
+Version: v2, 2026-12-21
+
 # Result: Dot herding
 
 Run 2026-12-21.
@@ -7,7 +9,7 @@ Run 2026-12-21.
 - **Per-SEP table:** [outputs/events.csv](outputs/events.csv).
 - **Charts:** [CHARTS.md](CHARTS.md).
 - **Code:** `run/parse_*.py`, `run/gates.py`, `run/analysis.py`, `run/charts.py`; follow-up checks in `run/t2b_rerun.py` and `scripts/trim_*.py`.
-- **Follow-up (21 Dec 2026, post-results):** corrections and disclosures are in [the last section](#follow-up-corrections-and-disclosures-added-2026-12-21-post-results). No pre-registered number, verdict or test result changed.
+- **Version history:** v1 issued 21 Dec 2026 (PR #25), frozen at [versions/v1/RESULT.md](versions/v1/RESULT.md). v2 adds corrections and disclosures, listed in [REVISIONS.md](REVISIONS.md) and in [the last section](#follow-up-corrections-and-disclosures-added-2026-12-21-post-results). No pre-registered number, verdict or test result changed.
 
 ## Verdict: H0 not rejected; the study has low power at N=14
 
@@ -167,7 +169,7 @@ The family has 16 tests, as pre-registered. No test was prior-only: T1g kept 11 
 - **D1 (pre-registered, before results):** T3 links participants through the Fed's published participant key. The participant numbers themselves are randomized at each meeting (G1).
 - **D2 (post-hoc, logged, not a verdict):** a like-for-like rebuild of the T2c comparison ratios. It does not change the rank.
 - **D3 (parser fix after the gates commit):** the participant-key parser split two rows wrongly (a name and affiliation separated by a single space in two 2012-2013 keys). It was fixed by matching affiliations against the 12 Reserve Bank cities before any analysis ran. The gate claims are unchanged: 37 people, key counts equal SEP counts, no duplicate person within a meeting. `data/sep_keys.csv` is regenerated.
-- **D4 (appended after results):** T2b used 500 bootstrap draws, not the pre-registered 2,000. A rerun with 2,000 draws gives the same p (1.0). Details in the follow-up section.
+- **D4 (logged after results, in [REVISIONS.md](REVISIONS.md)):** T2b used 500 bootstrap draws, not the pre-registered 2,000. A rerun with 2,000 draws gives the same p (1.0). Details in the follow-up section.
 
 ## Honest limits
 
@@ -183,7 +185,7 @@ The family has 16 tests, as pre-registered. No test was prior-only: T1g kept 11 
 
 ## Follow-up corrections and disclosures (added 2026-12-21, post-results)
 
-Added in the follow-up PR after review of PR #25. **No pre-registered number, verdict or test result is changed**: `outputs/results.json` and `outputs/tests.csv` are byte-identical to the PR #25 versions. Everything new here is **POST-HOC**, outside the BH family, and does not change the verdict.
+Added in **v2** (follow-up PR after review of PR #25; v1 is frozen at [versions/v1/RESULT.md](versions/v1/RESULT.md); the change log is in [REVISIONS.md](REVISIONS.md)). **No pre-registered number, verdict label or test result is changed**: `outputs/results.json` and `outputs/tests.csv` are byte-identical to the v1 versions, and PREREGISTRATION.md is untouched. Everything new here is **POST-HOC**, outside the BH family, and does not change the verdict.
 
 ### 1. Power note: what "H0 not rejected" means at N=14
 
@@ -198,7 +200,7 @@ Added in the follow-up PR after review of PR #25. **No pre-registered number, ve
 
 ### 2. D4: T2b bootstrap draws
 
-- **The deviation:** PREREGISTRATION.md section 5 says T2b uses the same bootstrap as T2a (2,000 draws). `run/analysis.py` used **500** for T2b. This is logged as **D4**, appended to the pre-registration's deviations log.
+- **The deviation:** PREREGISTRATION.md section 5 says T2b uses the same bootstrap as T2a (2,000 draws). `run/analysis.py` used **500** for T2b. This is logged as **D4** in this study's [REVISIONS.md](REVISIONS.md). Under the repo rule (`docs/REVISIONS.md`), deviations are not written into the frozen pre-registration.
 - **The original stays:** 500 draws, 90% CI **1.47 to 1.76**, p **1.0**, unchanged in `results.json` and `tests.csv`.
 - **The rerun:** 2,000 draws, seed 7, `run/t2b_rerun.py` reusing analysis.py's T2 functions unchanged, output `outputs/t2b_rerun_2000.json`.
   - pooled ratio **1.65** (identical);

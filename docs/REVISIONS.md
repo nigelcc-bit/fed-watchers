@@ -24,7 +24,7 @@ Cora (the critic bot in the Grok team), Nigel, Claude, or the research reports p
 2. Edit the result file in place so it is always the **current** version. Its first line is `Version: v(N+1), YYYY-MM-DD`.
 3. Add a row to `REVISIONS.md` in the study folder: version, date, who challenged, what was challenged, what changed, **verdict before and after**, and any deviation from the pre-registration.
 4. Update the study's section in `FINDINGS.md` as usual: the section is replaced, ids stay the same, and `run_date` is the new date. A changed verdict is stated in the `finding` text.
-5. Run `python scripts/check_findings.py` and the tests before opening the PR.
+5. Run `python scripts/check_findings.py` and the tests before opening the PR. The checker skips `versions/` folders: a frozen `versions/vN/RESULT.md` is covered by its study's own FINDINGS section.
 
 Study folder after a revision:
 
