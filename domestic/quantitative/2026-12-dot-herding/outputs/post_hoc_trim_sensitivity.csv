@@ -1,0 +1,20 @@
+# POST-HOC, desk-derived (†), not a study result. Single dot farthest from the median dropped in every December. Source files: data/agg_dots.csv, data/sep_individual.csv, charts/01-dispersion-vs-macro.csv. Rate/core ratio uses the untrimmed core SD.
+meeting,n_dots,rate_sd,rate_sd_trimmed,ratio_trimmed
+20121212,19,0.2125,0.0872,0.539
+20131218,17,0.3021,0.155,1.104
+20141217,17,0.5863,0.5439,2.957
+20151216,17,0.33,0.2577,1.293
+20161214,17,0.3198,0.2615,2.542
+20171213,16,0.387,0.3162,3.086
+20181219,17,0.2634,0.2415,2.571
+20191211,17,0.1093,0.1008,1.039
+20201216,17,0.0,0.0,0.0
+20211215,18,0.188,0.159,0.593
+20221214,19,0.2077,0.188,0.72
+20231213,19,0.3637,0.3349,1.689
+20241218,19,0.2797,0.2269,1.014
+20251210,19,0.4568,0.3685,2.247
+20261209,18,0.2915,0.1286,0.577
+
+summary,trimmed_sd_rank_of_15,4,trimmed_ratio_rank_of_15,3
+regression,untrimmed_pred_actual,0.295,0.291,trimmed_pred_actual,0.245,0.129

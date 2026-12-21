@@ -506,12 +506,12 @@ Status: complete | Run: 2026-12-21 | Source: domestic/quantitative/2026-12-dot-h
   topic: fed-policy
   hypothesis: "The December 2026 cluster of Fed rate projections is tighter than participants' own economic forecasts imply, a sign of herding."
   verdict: killed
-  finding: "No: the dots are as dispersed as history predicts from forecast dispersion, 0.29 actual versus 0.30 predicted, mid-ranked among past December projections."
+  finding: "H0 not rejected; the study has low power at N=14. Dispersion matched prediction, 0.29 versus 0.30, inside a wide 0.09 to 0.50 interval, so modest herding is not ruled out."
   key_stats:
     - "rate dispersion 0.29pp, 50th percentile"
     - "dots 1.82 times as dispersed as own forecasts imply"
-  confidence: "65%"
-  numbers: ["0.29", "0.30", "0.29pp", "50th percentile", "1.82"]
+  confidence: "55%"
+  numbers: ["H0 not rejected; the study has low power at N=14", "0.29", "0.30", "0.09 to 0.50", "0.29pp", "50th percentile", "1.82"]
   source_file: domestic/quantitative/2026-12-dot-herding/RESULT.md
   run_date: 2026-12-21
   valid_until: null

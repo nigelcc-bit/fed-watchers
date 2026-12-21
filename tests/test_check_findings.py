@@ -116,6 +116,16 @@ def test_missing_section_fails(tmp_path):
     assert any("no FINDINGS.md section for 'international/quantitative/2026-12-other'" in e for e in errors)
 
 
+def test_frozen_version_folder_is_not_a_study(tmp_path):
+    # docs/REVISIONS.md: versions/vN/RESULT.md is a frozen copy covered by its study's own section
+    root = make_repo(tmp_path)
+    v1 = root / "domestic" / "quantitative" / "2026-11-demo" / "versions" / "v1"
+    v1.mkdir(parents=True)
+    (v1 / "RESULT.md").write_text("old result\n")
+    errors, _ = run(root)
+    assert errors == []
+
+
 def test_missing_note_section_fails(tmp_path):
     root = make_repo(tmp_path)
     (root / "domestic" / "qualitative" / "2026-12-01-new-note.md").write_text("note\n")

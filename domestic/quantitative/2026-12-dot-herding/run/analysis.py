@@ -1,5 +1,5 @@
 """Dot herding: T1-T4 exactly as PREREGISTRATION.md. Writes outputs/tests.csv, outputs/events.csv,
-outputs/t2_meetings.csv, outputs/t3_placebo.csv, outputs/results.json."""
+outputs/t2_meetings_allsep_rule.csv, outputs/t2_meetings_dec_rule.csv, outputs/t3_placebo.csv, outputs/results.json."""
 import json, datetime as dt
 from pathlib import Path
 import numpy as np, pandas as pd
@@ -125,7 +125,9 @@ for tid, ms in [("T2a", decm), ("T2b", allm)]:
     test(tid, f"pooled excess tightness ratio, leave-one-meeting-out rule ({'Decembers' if tid=='T2a' else 'all SEPs'}); p = share of bootstrap >= 1",
          ratio, len(z), p, "low")
     if tid == "T2a": ZDEC, FDEC = z, f
-pd.DataFrame([dict(meeting=m, **{k: v for k, v in d.items() if k != "b_lomo"}) for m, d in R["T2b"]["per_meeting"].items()]).to_csv(O / "t2_meetings.csv", index=False)
+# per-meeting leave-one-meeting-out ratios, one file per rule (follow-up fix: the old single t2_meetings.csv held only the all-SEP rule)
+for tid, fn in [("T2b", "t2_meetings_allsep_rule.csv"), ("T2a", "t2_meetings_dec_rule.csv")]:
+    pd.DataFrame([dict(meeting=m, **{k: v for k, v in d.items() if k != "b_lomo"}) for m, d in R[tid]["per_meeting"].items()]).to_csv(O / fn, index=False)
 # T2c: Dec 2026 projection
 b = fit_b(ZDEC)
 cors = []

@@ -1,0 +1,180 @@
+# Result: Dot herding
+
+Run 2026-12-21.
+- **Pre-registration:** [PREREGISTRATION.md](PREREGISTRATION.md), commit 96e1052, written after the data gates (6cb336a) and before any outcome.
+- **Gates:** [data/GATES.md](data/GATES.md).
+- **Every test:** [outputs/tests.csv](outputs/tests.csv).
+- **Per-SEP table:** [outputs/events.csv](outputs/events.csv).
+- **Charts:** [CHARTS.md](CHARTS.md).
+- **Code:** `run/parse_*.py`, `run/gates.py`, `run/analysis.py`, `run/charts.py`.
+
+## Verdict: H0. The December 2026 cluster is not unusually tight.
+
+**The Dec 2026 dots are about as dispersed as history predicts from the dispersion of participants' own macro forecasts.**
+
+- **Rate dots:** the year-ahead rate SD is **0.29pp**, rank **8 of 15** Decembers (**50th percentile**).
+- **Relative to inflation views:** the rate SD divided by the core PCE SD is **1.31**, rank **6 of 15** (**36th percentile**).
+- **Against the historical relationship:** a regression of rate SD on core and unemployment SD predicts **0.30** for 2026, against an actual **0.29** (90% prediction interval **0.09 to 0.50**).
+- **The look of the cluster comes from one dissenter:** 17 of 18 dots sit inside 25bp. That share is high (**86th percentile**), but not unusual. Two earlier Decembers (2019, 2020) had all dots inside 25bp.
+
+**The killed result to read alongside it:** participants' revisions **do** drift toward the previous median, which is the second half of the herding definition.
+- **The pull:** **g = 0.24** (90% CI **0.21 to 0.28**) per point of gap.
+- **The placebo:** **0.12** toward a random peer's dot.
+- **Persistence:** it survives without the zero-bound years (**g = 0.21**).
+- **Why H1 still fails:** that pull does not compress the dots below what own forecasts imply. Historically dots are **1.82 times** as dispersed as participants' own forecasts predict under a common rule, not less. Herding as pre-registered needs both parts, so **H1 is killed**.
+
+**Strongest rival to the revision pull:** the median carries information. Moving toward it may be learning from colleagues and from the Chair's guidance, rather than conformity. The placebo rules out plain mean reversion and rounding; it cannot separate learning from conformity.
+
+**Would change if:**
+- the **Dec 2021 compilation and key** (due about January 2027 on the Fed's 5-year schedule) show 2021's excess tightness ratio below 1;
+- the **2026 individual projections** (about 2031) put 2026 below every 2012-2020 December ratio.
+
+**Next step:** rerun T2 and T3 with the 2021 compilation when it is released.
+
+## Hypothesis table (killed and surviving, equally prominent)
+
+| Hypothesis | Status | Deciding numbers |
+|---|---|---|
+| **H0** no anomaly | **SURVIVES (verdict)** | T1h t **-0.03**, p **0.97**; T1a and T1b BH p **0.78** and **0.67** |
+| **H1** herding | **KILLED** | Not compressed: T1b rank **6 of 15**; T2c 2026 ratio **1.42** sits inside the 2012-2020 range. Revision pull is real (T3a **HOLDS**) but is only one leg |
+| **H2** shared rule shift | Not reached (H0 wins first); not killed | Dots are **more** dispersed than the rule predicts (pooled **1.82**); 2026 projection **1.42** is not below every past December |
+| **H3** common information | **KILLED** | SPF 2026 rate/inflation ratio **1.56**, above its 2012-2025 median **1.24** (rank **12 of 15**) |
+
+**Confidence: 65%.**
+- The rule-based verdict is clear: no T1 measure comes near significance.
+- But **N = 14** historical Decembers, 2026 is aggregate-only, and T2c leans on past correlations.
+- Three of the 14 historical Decembers (2012, 2013, 2020) sit at the zero bound, and in 2020 every dot is at the floor.
+
+## T1 Aggregate base rate (all December SEPs 2012-2026)
+
+```
+VERDICT: H0 consistent | confidence 65%
+Claim: Dec 2026 rate dispersion is unusually low for the macro dispersion behind it.
+Method: year-ahead dot SD, IQR, 25bp cluster share; core PCE and unemployment SD from 0.2-point bucket midpoints; rank p = (k+1)/(n+1); OLS prediction interval.
+Data: 15 December SEPs 2012-2026 (individual compilations 2012-2020, accessible tables 2021-2026) | Trials counted: 8
+```
+
+| Test | Dec 2026 | Rank / percentile | p | BH p | Label |
+|---|---|---|---|---|---|
+| T1a rate SD | **0.29pp** | 8 of 15; **50th** | 0.53 | 0.78 | KILLED (not low) |
+| T1b rate SD / core PCE SD | **1.31** | 6 of 15; **36th** | 0.40 | 0.67 | KILLED (not low) |
+| T1c rate SD / unemployment SD | 1.42 | 6 of 15; 36th | 0.40 | 0.67 | KILLED |
+| T1d rate IQR | 0.25pp | 57th | 0.60 | 0.80 | KILLED |
+| T1e cluster share in 25bp | **0.94** | **86th** (toward high) | 0.20 | 0.59 | KILLED (not significant) |
+| T1f rate/core ratio vs all 58 earlier SEPs | 1.31 | 21st | 0.22 | 0.59 | KILLED |
+| T1g ZLB Decembers excluded (2012, 2013, 2020; n = 11) | 1.31 | 5 of 12 | 0.42 | 0.67 | KILLED |
+| T1h vs historical relationship (two-sided) | actual 0.29 vs predicted **0.30** | t = -0.03 | 0.97 | 1.00 | **H0 consistent** |
+
+- **Small-sample intervals (Beta(1,1)), share of Decembers at or below 2026:**
+  - rate SD: **7 of 14**, posterior **0.50** (90% CI **0.30 to 0.70**);
+  - rate/core ratio: **5 of 14**, posterior **0.38** (90% CI **0.19 to 0.58**).
+  - The Hoeffding half-width at n = 14 is **0.33**, so 14 Decembers cannot pin down a percentile to better than about a third.
+- **Full table of December SEPs** (`outputs/events.csv`):
+
+| Dec SEP | Dots | Rate SD | Core SD | U SD | Rate/core | Cluster 25bp | Median dot |
+|---|---|---|---|---|---|---|---|
+| 2012 (ZLB) | 19 | 0.21 | 0.16 | 0.24 | 1.31 | 0.89 | 0.13 |
+| 2013 (ZLB) | 17 | 0.30 | 0.14 | 0.15 | 2.15 | 0.88 | 0.13 |
+| 2014 | 17 | 0.59 | 0.18 | 0.10 | 3.19 | 0.41 | 1.13 |
+| 2015 | 17 | 0.33 | 0.20 | 0.17 | 1.66 | 0.59 | 1.38 |
+| 2016 | 17 | 0.32 | 0.10 | 0.10 | 3.11 | 0.59 | 1.38 |
+| 2017 | 16 | 0.39 | 0.10 | 0.15 | 3.78 | 0.56 | 2.13 |
+| 2018 | 17 | 0.26 | 0.09 | 0.16 | 2.80 | 0.65 | 2.88 |
+| 2019 | 17 | 0.11 | 0.10 | 0.17 | 1.13 | 1.00 | 1.63 |
+| 2020 (ZLB) | 17 | 0.00 | 0.19 | 0.66 | 0.00 | 1.00 | 0.13 |
+| 2021 | 18 | 0.19 | 0.27 | 0.24 | 0.70 | 0.83 | 0.875 |
+| 2022 | 19 | 0.21 | 0.26 | 0.29 | 0.80 | 0.79 | 5.125 |
+| 2023 | 19 | 0.36 | 0.20 | 0.18 | 1.84 | 0.58 | 4.625 |
+| 2024 | 19 | 0.28 | 0.22 | 0.09 | 1.25 | 0.68 | 3.875 |
+| 2025 | 19 | 0.46 | 0.16 | 0.10 | 2.79 | 0.42 | 3.375 |
+| **2026** | **18** | **0.29** | **0.22** | **0.21** | **1.31** | **0.94** | **4.625** |
+
+## T2 Within-meeting rule (individual, 2012-2020)
+
+```
+VERDICT: KILLED (no compression) | confidence 70%
+Claim: dots are tighter than participants' own forecasts imply under a common rule (excess tightness ratio below 1).
+Method: dot_i on own year-ahead core PCE, own unemployment gap, own longer-run rate, meeting fixed effects, SEs clustered by person; leave-one-meeting-out ratios; participant bootstrap.
+Data: 9 December SEPs (149 participant rows), 36 SEPs (594 rows), Fed participant keys | Trials counted: 3
+```
+
+- **Pooled December rule** (pp of dot per pp):
+
+  | Term | Coefficient | Clustered SE |
+  |---|---|---|
+  | Own core PCE | **0.69** | 0.26 |
+  | Own unemployment gap | -0.11 | 0.09 |
+  | Own longer-run rate | **0.24** | 0.12 |
+
+  - The **within-meeting R-squared is 0.27**: own forecasts explain about a quarter of the cross-sectional spread of dots. All 36 SEPs give 0.33, with core **1.15** and longer-run **0.31**.
+- **T2a, pooled December excess tightness ratio: 1.82** (90% bootstrap CI **1.45 to 2.06**; p for a ratio below 1 is **1.00**). Dots are almost twice as dispersed as own forecasts imply. **No compression.**
+- **T2b, all 36 SEPs: 1.65** (90% CI **1.47 to 1.76**).
+- **By December:**
+
+  | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 |
+  |---|---|---|---|---|---|---|---|---|
+  | 1.01 | 2.26 | 3.94 | 1.51 | 2.61 | 3.43 | 2.62 | **0.87** | 0.00 (all dots at the floor) |
+
+  Only 2019 and the zero-bound 2020 fall below 1.
+- **T2c, Dec 2026 projection:** predicted SD **0.21**, from 2026 histogram SDs and the average 2012-2020 within-meeting correlations; observed **0.29**.
+  - **Ratio 1.42.** Rank 4 of 10 among the nine December ratios plus 2026 (p **0.40**).
+  - It sits **inside** the historical range.
+- **D2 (post-hoc, not a verdict):** rebuilding the historical ratios the same approximate way as 2026 (histogram marginals plus average correlations) gives the same rank (p **0.40**).
+
+## T3 Revision drift (individual, 2012-2020, key linkage; deviation D1)
+
+```
+VERDICT: HOLDS (as a component); does not rescue H1 | confidence 70%
+Claim: revisions pull toward the previous median beyond own forecast revisions (g > 0, and more than toward a random peer).
+Method: fixed-event revisions; delta dot on delta own core PCE, delta own unemployment, delta own longer-run rate, gap to previous median; transition fixed effects; SEs clustered by person; 500-draw random-peer placebo.
+Data: 557 participant transitions, 35 consecutive SEP pairs, 34 people | Trials counted: 3
+```
+
+| Test | g | 90% CI | p | BH p | Label |
+|---|---|---|---|---|---|
+| T3a median pull | **0.24** | 0.21 to 0.28 | 7e-30 | 5e-29 | **HOLDS** |
+| T3b vs random-peer placebo (mean **0.12**, 90% range 0.10-0.14) | 0.24 vs 0.12 | | 0.000 (0 of 500 draws reached 0.24) | 0.000 | **HOLDS** |
+| T3c without zero-bound transitions (349 rows, 23 pairs) | **0.21** | | 1e-17 | 5e-17 | **HOLDS** |
+
+- **Own-forecast controls:** a 1pp upward revision to own core PCE comes with a **0.23pp** higher dot; a 1pp higher own longer-run rate with **0.21pp**.
+- **Size of the pull:** after those controls, a participant 50bp above the previous median moves about **12bp** toward it by the next SEP. About 6bp of that also appears toward a random peer, which is mean reversion and rounding.
+- **Why it does not make H1 hold:** the median pull trims the spread, but dots stay far more dispersed than forecasts imply (T2). Revisions herd at the margin; levels are not compressed.
+
+## T4 Non-Fed baseline (SPF)
+
+```
+VERDICT: H3 KILLED | confidence 60%
+Claim: private forecasters show the same compression in 2026 (common information).
+Method: Q4 SPF, SD of the next-year Q4 T-bill (TBILL6) over SD of next-year core PCE (COREPCEB); rank p.
+Data: Q4 SPF 2012-2026, 18 to 34 respondents | Trials counted: 2
+```
+
+- **T4a:** the SPF 2026 ratio is **1.56**, rank 12 of 15 (p **0.80**), above its 2012-2025 median of **1.24**. Private forecasters are **not** tight on rates relative to inflation in 2026. **H3 kill condition met.**
+- **T4b:** FOMC ratio / SPF ratio = **0.84**, rank 3 of 15 (p **0.20**, BH **0.59**). The FOMC is somewhat tighter than private forecasters this year, but not significantly so.
+- **Caveats:**
+  - the T-bill is not the fed funds rate, and the SPF is surveyed about four weeks earlier;
+  - the Q4/Q4 definition of COREPCEB was not checked against the SPF documentation (the fetch was refused in this session).
+
+## False-discovery check (BH, q = 0.10, 16 tests)
+
+The family has 16 tests, as pre-registered. No test was prior-only: T1g kept 11 Decembers.
+
+**Survivors:** T3a, T3b and T3c (all BH p < 1e-16). **Killed or not significant:** every T1, T2 and T4 test (smallest BH p **0.59**). The full table is in `outputs/tests.csv`, which also logs the D2 post-hoc row (excluded from BH).
+
+## Deviations
+
+- **D1 (pre-registered, before results):** T3 links participants through the Fed's published participant key. The participant numbers themselves are randomized at each meeting (G1).
+- **D2 (post-hoc, logged, not a verdict):** a like-for-like rebuild of the T2c comparison ratios. It does not change the rank.
+- **D3 (parser fix after the gates commit):** the participant-key parser split two rows wrongly (a name and affiliation separated by a single space in two 2012-2013 keys). It was fixed by matching affiliations against the 12 Reserve Bank cities before any analysis ran. The gate claims are unchanged: 37 people, key counts equal SEP counts, no duplicate person within a meeting. `data/sep_keys.csv` is regenerated.
+
+## Honest limits
+
+- **Small N:** 14 historical Decembers for T1 and T4, and 9 individual Decembers for T2.
+- **2026 is aggregate-only.** Individual 2026 projections are due about 2031, so T2c uses past correlations.
+- **Rounding:**
+  - dots are 1/8-point midpoints;
+  - macro forecasts are rounded to 0.1 and replaced by 0.2-point bucket midpoints in T1 (about 0.06pp of added SD);
+  - T3's placebo absorbs the rounding-driven part of the revision pull.
+- **Zero bound:** 2012, 2013 and 2020 Decembers have dots stuck at the floor. T1g and T3c exclude them, with the same conclusions.
+- **Learning vs conformity:** T3 cannot tell herding from learning; both pull toward the median.
+- **Related work:** the market side is in `2026-12-data-lost-its-grip`, where the 2y did not lose its sensitivity to data after commitment. The dot shift to **4.625%** for 2027 is recorded in `2026-11-peak-hawk-or-2018`.

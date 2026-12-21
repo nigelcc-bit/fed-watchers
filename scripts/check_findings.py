@@ -70,7 +70,10 @@ def required_sections(root):
         if not base.is_dir():
             continue
         for res in base.rglob("RESULT.md"):
-            req.add(res.parent.relative_to(root).as_posix())
+            rel = res.parent.relative_to(root)
+            if "versions" in rel.parts:  # frozen earlier versions (docs/REVISIONS.md) belong to their study's section
+                continue
+            req.add(rel.as_posix())
     for note in root.glob("*/qualitative/**/*.md"):
         if note.name.startswith("_") or note.name.lower() == "readme.md":
             continue
