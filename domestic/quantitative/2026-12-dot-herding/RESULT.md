@@ -9,7 +9,7 @@ Run 2026-12-21.
 - **Per-SEP table:** [outputs/events.csv](outputs/events.csv).
 - **Charts:** [CHARTS.md](CHARTS.md).
 - **Code:** `run/parse_*.py`, `run/gates.py`, `run/analysis.py`, `run/charts.py`; follow-up checks in `run/t2b_rerun.py` and `scripts/trim_*.py`.
-- **Version history:** v1 issued 21 Dec 2026 (PR #25), frozen at [versions/v1/RESULT.md](versions/v1/RESULT.md). v2 adds corrections and disclosures, listed in [REVISIONS.md](REVISIONS.md) and in [the last section](#follow-up-corrections-and-disclosures-added-2026-12-21-post-results); it is frozen at [versions/v2/RESULT.md](versions/v2/RESULT.md). v3 changes wording only. No pre-registered number, verdict or test result changed in either.
+- **Version history:** v1 issued 21 Dec 2026 (PR #25), frozen at [versions/v1/RESULT.md](versions/v1/RESULT.md). v2 adds corrections and disclosures, listed in [REVISIONS.md](REVISIONS.md) and in [the last section](#follow-up-corrections-and-disclosures-added-2026-12-21-post-results); it is frozen at [versions/v2/RESULT.md](versions/v2/RESULT.md). v3 changes wording and aligns the confidence to 55%. No pre-registered number, verdict or test result changed in either.
 
 ## Verdict: H0 not rejected; the study has low power at N=14
 
@@ -43,7 +43,7 @@ Run 2026-12-21.
 | **H2** shared rule shift | Not reached (H0 wins first); not killed | Dots are **more** dispersed than the rule predicts (pooled **1.82**); 2026 projection **1.42** is not below every past December |
 | **H3** common information | **KILLED** | SPF 2026 rate/inflation ratio **1.56**, above its 2012-2025 median **1.24** (rank **12 of 15**) |
 
-**Confidence: 65%.**
+**Confidence: 55%.**
 - No T1 measure comes near significance, but the tests could not have cleared the bar on rank alone (power note below). This is a failure to reject, not evidence for H0.
 - But **N = 14** historical Decembers, 2026 is aggregate-only, and T2c leans on past correlations.
 - Three of the 14 historical Decembers (2012, 2013, 2020) sit at the zero bound, and in 2020 every dot is at the floor.
@@ -51,7 +51,7 @@ Run 2026-12-21.
 ## T1 Aggregate base rate (all December SEPs 2012-2026)
 
 ```
-VERDICT: H0 consistent | confidence 65%
+VERDICT: H0 consistent | confidence 55%
 Claim: Dec 2026 rate dispersion is unusually low for the macro dispersion behind it.
 Method: year-ahead dot SD, IQR, 25bp cluster share; core PCE and unemployment SD from 0.2-point bucket midpoints; rank p = (k+1)/(n+1); OLS prediction interval.
 Data: 15 December SEPs 2012-2026 (individual compilations 2012-2020, accessible tables 2021-2026) | Trials counted: 8
