@@ -21,7 +21,7 @@ for _, r in h.iterrows(): ax.annotate(r.year, (r.sd_core, r.sd_rate), fontsize=7
 r26 = dec[is26].iloc[0]; ax.scatter([r26.sd_core], [r26.sd_rate], color=hc.ORANGE, s=110, marker="D", label="Dec 2026", zorder=3)
 t = R["T1h"]; ax.errorbar([r26.sd_core], [t["pred"]], yerr=[[t["pred"] - t["pi90"][0]], [t["pi90"][1] - t["pred"]]], color=hc.DARK, capsize=4, fmt="_", label="2026 predicted, 90% interval")
 ax.set_xlabel("SD of year-ahead core PCE projections (pp, bucket midpoints)"); ax.set_ylabel("SD of year-ahead rate dots (pp)"); ax.legend(frameon=False, fontsize=8)
-hc._finish(fig, ax, "Dec 2026 dots are exactly as dispersed as history predicts",
+hc._finish(fig, ax, "Dec 2026: H0 not rejected (low power, N=14)",
            f"Actual SD {t['actual']:.2f} vs predicted {t['pred']:.2f} from core and unemployment SD (n = 14 Decembers). Rate SD rank 8 of 15.",
            SRC, str(C / "01-dispersion-vs-macro"), "cross-section regression")
 dec[["meeting", "sd_rate", "sd_core", "sd_u"]].to_csv(C / "01-dispersion-vs-macro.csv", index=False)
@@ -63,7 +63,7 @@ fig, ax = hc._new()
 ax.plot(sp.YEAR, sp.ratio_fomc, color=hc.ORANGE, marker="o", lw=2, label="FOMC: dot SD / core PCE SD")
 ax.plot(sp.YEAR, sp.ratio_spf, color=hc.BLUE, marker="s", lw=2, label="SPF: T-bill SD / core PCE SD")
 ax.set_ylabel("Rate dispersion per unit of inflation dispersion"); ax.legend(frameon=False, fontsize=8)
-hc._finish(fig, ax, "Private forecasters are not unusually tight in 2026 either",
+hc._finish(fig, ax, "No significant 2026 compression among private forecasters",
            "December SEP vs the November (Q4) SPF; next-year horizon. SPF uses the 3-month T-bill, not fed funds.",
            SRC + "; Philadelphia Fed SPF individual responses", str(C / "05-fomc-vs-spf"), "comparison series")
 sp.to_csv(C / "05-fomc-vs-spf.csv", index=False)

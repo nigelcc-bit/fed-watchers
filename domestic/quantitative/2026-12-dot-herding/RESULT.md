@@ -1,4 +1,4 @@
-Version: v2, 2026-12-21
+Version: v3, 2026-12-22
 
 # Result: Dot herding
 
@@ -9,16 +9,16 @@ Run 2026-12-21.
 - **Per-SEP table:** [outputs/events.csv](outputs/events.csv).
 - **Charts:** [CHARTS.md](CHARTS.md).
 - **Code:** `run/parse_*.py`, `run/gates.py`, `run/analysis.py`, `run/charts.py`; follow-up checks in `run/t2b_rerun.py` and `scripts/trim_*.py`.
-- **Version history:** v1 issued 21 Dec 2026 (PR #25), frozen at [versions/v1/RESULT.md](versions/v1/RESULT.md). v2 adds corrections and disclosures, listed in [REVISIONS.md](REVISIONS.md) and in [the last section](#follow-up-corrections-and-disclosures-added-2026-12-21-post-results). No pre-registered number, verdict or test result changed.
+- **Version history:** v1 issued 21 Dec 2026 (PR #25), frozen at [versions/v1/RESULT.md](versions/v1/RESULT.md). v2 adds corrections and disclosures, listed in [REVISIONS.md](REVISIONS.md) and in [the last section](#follow-up-corrections-and-disclosures-added-2026-12-21-post-results); it is frozen at [versions/v2/RESULT.md](versions/v2/RESULT.md). v3 changes wording and aligns the confidence to 55%. No pre-registered number, verdict or test result changed in either.
 
 ## Verdict: H0 not rejected; the study has low power at N=14
 
-**The Dec 2026 dots are about as dispersed as history predicts from the dispersion of participants' own macro forecasts. With 14 historical Decembers, the data do not support H0 over modest herding: they fail to reject it.** See the power note in the follow-up section.
+**For Dec 2026, the test does not reject the historical relationship between the dispersion of rate dots and the dispersion of participants' own macro forecasts. This shows neither compression nor normality. With 14 historical Decembers, the data do not support H0 over modest herding: they fail to reject it.** See the power note in the follow-up section.
 
 - **Rate dots:** the year-ahead rate SD is **0.29pp**, rank **8 of 15** Decembers (**50th percentile**).
 - **Relative to inflation views:** the rate SD divided by the core PCE SD is **1.31**, rank **6 of 15** (**36th percentile**).
 - **Against the historical relationship:** a regression of rate SD on core and unemployment SD predicts **0.30** for 2026, against an actual **0.29** (90% prediction interval **0.09 to 0.50**).
-- **The look of the cluster comes from one dissenter:** 17 of 18 dots sit inside 25bp. That share is high (**86th percentile**), but not unusual. Two earlier Decembers (2019, 2020) had all dots inside 25bp.
+- **The look of the cluster comes from one dissenter:** 17 of 18 dots sit inside 25bp. That share is high (**86th percentile**), but not significant. Two earlier Decembers (2019, 2020) had all dots inside 25bp.
 
 **The killed result to read alongside it:** participants' revisions **do** drift toward the previous median, which is the second half of the herding definition.
 - **The pull:** **g = 0.24** (90% CI **0.21 to 0.28**) per point of gap.
@@ -39,11 +39,11 @@ Run 2026-12-21.
 | Hypothesis | Status | Deciding numbers |
 |---|---|---|
 | **H0** no anomaly | **NOT REJECTED (verdict; low power at N=14)** | T1h t **-0.03**, p **0.97**; T1a and T1b BH p **0.78** and **0.67** |
-| **H1** herding | **KILLED** | Not compressed: T1b rank **6 of 15**; T2c 2026 ratio **1.42** sits inside the 2012-2020 range. Revision pull is real (T3a **HOLDS**) but is only one leg |
+| **H1** herding | **KILLED** | Killed means it did not clear the pre-registered bar (T1b 36th percentile). The rule could never have returned H1 as the verdict, because that needed a 2026 ratio below Dec 2020's 0.00. Modest herding is not ruled out. T1b rank **6 of 15**; T2c 2026 ratio **1.42** sits inside the 2012-2020 range. Revision pull is real (T3a **HOLDS**) but is only one leg |
 | **H2** shared rule shift | Not reached (H0 wins first); not killed | Dots are **more** dispersed than the rule predicts (pooled **1.82**); 2026 projection **1.42** is not below every past December |
 | **H3** common information | **KILLED** | SPF 2026 rate/inflation ratio **1.56**, above its 2012-2025 median **1.24** (rank **12 of 15**) |
 
-**Confidence: 65%.**
+**Confidence: 55%.**
 - No T1 measure comes near significance, but the tests could not have cleared the bar on rank alone (power note below). This is a failure to reject, not evidence for H0.
 - But **N = 14** historical Decembers, 2026 is aggregate-only, and T2c leans on past correlations.
 - Three of the 14 historical Decembers (2012, 2013, 2020) sit at the zero bound, and in 2020 every dot is at the floor.
@@ -51,7 +51,7 @@ Run 2026-12-21.
 ## T1 Aggregate base rate (all December SEPs 2012-2026)
 
 ```
-VERDICT: H0 consistent | confidence 65%
+VERDICT: H0 consistent | confidence 55%
 Claim: Dec 2026 rate dispersion is unusually low for the macro dispersion behind it.
 Method: year-ahead dot SD, IQR, 25bp cluster share; core PCE and unemployment SD from 0.2-point bucket midpoints; rank p = (k+1)/(n+1); OLS prediction interval.
 Data: 15 December SEPs 2012-2026 (individual compilations 2012-2020, accessible tables 2021-2026) | Trials counted: 8
@@ -236,8 +236,8 @@ The old `outputs/t2_meetings.csv` held per-meeting ratios from the **all-SEP rul
 
 - **Motivation:** the 2026 SD is driven by a single dissenting dot at 3.625. This check was requested in review after the results were seen, so it is **post-hoc and selection-prone by construction**.
 - **Rule:** in every December 2012-2026, drop the **single** year-ahead dot farthest from that meeting's median, then recompute the rate SD, the rate/core ratio (untrimmed core SD) and the T1h-style regression. **Only this one rule was run.**
-- **Code:** the reference script supplied with the review is pasted into `scripts/trim_sensitivity.py` (only file paths changed), output `outputs/post_hoc_trim_sensitivity.csv`. An independent re-implementation is in `scripts/trim_check.py`, output `outputs/post_hoc_trim_check.json`.
-- **Result:** both reproduce the reviewer's figures exactly.
+- **Code:** the reference script, written by the research desk (not by the reviewer), is pasted into `scripts/trim_sensitivity.py` (only file paths changed), output `outputs/post_hoc_trim_sensitivity.csv`. An independent re-implementation is in `scripts/trim_check.py`, output `outputs/post_hoc_trim_check.json`.
+- **Result:** both reproduce the research desk's figures exactly.
 
 | Measure | Untrimmed (study) | Trimmed (post-hoc) |
 |---|---|---|
@@ -265,4 +265,9 @@ The old `outputs/t2_meetings.csv` held per-meeting ratios from the **all-SEP rul
 
 ### 8. Pending resolution
 
-**DH-C5 resolves when the Dec 2021 SEP compilation is published (about Jan 2027).** That release also feeds the H4 test and the T2/T3 extension.
+**DH-C5 (research desk call):** when the Dec 2021 compilation is released, the 2021 T2 excess tightness ratio, computed on the December rule, is at or above 1.
+
+- **Which rule scores:** the December rule. It gives **7 of 9** Decembers (2012-2020) at or above 1. The all-SEP rule gives **6 of 9**; the two differ on Dec 2012 (1.005 vs 0.737).
+- **When it resolves:** when the Dec 2021 SEP compilation is published (about Jan 2027).
+
+That release also feeds the H4 test and the T2/T3 extension.
