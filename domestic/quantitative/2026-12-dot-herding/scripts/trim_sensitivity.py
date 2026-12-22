@@ -1,6 +1,6 @@
 """Post-hoc robustness check requested after Cora's review (NOT a study result, NOT part of the pre-registration).
 For every December SEP, drop the single year-ahead dot farthest from that meeting's median, then recompute the rate SD,
-the rate/core ratio and the T1h-style regression. Reference implementation supplied with the follow-up prompt; pasted unchanged except that file paths now point at the
+the rate/core ratio and the T1h-style regression. Reference implementation written by the research desk (not by the reviewer) and supplied with the follow-up prompt; pasted unchanged except that file paths now point at the
 study's own files (data/, charts/) and the output goes to outputs/post_hoc_trim_sensitivity.csv.
 Run from the study folder: python3 scripts/trim_sensitivity.py"""
 import csv, statistics as st, numpy as np

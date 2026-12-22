@@ -6,17 +6,17 @@ As of 2026-12-21.
 
 | # | Finding | Method |
 |---|---|---|
-| 1 | [Dec 2026 dots are exactly as dispersed as history predicts](#exhibit-1) | Cross-section regression of rate SD on core PCE and unemployment SD, 14 Decembers (T1h) |
+| 1 | [Dec 2026: H0 not rejected (low power, N=14)](#exhibit-1) | Cross-section regression of rate SD on core PCE and unemployment SD, 14 Decembers (T1h) |
 | 2 | [Relative to inflation views, the 2026 dots sit mid-pack, 6th tightest of 15](#exhibit-2) | Base rate, rank among December SEPs (T1b) |
 | 3 | [Dots are usually more dispersed than own forecasts imply, not less](#exhibit-3) | Leave-one-meeting-out rule, December SEPs 2012-2020 plus 2026 projection (T2a, T2c) |
 | 4 | [Revisions pull toward the median about twice as hard as toward a random peer](#exhibit-4) | Fixed-event revision panel with random-peer placebo (T3a, T3b) |
-| 5 | [Private forecasters are not unusually tight in 2026 either](#exhibit-5) | FOMC vs SPF rate/inflation dispersion ratios (T4) |
+| 5 | [No significant 2026 compression among private forecasters](#exhibit-5) | FOMC vs SPF rate/inflation dispersion ratios (T4) |
 
 ## Exhibit 1
 
-**Dec 2026 dots are exactly as dispersed as history predicts**
+**Dec 2026: H0 not rejected (low power, N=14)**
 
-![Exhibit 1: Dec 2026 dots are exactly as dispersed as history predicts](charts/01-dispersion-vs-macro.svg)
+![Exhibit 1: Dec 2026: H0 not rejected (low power, N=14)](charts/01-dispersion-vs-macro.svg)
 
 - **Takeaway:** Actual 0.29 vs predicted 0.30; 90% interval 0.09 to 0.50.
 - **Method:** Cross-section regression of rate SD on core PCE and unemployment SD, 14 Decembers (T1h)
@@ -58,9 +58,9 @@ As of 2026-12-21.
 
 ## Exhibit 5
 
-**Private forecasters are not unusually tight in 2026 either**
+**No significant 2026 compression among private forecasters**
 
-![Exhibit 5: Private forecasters are not unusually tight in 2026 either](charts/05-fomc-vs-spf.svg)
+![Exhibit 5: No significant 2026 compression among private forecasters](charts/05-fomc-vs-spf.svg)
 
 - **Takeaway:** SPF 2026 ratio 1.56, above its median 1.24: no common-information compression.
 - **Method:** FOMC vs SPF rate/inflation dispersion ratios (T4)
