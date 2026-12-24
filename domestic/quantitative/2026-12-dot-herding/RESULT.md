@@ -1,4 +1,4 @@
-Version: v3, 2026-12-22
+Version: v4, 2026-12-24
 
 # Result: Dot herding
 
@@ -8,8 +8,8 @@ Run 2026-12-21.
 - **Every test:** [outputs/tests.csv](outputs/tests.csv).
 - **Per-SEP table:** [outputs/events.csv](outputs/events.csv).
 - **Charts:** [CHARTS.md](CHARTS.md).
-- **Code:** `run/parse_*.py`, `run/gates.py`, `run/analysis.py`, `run/charts.py`; follow-up checks in `run/t2b_rerun.py` and `scripts/trim_*.py`.
-- **Version history:** v1 issued 21 Dec 2026 (PR #25), frozen at [versions/v1/RESULT.md](versions/v1/RESULT.md). v2 adds corrections and disclosures, listed in [REVISIONS.md](REVISIONS.md) and in [the last section](#follow-up-corrections-and-disclosures-added-2026-12-21-post-results); it is frozen at [versions/v2/RESULT.md](versions/v2/RESULT.md). v3 changes wording and aligns the confidence to 55%. No pre-registered number, verdict or test result changed in either.
+- **Code:** `run/parse_*.py`, `run/gates.py`, `run/analysis.py`, `run/charts.py`; follow-up checks in `run/t2b_rerun.py`, `run/t3_identification_check.py` and `scripts/trim_*.py`.
+- **Version history:** v1 issued 21 Dec 2026 (PR #25), frozen at [versions/v1/RESULT.md](versions/v1/RESULT.md). v2 adds corrections and disclosures, listed in [REVISIONS.md](REVISIONS.md) and in [the last section](#follow-up-corrections-and-disclosures-added-2026-12-21-post-results); it is frozen at [versions/v2/RESULT.md](versions/v2/RESULT.md). v3 changes wording and aligns the confidence to 55%; it is frozen at [versions/v3/RESULT.md](versions/v3/RESULT.md). No pre-registered number, verdict or test result changed in v2 or v3. **v4 withdraws T3a, T3b and T3c** as evidence of a pull toward the median: the test cannot identify it. The overall verdict (H0 not rejected) does not change.
 
 ## Verdict: H0 not rejected; the study has low power at N=14
 
@@ -20,26 +20,26 @@ Run 2026-12-21.
 - **Against the historical relationship:** a regression of rate SD on core and unemployment SD predicts **0.30** for 2026, against an actual **0.29** (90% prediction interval **0.09 to 0.50**).
 - **The look of the cluster comes from one dissenter:** 17 of 18 dots sit inside 25bp. That share is high (**86th percentile**), but not significant. Two earlier Decembers (2019, 2020) had all dots inside 25bp.
 
-**The killed result to read alongside it:** participants' revisions **do** drift toward the previous median, which is the second half of the herding definition.
-- **The pull:** **g = 0.24** (90% CI **0.21 to 0.28**) per point of gap.
-- **The placebo:** **0.12** toward a random peer's dot.
-- **Persistence:** it survives without the zero-bound years (**g = 0.21**).
-- **Why H1 still fails:** that pull does not compress the dots below what own forecasts imply. Historically dots are **1.82 times** as dispersed as participants' own forecasts predict under a common rule, not less. Herding as pre-registered needs both parts, so **H1 is killed**.
+**Withdrawn in v4: the pull toward the previous median.** v1 to v3 said participants' revisions drift toward the previous median (**g = 0.24**, against **0.12** toward a random peer). That test cannot show it.
+- **Why:** the test has a fixed effect for each transition, and the previous median is one number per transition. The fixed effect absorbs it, so g is only the coefficient on minus a participant's own previous dot. That is ordinary mean reversion.
+- **The check:** g is **0.242221** with the median as the target, and also with 0, with 100, or with a random number per meeting.
+- **The placebo does not rule out plain mean reversion.** It is lower because one peer's dot adds noise to the regressor, which shrinks the slope. Adding pure noise of the same size to the median gives **0.12** as well.
+- **What is left:** whether revisions pull toward the median is **inconclusive**. It is not shown to be false.
 
-**Strongest rival to the revision pull:** the median carries information. Moving toward it may be learning from colleagues and from the Chair's guidance, rather than conformity. The placebo rules out plain mean reversion and rounding; it cannot separate learning from conformity.
+**H1 is still killed, on its other leg.** Dots are not compressed below what own forecasts imply: historically they are **1.82 times** as dispersed as participants' own forecasts predict under a common rule, not less. Herding as pre-registered needs both parts.
 
 **Would change if:**
 - the **Dec 2021 compilation and key** (due about January 2027 on the Fed's 5-year schedule) show 2021's excess tightness ratio below 1;
 - the **2026 individual projections** (about 2031) put 2026 below every 2012-2020 December ratio.
 
-**Next step:** rerun T2 and T3 with the 2021 compilation when it is released.
+**Next step:** rerun T2 with the 2021 compilation when it is released. T3 is not rerun as written; a test of the pull toward the median needs its own pre-registration.
 
 ## Hypothesis table (killed and surviving, equally prominent)
 
 | Hypothesis | Status | Deciding numbers |
 |---|---|---|
 | **H0** no anomaly | **NOT REJECTED (verdict; low power at N=14)** | T1h t **-0.03**, p **0.97**; T1a and T1b BH p **0.78** and **0.67** |
-| **H1** herding | **KILLED** | Killed means it did not clear the pre-registered bar (T1b 36th percentile). The rule could never have returned H1 as the verdict, because that needed a 2026 ratio below Dec 2020's 0.00. Modest herding is not ruled out. T1b rank **6 of 15**; T2c 2026 ratio **1.42** sits inside the 2012-2020 range. Revision pull is real (T3a **HOLDS**) but is only one leg |
+| **H1** herding | **KILLED** | Killed means it did not clear the pre-registered bar (T1b 36th percentile). The rule could never have returned H1 as the verdict, because that needed a 2026 ratio below Dec 2020's 0.00. Modest herding is not ruled out. T1b rank **6 of 15**; T2c 2026 ratio **1.42** sits inside the 2012-2020 range. The revision-pull leg (T3) is **withdrawn**, not failed: the kill rests on T1b |
 | **H2** shared rule shift | Not reached (H0 wins first); not killed | Dots are **more** dispersed than the rule predicts (pooled **1.82**); 2026 projection **1.42** is not below every past December |
 | **H3** common information | **KILLED** | SPF 2026 rate/inflation ratio **1.56**, above its 2012-2025 median **1.24** (rank **12 of 15**) |
 
@@ -124,24 +124,37 @@ Data: 9 December SEPs (149 participant rows), 36 SEPs (594 rows), Fed participan
   - It sits **inside** the historical range.
 - **D2 (post-hoc, not a verdict):** rebuilding the historical ratios the same approximate way as 2026 (histogram marginals plus average correlations) gives the same rank (p **0.40**).
 
-## T3 Revision drift (individual, 2012-2020, key linkage; deviation D1)
+## T3 Revision drift (individual, 2012-2020, key linkage; deviation D1): WITHDRAWN
 
 ```
-VERDICT: HOLDS (as a component); does not rescue H1 | confidence 70%
+VERDICT: INCONCLUSIVE, the test cannot identify the claim (v4; v1 to v3 said HOLDS, confidence 70%)
 Claim: revisions pull toward the previous median beyond own forecast revisions (g > 0, and more than toward a random peer).
 Method: fixed-event revisions; delta dot on delta own core PCE, delta own unemployment, delta own longer-run rate, gap to previous median; transition fixed effects; SEs clustered by person; 500-draw random-peer placebo.
 Data: 557 participant transitions, 35 consecutive SEP pairs, 34 people | Trials counted: 3
 ```
 
+**The numbers as run.** They are arithmetically right and answer a different question, so none counts as evidence of a pull toward the median:
+
 | Test | g | 90% CI | p | BH p | Label |
 |---|---|---|---|---|---|
-| T3a median pull | **0.24** | 0.21 to 0.28 | 7e-30 | 5e-29 | **HOLDS** |
-| T3b vs random-peer placebo (mean **0.12**, 90% range 0.10-0.14) | 0.24 vs 0.12 | | 0.000 (0 of 500 draws reached 0.24) | 0.000 | **HOLDS** |
-| T3c without zero-bound transitions (349 rows, 23 pairs) | **0.21** | | 1e-17 | 5e-17 | **HOLDS** |
+| T3a median pull | 0.24 | 0.21 to 0.28 | 7e-30 | 5e-29 | **WITHDRAWN** (was HOLDS) |
+| T3b vs random-peer placebo (mean 0.12, 90% range 0.10-0.14) | 0.24 vs 0.12 | | 0.000 (0 of 500 draws reached 0.24) | 0.000 | **WITHDRAWN** (was HOLDS) |
+| T3c without zero-bound transitions (349 rows, 23 pairs) | 0.21 | | 1e-17 | 5e-17 | **WITHDRAWN** (was HOLDS) |
 
-- **Own-forecast controls:** a 1pp upward revision to own core PCE comes with a **0.23pp** higher dot; a 1pp higher own longer-run rate with **0.21pp**.
-- **Size of the pull:** after those controls, a participant 50bp above the previous median moves about **12bp** toward it by the next SEP. About 6bp of that also appears toward a random peer, which is mean reversion and rounding.
-- **Why it does not make H1 hold:** the median pull trims the spread, but dots stay far more dispersed than forecasts imply (T2). Revisions herd at the margin; levels are not compressed.
+**The same regression with other targets** (`run/t3_identification_check.py`, `outputs/t3_identification_check.json`):
+
+| Target in place of the previous median | g, all 557 rows | g, without zero-bound (349 rows) |
+|---|---|---|
+| Previous median (as published) | 0.242221 | 0.213656 |
+| 0 | 0.242221 | 0.213656 |
+| 100 | 0.242221 | 0.213656 |
+| A random number per meeting | 0.242221 | 0.213656 |
+
+- **Why they are equal:** the regressor is target minus own previous dot. Any target that is one number per transition is absorbed by the transition fixed effect.
+- **What g measures:** a participant 50bp above colleagues moves about 12bp back by the next SEP. That is mean reversion of the participant's own dot. It would look the same if nobody looked at the median.
+- **Why the placebo is lower:** a random peer's dot is the meeting average plus noise with about the same spread as the participant's own dot. Noise in a regressor shrinks its slope, here by about half. The median plus pure noise of that size gives **0.121**, against the placebo's **0.120**.
+- **Own-forecast controls** are unaffected: a 1pp upward revision to own core PCE comes with a **0.23pp** higher dot; a 1pp higher own longer-run rate with **0.21pp**.
+- **No replacement test is run here.** A replacement would have to compare meetings, or use a target that differs between people at the same meeting. It belongs in a new pre-registration.
 
 ## T4 Non-Fed baseline (SPF)
 
@@ -162,7 +175,7 @@ Data: Q4 SPF 2012-2026, 18 to 34 respondents | Trials counted: 2
 
 The family has 16 tests, as pre-registered. No test was prior-only: T1g kept 11 Decembers.
 
-**Survivors:** T3a, T3b and T3c (all BH p < 1e-16). **Killed or not significant:** every T1, T2 and T4 test (smallest BH p **0.59**). The full table is in `outputs/tests.csv`, which also logs the D2 post-hoc row (excluded from BH).
+**Survivors that count as evidence: none (v4).** T3a, T3b and T3c clear BH as computed (all BH p < 1e-16) but are withdrawn. **Killed or not significant:** every T1, T2 and T4 test (smallest BH p **0.59**). Ranking the other 13 tests without T3 gives a smallest BH p of **0.77**, so no verdict depends on whether T3 is counted. The full table is in `outputs/tests.csv`, which also logs the D2 post-hoc row (excluded from BH).
 
 ## Deviations
 
@@ -178,14 +191,14 @@ The family has 16 tests, as pre-registered. No test was prior-only: T1g kept 11 
 - **Rounding:**
   - dots are 1/8-point midpoints;
   - macro forecasts are rounded to 0.1 and replaced by 0.2-point bucket midpoints in T1 (about 0.06pp of added SD);
-  - T3's placebo absorbs the rounding-driven part of the revision pull.
+  - rounding in a participant's own previous dot adds to T3's mean reversion.
 - **Zero bound:** 2012, 2013 and 2020 Decembers have dots stuck at the floor. T1g and T3c exclude them, with the same conclusions.
-- **Learning vs conformity:** T3 cannot tell herding from learning; both pull toward the median.
+- **Pull toward the median:** not identified (T3, withdrawn in v4). Even an identified pull would not separate herding from learning.
 - **Related work:** the market side is in `2026-12-data-lost-its-grip`, where the 2y did not lose its sensitivity to data after commitment. The dot shift to **4.625%** for 2027 is recorded in `2026-11-peak-hawk-or-2018`.
 
 ## Follow-up corrections and disclosures (added 2026-12-21, post-results)
 
-Added in **v2** (follow-up PR after review of PR #25; v1 is frozen at [versions/v1/RESULT.md](versions/v1/RESULT.md); the change log is in [REVISIONS.md](REVISIONS.md)). **No pre-registered number, verdict label or test result is changed**: `outputs/results.json` and `outputs/tests.csv` are byte-identical to the v1 versions, and PREREGISTRATION.md is untouched. Everything new here is **POST-HOC**, outside the BH family, and does not change the verdict.
+Added in **v2** (follow-up PR after review of PR #25; v1 is frozen at [versions/v1/RESULT.md](versions/v1/RESULT.md); the change log is in [REVISIONS.md](REVISIONS.md)). **No pre-registered number, verdict label or test result is changed** in v2 or v3: `outputs/results.json` and `outputs/tests.csv` were byte-identical to the v1 versions (v4 relabels the three T3 rows of `tests.csv`; `results.json` is still untouched), and PREREGISTRATION.md is untouched. Everything new here is **POST-HOC**, outside the BH family, and does not change the verdict.
 
 ### 1. Power note: what "H0 not rejected" means at N=14
 
@@ -263,6 +276,8 @@ The old `outputs/t2_meetings.csv` held per-meeting ratios from the **all-SEP rul
 
 `PREREGISTRATION_H4.md` pre-registers a strategic-signalling test on the 2021 compilations. Participants would push dots away from the median in the direction their forecasts point. H4 is **not run** in this PR.
 
+**Added in v4, before H4 is run:** H4 has the same gap as T3. Its signal is the rule-implied dot minus the previous median, with a fixed effect for each SEP, so the median is absorbed there too. As written it cannot show dots being pushed away *from the median*. The pre-registration is frozen and is not edited; H4 needs a new one before the 2021 data is used.
+
 ### 8. Pending resolution
 
 **DH-C5 (research desk call):** when the Dec 2021 compilation is released, the 2021 T2 excess tightness ratio, computed on the December rule, is at or above 1.
@@ -270,4 +285,4 @@ The old `outputs/t2_meetings.csv` held per-meeting ratios from the **all-SEP rul
 - **Which rule scores:** the December rule. It gives **7 of 9** Decembers (2012-2020) at or above 1. The all-SEP rule gives **6 of 9**; the two differ on Dec 2012 (1.005 vs 0.737).
 - **When it resolves:** when the Dec 2021 SEP compilation is published (about Jan 2027).
 
-That release also feeds the H4 test and the T2/T3 extension.
+That release also feeds the T2 extension. T3 and H4 need new pre-registrations first (v4).

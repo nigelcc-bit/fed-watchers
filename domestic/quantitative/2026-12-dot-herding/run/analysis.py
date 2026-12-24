@@ -208,12 +208,15 @@ SPF.to_csv(O / "t4_spf.csv", index=False)
 T = pd.DataFrame(TESTS); fam = T.family == "BH16"
 from statsmodels.stats.multitest import multipletests
 T["bh_p"] = np.nan; T.loc[fam, "bh_p"] = multipletests(T.loc[fam, "p"], alpha=0.10, method="fdr_bh")[1]
+T3_WITHDRAWN = ("T3a", "T3b", "T3c")  # v4: the test cannot identify a pull toward the median (REVISIONS.md)
 def label(r):
+    if r.test_id in T3_WITHDRAWN: return "WITHDRAWN (v4)"
     if r.family == "prior_only": return "INCONCLUSIVE (prior-only)"
     if r.family == "post_hoc": return "POST-HOC (not a verdict)"
     if r.p < 0.10 and r.bh_p < 0.10: return "HOLDS"
     if r.p < 0.10: return "WEAK"
     return "KILLED" if r.test_id not in ("T1h",) else ("H0 consistent" if r.p >= 0.10 else "H0 rejected")
+T.loc[T.test_id.isin(T3_WITHDRAWN), "note"] = "v4: transition fixed effects absorb the median, so g is mean reversion; see REVISIONS.md"
 T["verdict"] = T.apply(label, axis=1); BH = dict(zip(T.test_id, T.bh_p))
 T.to_csv(O / "tests.csv", index=False)
 fam_size = int(fam.sum())

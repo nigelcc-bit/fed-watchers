@@ -2,14 +2,14 @@
 
 As of 2026-12-21.
 
-> **Data integrity:** All series measured, none starred. Macro dispersion uses 0.2-point histogram bucket midpoints; 2026 is aggregate-only and its T2 ratio is a projection. Pack verdict: KILLED for herding as pre-registered (charts 1-3, 5), with the revision pull (chart 4) shown as the surviving component.
+> **Data integrity:** All series measured, none starred. Macro dispersion uses 0.2-point histogram bucket midpoints; 2026 is aggregate-only and its T2 ratio is a projection. Pack verdict: KILLED for herding as pre-registered (charts 1-3, 5). Chart 4 is **withdrawn as evidence** in v4: its test cannot identify a pull toward the median. The earlier version is in [versions/v3/](versions/v3/CHARTS.md).
 
 | # | Finding | Method |
 |---|---|---|
 | 1 | [Dec 2026: H0 not rejected (low power, N=14)](#exhibit-1) | Cross-section regression of rate SD on core PCE and unemployment SD, 14 Decembers (T1h) |
 | 2 | [Relative to inflation views, the 2026 dots sit mid-pack, 6th tightest of 15](#exhibit-2) | Base rate, rank among December SEPs (T1b) |
 | 3 | [Dots are usually more dispersed than own forecasts imply, not less](#exhibit-3) | Leave-one-meeting-out rule, December SEPs 2012-2020 plus 2026 projection (T2a, T2c) |
-| 4 | [Revisions pull toward the median about twice as hard as toward a random peer](#exhibit-4) | Fixed-event revision panel with random-peer placebo (T3a, T3b) |
+| 4 | [Withdrawn: g is the same whatever the target, median or not](#exhibit-4) | Fixed-event revision panel with random-peer placebo (T3a, T3b), withdrawn in v4 |
 | 5 | [No significant 2026 compression among private forecasters](#exhibit-5) | FOMC vs SPF rate/inflation dispersion ratios (T4) |
 
 ## Exhibit 1
@@ -47,11 +47,11 @@ As of 2026-12-21.
 
 ## Exhibit 4
 
-**Revisions pull toward the median about twice as hard as toward a random peer**
+**Withdrawn: g is the same whatever the target, median or not**
 
-![Exhibit 4: Revisions pull toward the median about twice as hard as toward a random peer](charts/04-revision-pull.svg)
+![Exhibit 4: Withdrawn: g is the same whatever the target, median or not](charts/04-revision-pull.svg)
 
-- **Takeaway:** g 0.24 vs placebo 0.12: real drift toward the median, but it does not compress dots below the rule.
+- **Takeaway:** g is 0.24 with the median, 0, 100 or a random number per meeting as the target. It measures ordinary mean reversion of a participant's own dot. The placebo is lower (0.12) only because one peer's dot adds noise.
 - **Method:** Fixed-event revision panel with random-peer placebo (T3a, T3b)
 - **Sources:** Federal Reserve SEP compilations 2012-2020 (with participant keys) and accessible SEP tables 2021-2026
 - **Data:** [04-revision-pull.csv](charts/04-revision-pull.csv)

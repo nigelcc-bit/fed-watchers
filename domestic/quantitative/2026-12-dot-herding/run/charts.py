@@ -46,14 +46,14 @@ hc._finish(fig, ax, "Dots are usually more dispersed than own forecasts imply, n
            SRC + "; Fed participant keys", str(C / "03-excess-tightness"), "leave-one-meeting-out rule")
 pd.DataFrame(dict(sep=yrs, ratio=vals)).to_csv(C / "03-excess-tightness.csv", index=False)
 
-# 4 T3 g vs placebo
+# 4 T3 g vs placebo (withdrawn in v4: the slope does not depend on the target)
 gp = pd.read_csv(O / "t3_placebo.csv").g_placebo
 fig, ax = hc._new()
-ax.hist(gp, bins=30, color=hc.BLUE, alpha=0.8, label="Placebo: pull toward a random peer's dot (500 draws)")
-ax.axvline(R["T3a"]["g"], color=hc.ORANGE, lw=2.5, label=f"Pull toward previous median, g = {R['T3a']['g']:.2f}")
-ax.set_xlim(0.05, 0.30); ax.set_xlabel("g: share of the gap to the target closed at the next SEP"); ax.set_ylabel("Draws"); ax.legend(frameon=False, fontsize=8)
-hc._finish(fig, ax, "Revisions pull toward the median about twice as hard as toward a random peer",
-           f"557 transitions 2012-2020, own forecast revisions controlled. Placebo mean {R['T3b']['placebo_mean']:.2f}, 90% range {R['T3b']['placebo_ci90'][0]:.2f}-{R['T3b']['placebo_ci90'][1]:.2f}.",
+ax.hist(gp, bins=30, color=hc.BLUE, alpha=0.8, label="Same regression with one random peer's dot as target (500 draws)")
+ax.axvline(R["T3a"]["g"], color=hc.ORANGE, lw=2.5, label=f"g = {R['T3a']['g']:.2f}: target = previous median, 0, 100 or a random number")
+ax.set_xlim(0.05, 0.30); ax.set_xlabel("g: slope on (target minus own previous dot)"); ax.set_ylabel("Draws"); ax.set_ylim(0, 62); ax.legend(frameon=False, fontsize=8, loc="upper left")
+hc._finish(fig, ax, "Withdrawn: g is the same whatever the target, median or not",
+           f"557 transitions 2012-2020. The gap to the placebo (mean {R['T3b']['placebo_mean']:.2f}) is noise in one peer's dot, which shrinks the slope.",
            SRC + "; Fed participant keys", str(C / "04-revision-pull"), "panel regression with placebo")
 gp.to_csv(C / "04-revision-pull.csv", index=False)
 
