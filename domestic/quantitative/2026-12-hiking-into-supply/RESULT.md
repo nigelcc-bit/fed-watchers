@@ -144,6 +144,26 @@ Data: Atlanta Fed Wage Growth Tracker 1997 to Nov 2026 (Oct 2026 blank) | Trials
 - **Rule on demand-driven core y/y for Nov:** **>= 1.35 and rising for a 4th month**: hawks' case strengthens. **<= 1.20**: mirage case strengthens. **In between:** no change.
 - **Starting point:** Oct **1.27**, after 1.15, 1.20, 1.26. Score in a dated section below once the SF Fed publishes.
 
+## Live test scored (2026-12-24)
+
+**Outcome: the hawks' case strengthens.** Demand-driven core PCE y/y for Nov 2026 is **1.45pp**, above the **1.35** threshold, and it rose for a 4th straight month on the newly published path.
+
+| Core PCE y/y contribution (pp) | Jul | Aug | Sep | Oct | **Nov** |
+|---|---|---|---|---|---|
+| Demand-driven, 12 Dec vintage | 1.15 | 1.20 | 1.26 | 1.27 | |
+| **Demand-driven, 23 Dec vintage** | 1.18 | 1.21 | 1.26 | **1.33** | **1.45** |
+| Supply-driven, 23 Dec vintage | 0.99 | 1.04 | 1.06 | 1.12 | **1.15** |
+| Ambiguous, 23 Dec vintage | 0.83 | 0.80 | 0.85 | 0.86 | **0.80** |
+| Sum (core PCE y/y), 23 Dec vintage | 3.00 | 3.05 | 3.17 | 3.31 | **3.40** |
+| Supply share of core, 23 Dec vintage | 33.0% | 34.1% | 33.4% | 33.8% | **33.8%** |
+
+- **Rule check (PREREGISTRATION section 5):** Nov **1.45 >= 1.35**; Nov 1.45 > Oct 1.33 > Sep 1.26 > Aug 1.21 > Jul 1.18, so rising for a 4th straight month. Both conditions hold: **hawks' case strengthens**. The rule uses the newly published Oct value, as pre-registered.
+- **Oct was revised:** demand-driven core **1.27 to 1.33**; Jul 1.15 to 1.18 and Aug 1.20 to 1.21; Sep unchanged at 1.26. In the core columns only Jul to Oct changed versus the 12 Dec vintage (no change above 0.005 in any earlier month). The revision alone would have put Oct close to the 1.35 line.
+- **Supply share stays low:** **33.8%** in Nov, against the 49% full-sample median used for regimes. H1's reading (b) persistent demand is reinforced, not changed.
+- **BEA first print (Nov 2026, released 23 Dec 2026):** core PCE price index (PCEPILFE) **131.710**, m/m **+0.25%** (the data catch rounds to 0.2), y/y **3.41%** (vs 127.363 in Nov 2025). Oct index revised from 131.312 to 131.387. No consensus row for PCEPILFE is entered in `catch/consensus/consensus.csv`, so no surprise is computed. The SF Fed Nov total (3.40) matches the BEA y/y to rounding.
+- **Source:** SF Fed, Supply- and Demand-Driven PCE Inflation (page marked "Updated 12/23/2026"), `supply-demand-pce-inflation.xlsx` and `supply-demand-pce-core-yoy-chart-4.csv`, fetched 2026-12-24 and committed as `data/raw/pce_supply_demand_wages/1_sf_fed_supply_demand_pce/*_2026-12-23.*`. BEA numbers from the data-catch run of 2026-12-24 (ALFRED/FRED first-print vintage, PR #30).
+- **What this does not change:** H2 to H4 are unaffected (they are historical tests). The 12 Dec run used the earlier vintage; it is not re-run here. The look-ahead caveat applies with more force now, since a single update moved Oct by 0.06pp.
+
 ## Skills and routes
 
 All three skills are installed in this environment and were run through the Skill tool: `small-sample-truth` (H2 and the H4 regime counts), `tail-audit` (every H3 and H4 regression, using the hike-and-equities helpers), and `chart-pack` (the six exhibits, rendered with the house_charts library vendored in `catch/catchlib/`).
