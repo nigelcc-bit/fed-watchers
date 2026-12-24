@@ -1,0 +1,33 @@
+{
+ "targets": {
+  "T3a_all": {
+   "n": 557,
+   "previous_median": 0.242221193214601,
+   "zero": 0.24222119321460409,
+   "one_hundred": 0.2422211932146064,
+   "random_number_per_meeting": 0.2422211932146041
+  },
+  "T3c_no_zero_bound": {
+   "n": 349,
+   "previous_median": 0.21365594200111704,
+   "zero": 0.21365594200111931,
+   "one_hundred": 0.21365594200112697,
+   "random_number_per_meeting": 0.2136559420011201
+  }
+ },
+ "placebo": {
+  "study_mean": 0.11963626967975044,
+  "median_plus_pure_noise_mean": 0.12068438690246584,
+  "draws": 200,
+  "g_halved": 0.1211105966073005,
+  "note": "noise with the same spread as one peer's dot, added to the median, gives the placebo's slope"
+ },
+ "bh_without_t3": {
+  "n_tests": 13,
+  "smallest_bh_p": 0.7738095238095238,
+  "T1a": 0.8666666666666666,
+  "T1b": 0.7738095238095238,
+  "T1h": 1.0,
+  "n_reject": 0
+ }
+}

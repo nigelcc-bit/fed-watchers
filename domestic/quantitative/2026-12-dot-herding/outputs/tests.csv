@@ -11,8 +11,8 @@ T2a,"pooled excess tightness ratio, leave-one-meeting-out rule (Decembers); p = 
 T2b,"pooled excess tightness ratio, leave-one-meeting-out rule (all SEPs); p = share of bootstrap >= 1",1.6466317072318981,594,1.0,low,BH16,,2026-12-21T14:15:54Z,1.0,KILLED
 T2c,"Dec 2026 excess tightness ratio (observed / rule-predicted SD, historical correlations) rank among 2012-2020 Dec ratios",1.4213292447525543,9,0.4,low,BH16,,2026-12-21T14:15:54Z,0.6666666666666667,KILLED
 T2c_D2,post-hoc: T2c vs historical ratios built the same approximate way,1.4213292447525543,9,0.4,low,post_hoc,"D2, not pre-registered",2026-12-21T14:15:54Z,,POST-HOC (not a verdict)
-T3a,"revision pull toward previous median, g (one-sided g>0), transition FE, cluster by person",0.242221193214601,557,6.570507738497107e-30,high,BH16,,2026-12-21T14:15:54Z,5.256406190797685e-29,HOLDS
-T3b,placebo: g vs pull toward a random peer's previous dot (p = share of placebo g >= g),0.12258492353485057,557,0.0,high,BH16,,2026-12-21T14:15:54Z,0.0,HOLDS
-T3c,T3a excluding ZLB-constrained transitions,0.21365594200111704,349,1.0034305182525294e-17,high,BH16,,2026-12-21T14:15:54Z,5.351629430680157e-17,HOLDS
+T3a,"revision pull toward previous median, g (one-sided g>0), transition FE, cluster by person",0.242221193214601,557,6.570507738497107e-30,high,BH16,"v4: transition fixed effects absorb the median, so g is mean reversion; see REVISIONS.md",2026-12-21T14:15:54Z,5.256406190797685e-29,WITHDRAWN (v4)
+T3b,placebo: g vs pull toward a random peer's previous dot (p = share of placebo g >= g),0.12258492353485057,557,0.0,high,BH16,"v4: transition fixed effects absorb the median, so g is mean reversion; see REVISIONS.md",2026-12-21T14:15:54Z,0.0,WITHDRAWN (v4)
+T3c,T3a excluding ZLB-constrained transitions,0.21365594200111704,349,1.0034305182525294e-17,high,BH16,"v4: transition fixed effects absorb the median, so g is mean reversion; see REVISIONS.md",2026-12-21T14:15:54Z,5.351629430680157e-17,WITHDRAWN (v4)
 T4a,SPF Q4 2026 SD(T-bill) / SD(core PCE) rank among Q4 2012-2025,1.5599497347114082,14,0.8,low,BH16,,2026-12-21T14:15:54Z,0.9846153846153847,KILLED
 T4b,"FOMC ratio / SPF ratio for 2026, rank among 2012-2025",0.8384058026673845,14,0.2,low,BH16,,2026-12-21T14:15:54Z,0.5875706214689266,KILLED

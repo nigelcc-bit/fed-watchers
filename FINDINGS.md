@@ -497,7 +497,7 @@ Status: interim | Run: 2026-12-14 | Source: domestic/quantitative/2026-12-data-l
 ```
 
 ## domestic/quantitative/2026-12-dot-herding
-Status: complete | Run: 2026-12-22 | Source: domestic/quantitative/2026-12-dot-herding/RESULT.md
+Status: complete | Run: 2026-12-24 | Source: domestic/quantitative/2026-12-dot-herding/RESULT.md
 ```yaml
 - id: fw-2026-12-dot-herding-h1-compression
   study: domestic/quantitative/2026-12-dot-herding
@@ -514,7 +514,7 @@ Status: complete | Run: 2026-12-22 | Source: domestic/quantitative/2026-12-dot-h
   confidence: "55%"
   numbers: ["H0 not rejected; the study has low power at N=14", "T1b 36th percentile", "a 2026 ratio below Dec 2020's 0.00", "0.29pp", "50th percentile", "1.82"]
   source_file: domestic/quantitative/2026-12-dot-herding/RESULT.md
-  run_date: 2026-12-22
+  run_date: 2026-12-24
   valid_until: null
   owner: fx-115
   links_to: [fw-2026-12-dot-herding-revision-pull, fw-2026-12-data-lost-its-grip-h1-dampening]
@@ -525,15 +525,15 @@ Status: complete | Run: 2026-12-22 | Source: domestic/quantitative/2026-12-dot-h
   region: US
   topic: fed-policy
   hypothesis: "Fed participants revise their rate projections toward the previous median by more than their own forecast changes explain."
-  verdict: supported
-  finding: "Yes, but only at the margin: revisions close 0.24 of the gap to the median versus 0.12 toward a random colleague, without compressing dots overall."
+  verdict: inconclusive
+  finding: "Withdrawn: the test cannot show it. It gives 0.24 whatever the target is, so it measures ordinary mean reversion. A pull toward the median is unproven, not disproved."
   key_stats:
-    - "pull toward median 0.24, placebo 0.12"
-    - "0.21 without zero-bound years"
-  confidence: "70%"
-  numbers: ["0.24", "0.12", "0.21"]
+    - "slope 0.242221 with the median, 0, 100 or random numbers as target"
+    - "placebo 0.12 is lower only because of noise"
+  confidence: null
+  numbers: ["**g = 0.24**", "g is **0.242221** with the median as the target, and also with 0, with 100", "**0.12** toward a random peer"]
   source_file: domestic/quantitative/2026-12-dot-herding/RESULT.md
-  run_date: 2026-12-22
+  run_date: 2026-12-24
   valid_until: null
   owner: fx-115
   links_to: [fw-2026-12-dot-herding-h1-compression]
@@ -551,7 +551,7 @@ Status: complete | Run: 2026-12-22 | Source: domestic/quantitative/2026-12-dot-h
   confidence: "60%"
   numbers: ["1.56", "1.24"]
   source_file: domestic/quantitative/2026-12-dot-herding/RESULT.md
-  run_date: 2026-12-22
+  run_date: 2026-12-24
   valid_until: null
   owner: fx-115
   links_to: [fw-2026-12-dot-herding-h1-compression]
