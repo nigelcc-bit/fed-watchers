@@ -6,6 +6,7 @@ Run 2026-12-12. Pre-registration: [PREREGISTRATION.md](PREREGISTRATION.md) (comm
 
 **What v2 changes** (v1 is frozen at [versions/v1/RESULT.md](versions/v1/RESULT.md); reasons in [REVISIONS.md](REVISIONS.md)):
 - **H1: supported -> prior-only.** Every number stands. The reading rule could only give one answer with core inflation this high, and the "double its on-target average" comparison was not like for like. See [the H1 recheck](#h1-recheck-what-the-reading-rule-can-say-added-25-dec-2026-post-hoc).
+- **H3 and H4 stay KILLED, with narrower claims.** H3 rules out stocks being hurt twice as much, not a smaller difference. H4 rests on the NFCI and on 7 hiking cycles; its credit-spread half is not settled. See [the kill recheck](#what-the-h3-and-h4-kills-rule-out-added-25-dec-2026-post-hoc).
 
 ## Conclusion
 
@@ -13,7 +14,7 @@ Run 2026-12-12. Pre-registration: [PREREGISTRATION.md](PREREGISTRATION.md) (comm
 
 - **Today's mix is demand-heavy.** Demand-driven core is **1.27pp** of **3.26%** core PCE (Oct 2026), about double its **0.62pp** average in months when core was on target. (v2: total core is also 1.64 times its own average, so part of that is just high inflation. Demand is **52%** of the overshoot.) The supply share is **33%**, the **13th percentile** since 1969. Reading **(b) persistent demand**.
 - **The "supply-shock mirage" argument is right on its own numbers:** demand alone, at 1.27pp, is above what is consistent with 2% inflation.
-- **Shapiro's stress channel did not show up here.** After 52 hikes since 1994, NFCI tightened *less* in supply regimes (**-0.029** at 8 weeks, p 0.13), and FOMC-day equity reactions do not depend on the supply share (interaction **+0.041**, 90% CI **-0.084 to +0.165**). Nothing survives the false-discovery check (9 tests, BH q = 0.10).
+- **Shapiro's stress channel did not show up here at a size that would matter on the NFCI** (v2 wording; a smaller effect on stocks, and any effect on credit spreads, are not ruled out). After 52 hikes since 1994, NFCI tightened *less* in supply regimes (**-0.029** at 8 weeks, p 0.13), and FOMC-day equity reactions do not depend on the supply share (interaction **+0.041**, 90% CI **-0.084 to +0.165**). Nothing survives the false-discovery check (9 tests, BH q = 0.10).
 - **Strongest rival: (d) measurement.** The ambiguous bucket is **0.91pp** (83rd percentile). If it were all supply, supply plus ambiguous would be **61%** of core, which is above the 49% supply-only median used here (not a like-for-like comparison). Revisions also rewrite the split. So "not a supply shock" depends on the SF Fed classification.
 - **(e) AI-category demand is untested.** The SF Fed file has no category detail; BEA NIPA tables 2.4.4U and 2.4.3U would be needed.
 
@@ -72,7 +73,7 @@ Data: SF Fed core PCE; robustness on median CPI and trimmed-mean PCE | Trials co
 ## H3 Shapiro on markets
 
 ```
-VERDICT: KILLED | confidence 70%
+VERDICT: KILLED, narrowed in v2 to "not twice as much" | confidence 70%
 Claim: Hawkish 2y surprises hurt stocks more on FOMC days when inflation is supply-driven (d2y x supply share < 0).
 Method: r_SPX on d2y, lagged supply share, d2y x share; OLS-HAC (NW lag 4) and Student-t EM fit (tail-audit).
 Data: 262 scheduled FOMC days 1994-02-04 to 2026-10-28 | Trials counted: 2 in BH family, 1 logged
@@ -92,7 +93,7 @@ Data: 262 scheduled FOMC days 1994-02-04 to 2026-10-28 | Trials counted: 2 in BH
 ## H4 Financial stress after tightening
 
 ```
-VERDICT: KILLED | confidence 70%
+VERDICT: KILLED, narrowed in v2 to the NFCI (credit spreads not settled) | confidence 70%
 Claim: Financial stress rises more after tightening when inflation is supply-driven (supply minus demand regime > 0).
 Method: NFCI change at 4 and 8 weeks, ICE HY OAS change over 20 sessions; regressed on a supply-regime dummy (share at m-2 above its 1969-2026 median), OLS-HAC and t-fit; beta-binomial on thinned counts.
 Data: 52 target hikes 1994-2026 (25 supply, 27 demand); 41 hawkish FOMC days (d2y >= +5bp; 15 supply, 26 demand) | Trials counted: 5 in BH family, 5 logged
@@ -108,7 +109,7 @@ Data: 52 target hikes 1994-2026 (25 supply, 27 demand); 41 hawkish FOMC days (d2
 
 - **Every hike outcome has the wrong sign for Shapiro.** Stress rose less after hikes in supply regimes. None is significant after BH (smallest BH p 0.39).
 - **Hawkish surprises:** the HY point estimate (+20.9bp) is in Shapiro's direction but flips sign under the t-fit (nu at the 2.05 floor; the lowest-weight events are 2008-09-16, 2007-10-31 and 2008-03-18). KILLED.
-- **Small-sample check (NFCI 4 weeks, thinned):** stress rose after **6 of 16** supply-regime hikes vs **14 of 20** demand-regime hikes; P(supply rate > demand rate) = **0.03**. The opposite of Shapiro's prediction, though hikes come from only six cycles.
+- **Small-sample check (NFCI 4 weeks, thinned):** stress rose after **6 of 16** supply-regime hikes vs **14 of 20** demand-regime hikes; P(supply rate > demand rate) = **0.03**. The opposite of Shapiro's prediction, though hikes come from only six cycles. (v2: the full list of 52 hikes covers 7 cycles.)
 - **Secondary 1983+ hikes (94, NFCI only):** g -0.031 (4 weeks) and -0.033 (8 weeks), insignificant.
 - **Caveat on the replication:** this uses the prompt's summary of Shapiro (2023) and public stress measures; it is not his exact specification, which was not checked here.
 
@@ -201,6 +202,35 @@ Data: Atlanta Fed Wage Growth Tracker 1997 to Nov 2026 (Oct 2026 blank) | Trials
 **3. November strengthens the demand reading.** The SF Fed file was updated on 23 Dec, and the study's own live test was scored on it above: demand-driven core **1.45pp**, at or above 1.35 and rising for 4 months. I rescored it from the committed file with the same result. On that vintage demand is **59%** of the 1.41pp overshoot, ambiguous **27%** and supply **13%**.
 - **Why this does not restore "supported":** the live test only separates a rising demand part from a falling one. The rule for H1 itself still cannot return another answer at this level of core inflation.
 - **Next check:** the SF Fed update after the December PCE release on **28 Jan 2027** (BEA schedule, read on 25 Dec 2026).
+
+## What the H3 and H4 kills rule out (added 25 Dec 2026; post-hoc)
+
+**Both stay KILLED, but each rules out less than v1 said.** The numbers come from `run/check_h3_h4_kill_basis.py` (output `outputs/posthoc_h3_h4_kill_basis.json`), which reads the study's own files. The smallest effects that matter were chosen after the results were known.
+
+**H3, stocks hurt more in supply-driven periods.** "Twice as much" means an interaction of **-0.113**: the average reaction doubles between a typical demand month and a typical supply month.
+
+| Version of the test | Estimate | 90% range | Doubling | Ruled out? | Chance of finding it |
+|---|---|---|---|---|---|
+| As pre-registered | +0.041 | -0.084 to +0.165 | -0.113 | **Yes** | 44% |
+| Fat-tail fit, as published | -0.010 | -0.086 to +0.066 | -0.113 | Yes | |
+| Fat-tail fit, standard error corrected | -0.010 | -0.103 to +0.084 | -0.113 | Yes, narrowly | |
+| Two groups of days, per +10bp | -0.015% | -0.49% to +0.46% | -0.27% | **No** | 23% |
+
+- **Not ruled out:** a reaction half as large again in supply periods (an interaction of -0.057).
+
+**H4, stress rises more after hikes in supply-driven periods.** The mark is +0.05 on the NFCI and +15bp on high-yield spreads.
+
+| Outcome | Hikes and cycles | Estimate | 90% range, hike by hike | 90% range, grouped by hiking cycle | Ruled out? |
+|---|---|---|---|---|---|
+| NFCI, 8 weeks | 52 hikes, **7 cycles** | -0.029 | -0.060 to +0.002 | -0.082 to +0.024 | **Yes**, both ways |
+| HY spread, 20 sessions | 45 hikes, 6 cycles | -5.5bp | -21.4bp to +10.4bp | **-31.3bp to +20.3bp** | **Not once hikes are grouped by cycle** |
+
+- **Why group by cycle:** hikes in the same cycle share the same economy, so 52 hikes are closer to 7 pieces of evidence than to 52.
+- **Chance of finding the NFCI effect:** **83%** counting each hike, but only about 45% grouped by cycle. The kill rests on the range, which excludes +0.05 either way.
+
+Kill basis: fw-2026-12-hiking-into-supply-h3-markets | smallest effect that matters -0.113 (stocks hurt twice as much) | 90% range -0.084 to +0.165 | chance of finding it 44%
+
+Kill basis: fw-2026-12-hiking-into-supply-h4-stress-after-hikes | smallest effect that matters +0.05 on the NFCI at 8 weeks | 90% range -0.060 to +0.002 | chance of finding it 83%
 
 ## Skills and routes
 

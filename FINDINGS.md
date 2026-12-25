@@ -400,12 +400,12 @@ Status: interim | Run: 2026-12-25 | Source: domestic/quantitative/2026-12-hiking
   topic: equities
   hypothesis: "Hawkish rate surprises hurt stocks more on Fed days when inflation is supply-driven."
   verdict: killed
-  finding: "No: the interaction is +0.041 with an interval of -0.084 to +0.165, and it flips sign in the fat-tail fit."
+  finding: "Still killed, but narrower: hawkish surprises do not hurt stocks twice as much when inflation is supply-driven. A smaller difference is not ruled out."
   key_stats:
-    - "supply regime: -0.21% per 10bp"
-    - "demand regime: -0.30% per 10bp"
+    - "interaction +0.041, 90% range -0.084 to +0.165, against -0.113 for a doubling"
+    - "splitting days into two groups cannot rule out a doubling"
   confidence: "70%"
-  numbers: ["+0.041", "-0.084 to +0.165", "-0.21%", "-0.30%", "+10bp"]
+  numbers: ["+0.041", "90%", "-0.084 to +0.165", "-0.113"]
   source_file: domestic/quantitative/2026-12-hiking-into-supply/RESULT.md
   run_date: 2026-12-25
   valid_until: null
@@ -419,12 +419,13 @@ Status: interim | Run: 2026-12-25 | Source: domestic/quantitative/2026-12-hiking
   topic: financial-conditions
   hypothesis: "Financial stress rises more after Fed hikes when inflation is supply-driven."
   verdict: killed
-  finding: "No: after 52 hikes since 1994, financial conditions tightened less in supply regimes, -0.029 on NFCI at 8 weeks, and HY spreads 5.5bp less."
+  finding: "Still killed, but narrower: financial conditions did not tighten much more after hikes in supply-driven periods. This rests on 7 hiking cycles; credit spreads are not settled."
   key_stats:
-    - "NFCI gap at 8 weeks: -0.029"
-    - "HY spread gap: -5.5bp"
+    - "NFCI gap at 8 weeks: -0.029, 90% range -0.060 to +0.002"
+    - "grouped by hiking cycle: -0.082 to +0.024, against the +0.05 that would matter"
+    - "52 hikes since 1994 in 7 cycles"
   confidence: "70%"
-  numbers: ["52 hikes", "since 1994", "-0.029", "-5.5bp", "8 weeks"]
+  numbers: ["7 cycles", "52 hikes", "since 1994", "8 weeks", "-0.029", "90%", "-0.060 to +0.002", "-0.082 to +0.024", "+0.05"]
   source_file: domestic/quantitative/2026-12-hiking-into-supply/RESULT.md
   run_date: 2026-12-25
   valid_until: null
