@@ -1,7 +1,10 @@
+Version: v2, 2026-12-25
+
 # Peak hawk or 2018 replay? Results
 
 Run date 2026-11-25. Pre-registration commit **eb2faf004a630c26c957c59e96afd3abce11c2d4** (`eb2faf0`), made before any H2, H3 or H4 data was pulled.
-Numbers are **verified** (pulled this session, source named) unless starred (*), which means recalled or secondary. Pricing and market levels go stale; re-run `run/A1_fed_priced.py` with a fresh snapshot on 8 Dec.
+Numbers are **verified** (pulled this session, source named) unless starred (*), which means recalled or secondary. **v2 changes H3 only: KILLED -> INCONCLUSIVE.** Thirteen cases are too few to kill the 2018 analogy. v1 is frozen at [versions/v1/RESULT.md](versions/v1/RESULT.md); reasons are in [REVISIONS.md](REVISIONS.md) and [the last section](#h3-recheck-what-5-of-13-can-rule-out-added-25-dec-2026-post-hoc).
+Pricing and market levels go stale; re-run `run/A1_fed_priced.py` with a fresh snapshot on 8 Dec.
 
 ---
 
@@ -49,7 +52,7 @@ Data: FRED latest vintage (PCEPILFE, CPILFESL, PCETRIM12M159SFRBDAL, MEDCPIM094S
 ## H3 The 2018 analogy
 
 ```
-VERDICT: KILLED | confidence 60%
+VERDICT: INCONCLUSIVE (v2, 25 Dec 2026; v1 said KILLED, confidence 60%)
 Claim: when the Fed hikes into a >=10% S&P 500 drawdown, a sharp low (within 20 sessions) and a bounce (63-session return > 0) follow
 Method: small-sample-truth, beta-binomial (uniform prior; skeptical Beta(8p0, 8(1-p0)) check) + Hoeffding (delta 0.10)
 Data: Yahoo ^GSPC daily 1950-2026; FRED DFEDTAR/DFEDTARU (1982-09+), FEDFUNDS monthly proxy (1954-1982); run 2026-11-25 | Trials counted: 14
@@ -65,6 +68,8 @@ Data: Yahoo ^GSPC daily 1950-2026; FRED DFEDTAR/DFEDTARU (1982-09+), FEDFUNDS mo
 | 1982+ target only | Sharp low AND bounce | 3/5 | 0.57 | 0.27-0.85 | 0.44 | 0.76 | WEAK |
 | 1982+ target only | Low within 20 sessions | 3/5 | 0.57 | 0.27-0.85 | 0.48 | 0.69 | KILLED |
 | 1982+ target only | 63-session return > 0 | 4/5 | 0.71 | 0.42-0.94 | 0.61 | 0.74 | KILLED |
+
+The labels in this table are the pre-registered rule's: it says KILLED when the interval straddles the base rate. That is a failure to find an effect, not evidence against one, so v2 does not carry it into the verdict.
 
 **Key split: did the bounce depend on a Fed reversal?**
 
@@ -93,7 +98,7 @@ Event list (O1 = low within 20 sessions, O2 = 63-session return > 0, O3 = revers
 
 ![H3 paths](outputs/C_h3_paths_by_reversal.png)
 
-- **Conclusion:** as an unconditional rule, "tightening into a drawdown brings a sharp low and a bounce" does **no better than any 10%-drawdown day** (5/13 vs a 45% base rate). The 1982+ subsample leans WEAK, but n = 5. The real content is conditional: **4 of 5 bounces came with a Fed reversal and 1 of 8 without one**. Dec 2018 was a bounce *with* a reversal (the Jan 2019 "patient" statement, verified from the Fed's text).
+- **Conclusion:** as an unconditional rule, "tightening into a drawdown brings a sharp low and a bounce" **has not been shown to do better than any 10%-drawdown day** (5/13 vs a 45% base rate). It has not been ruled out either: 13 cases cannot settle it. The 1982+ subsample leans WEAK, but n = 5. The real content is conditional: **4 of 5 bounces came with a Fed reversal and 1 of 8 without one**. Dec 2018 was a bounce *with* a reversal (the Jan 2019 "patient" statement, verified from the Fed's text).
 - **Would change if:** the Fed hikes on **9 Dec 2026** with the S&P 500 at or below **7,037** (10% under the 6 Oct close of 7,818.93). That adds event 14, and its outcome is known about **10 Mar 2027** (63 sessions). On 24 Nov the index was 7.9% off its high, so today's tape is *not yet* an event of this class. The 20 Nov close was -11.6%.
 - **Rival explanation:** a reversal is a response to weakness, not a cause of the bounce. Each case is also one regime (1970 reversed and still fell 19%).
 - **Next:** extend the event class to hawkish statements from 1994 (pre-registered as not run) and replace the pre-1982 monthly proxy with meeting-dated decisions.
@@ -181,7 +186,7 @@ Terminal: about **4.55%** (Jul 2027 contract). End-2026 implied 4.13 vs SEP 4.12
 
 **None of the three cleanly, but the evidence leans away from "peak" and away from "2018 replay".**
 - **Not peak (H1 KILLED, 55%).** Markets still price only **41bp** of the **50bp** Waller floated by January, the minutes escalated in the judgement score, and the SEP is still below market pricing for 2027.
-- **Not a 2018 replay yet (H3 KILLED, 60%).** Hiking into a drawdown has **no edge** on its own (**5/13**). The bounces came when the Fed reversed (**4/5** vs **1/8**), and nothing in current guidance or pricing suggests a reversal. Today's drawdown (**-7.9%**) is also not yet in the event class.
+- **Not a 2018 replay yet (H3 INCONCLUSIVE in v2).** Hiking into a drawdown has **no proven edge** on its own (**5/13**). The bounces came when the Fed reversed (**4/5** vs **1/8**), and nothing in current guidance or pricing suggests a reversal. Today's drawdown (**-7.9%**) is also not yet in the event class.
 - **"Behind the curve" is unprovable with rules (H2 INCONCLUSIVE),** with the band **420bp** wide. But **90%** of rule variants and the market's 12-month path (~**4.5%**) sit above **3.88%**.
 - **The wealth channel is not biting broadly (H4 WEAK).** The equity damage is an AI and low-grade-credit pocket; aggregate conditions remain loose (NFCI unchanged, Baa-10y near 25-year tights, real yields down).
 
@@ -202,7 +207,7 @@ That fits the credit/overshoot camp's diagnosis better than Hendry's 2018 framin
 ## Deviations from pre-registration
 
 1. **Median CPI series ID.** The pre-registered MEDCPIM158SFRBCLE turned out to be a monthly annualised rate, not y/y. I used the y/y change of the index MEDCPIM094SFRBCLE (the measure that was pre-registered). This moved the H2 band top from 8.19 to 7.38; the verdict (INCONCLUSIVE) is unchanged.
-2. **H3 headline sample.** The pre-registration listed full and 1982+ results but did not say which is the headline. I used the full sample, with HOLDS requiring both samples. Full = KILLED, 1982+ = WEAK, so the headline is KILLED.
+2. **H3 headline sample.** The pre-registration listed full and 1982+ results but did not say which is the headline. I used the full sample, with HOLDS requiring both samples. Full = KILLED, 1982+ = WEAK, so the headline is KILLED. (v2: INCONCLUSIVE, because the kill rule did not ask what 13 cases can rule out.)
 3. **H4 multiple branches.** Three flags fired at once (pocket, loose, composition). The ordering (a) > (c) > (d) > (b) was coded before the panel was first run but was not written into PREREGISTRATION.md. A stricter reading gives INCONCLUSIVE instead of WEAK.
 4. **Pre-1982 proxy dating.** Monthly FEDFUNDS increases are dated at the month start, so the drawdown filter sees a little of the month's data before the rise is fully known (mild look-ahead, flagged).
 
@@ -242,3 +247,24 @@ Checked against new data because FINDINGS.md entries had passed their valid_unti
   - Since the high, the S&P 500 is **-7.2%** and the equal-weight RSP is **+2.8%** (9 Dec closes).
   - Stress stays in the low-quality pocket, and broad credit and the average stock still do not confirm.
 - **H3 (2018 analogy):** unchanged. The reversal check is due by the 27 Jan 2027 statement; December's dots point away from a reversal.
+
+## H3 recheck: what 5 of 13 can rule out (added 25 Dec 2026; post-hoc)
+
+**H3 moves from KILLED to INCONCLUSIVE.** This does not revive the 2018 analogy. It means the claim is unproven. The audit's numbers were reproduced from the study's own event list (`run/check_h3_power.py`, output `outputs/posthoc_h3_power.json`).
+
+- **The range is wide.** 5 of 13 gives a 90% range of **21% to 61%** for the true rate, against a 45% base rate.
+- **What that rules out:** a bounce "about two times in three". It does not rule out "a bit more than half": the chance that the true rate is above one half is **21%**.
+- **The test had little chance of finding it.** Thirteen cases needed **9** hits to beat the base rate.
+
+| If the true rate were | Chance the test would have found it |
+|---|---|
+| 60% | **35%** |
+| 65% | 50% |
+| 75% | 79% |
+
+- **Unchanged:** the split by Fed reversal (4 of 5 against 1 of 8) is descriptive, and the reversal is only known afterwards.
+- **The 60% mark was chosen after the result was known.** It is not in the pre-registration.
+
+Kill basis: fw-2026-11-peak-hawk-or-2018-h3-2018-analogy | smallest effect that matters 60% true rate | 90% range 21% to 61% | chance of finding it 35%
+
+The line above does not support a kill, which is why the verdict is inconclusive.

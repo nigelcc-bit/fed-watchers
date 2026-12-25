@@ -2,7 +2,7 @@
 Last updated: 2026-12-25
 
 ## domestic/quantitative/2026-11-peak-hawk-or-2018
-Status: complete | Run: 2026-12-09 | Source: domestic/quantitative/2026-11-peak-hawk-or-2018/RESULT.md
+Status: complete | Run: 2026-12-25 | Source: domestic/quantitative/2026-11-peak-hawk-or-2018/RESULT.md
 ```yaml
 - id: fw-2026-11-peak-hawk-or-2018-h1-peak-hawk
   study: domestic/quantitative/2026-11-peak-hawk-or-2018
@@ -18,7 +18,7 @@ Status: complete | Run: 2026-12-09 | Source: domestic/quantitative/2026-11-peak-
   confidence: "60%"
   numbers: ["4.625%", "4.125%", "2027", "9", "+2"]
   source_file: domestic/quantitative/2026-11-peak-hawk-or-2018/RESULT.md
-  run_date: 2026-12-09
+  run_date: 2026-12-25
   valid_until: 2027-01-27
   owner: fx-115
   links_to: [fw-2026-11-25-peak-hawk-debate-peak-camp]
@@ -38,7 +38,7 @@ Status: complete | Run: 2026-12-09 | Source: domestic/quantitative/2026-11-peak-
   confidence: "55%"
   numbers: ["4.125%", "3.18 / 4.20 / 7.38", "56 of 96", "58%", "90%"]
   source_file: domestic/quantitative/2026-11-peak-hawk-or-2018/RESULT.md
-  run_date: 2026-12-09
+  run_date: 2026-12-25
   valid_until: 2027-01-27
   owner: fx-115
   links_to: [fw-2026-11-25-peak-hawk-debate-not-tight-enough-camp, fw-2026-11-25-peak-hawk-debate-credit-camp]
@@ -49,16 +49,16 @@ Status: complete | Run: 2026-12-09 | Source: domestic/quantitative/2026-11-peak-
   region: US
   topic: equities
   hypothesis: "When the Fed raises rates while stocks are down 10% or more, a quick bottom and a rebound usually follow, as in December 2018."
-  verdict: killed
-  finding: "Not as a rule: a quick bottom and rebound followed only 5 of 13 such hikes, no better than usual; rebounds mostly came when the Fed reversed course."
+  verdict: inconclusive
+  finding: "Was killed, now inconclusive: 5 of 13 such hikes brought a quick bottom and rebound. That rules out about two in three, not a bit more than half."
   key_stats:
-    - "quick bottom and rebound in 5 of 13 past cases"
-    - "rebound in 4 of 5 cases when the Fed reversed"
-    - "rebound in 1 of 8 cases when it did not"
-  confidence: "60%"
-  numbers: ["13 events", "5/13", "4 of 5", "1 of 8", "0.40", "0.45", "10%", "2018"]
+    - "90% range for the true rate: 21% to 61%, against a 45% base rate"
+    - "a true rate of 60% would be found 35% of the time"
+    - "rebound in 4 of 5 cases when the Fed reversed, 1 of 8 when it did not"
+  confidence: null
+  numbers: ["5 of 13", "21% to 61%", "45%", "60%", "35%", "4 of 5", "1 of 8", "90%", "10%", "2018"]
   source_file: domestic/quantitative/2026-11-peak-hawk-or-2018/RESULT.md
-  run_date: 2026-12-09
+  run_date: 2026-12-25
   valid_until: null
   owner: fx-115
   links_to: [fw-2026-11-25-peak-hawk-debate-2018-camp]
@@ -78,7 +78,7 @@ Status: complete | Run: 2026-12-09 | Source: domestic/quantitative/2026-11-peak-
   confidence: "50%"
   numbers: ["+116bp", "+10bp", "+2.8%", "-7.2%"]
   source_file: domestic/quantitative/2026-11-peak-hawk-or-2018/RESULT.md
-  run_date: 2026-12-09
+  run_date: 2026-12-25
   valid_until: 2027-01-27
   owner: fx-115
   links_to: [fw-2026-11-25-peak-hawk-debate-credit-camp]
