@@ -40,9 +40,15 @@ flowchart LR
     EV -. "gates edits" .-> DB & TR & GB
     classDef here fill:#1f6feb,color:#ffffff,stroke:#0b3d91,stroke-width:3px
     class FW here
+    JKS501(["JKS-501<br/>Fed surprises"]) --> FW
+    MPS504(["MPS-504<br/>Fed tone scores"]) -.-> FW
+    classDef cat fill:#fff3cd,color:#000000,stroke:#d39e00,stroke-width:2px
+    class JKS501,MPS504 cat
 ```
 
 Solid arrows are data flowing one way. Dotted arrows are checks. Grok bots are a separate bot team in the Grok app; their roster is drafted in `octopus-evolve/bots/` and they only read.
+
+Yellow pills are outside open-source tools saved in an offline archive for this repo. A solid line is the main fit, a dotted line is an idea or support. None is wired in yet. What each codename is: [ATLAS toolbox](https://github.com/nigelcc-bit/octopus-brain/blob/main/ATLAS.md#toolbox).
 
 ### Who uses this repo
 
@@ -60,10 +66,10 @@ Solid arrows are data flowing one way. Dotted arrows are checks. Grok bots are a
 
 ## Structure
 - domestic/        US / Federal Reserve research (qualitative/, quantitative/)
-- international/    non-US economies (qualitative/, quantitative/)
+- international/    non-US economies (qualitative/, quantitative/); no studies yet, only the note template
 - data/            raw/ and processed/ + DATA_DICTIONARY.md
-- lib/             shared code (data pulls, event-study harness)
-- docs/            methodology and conventions
+- lib/             reserved for shared code; empty for now (collector code is in catch/catchlib/)
+- docs/            REVISIONS.md: how a finished study is re-versioned after a challenge
 - FINDINGS.md      machine-readable summary of every study and note (see below)
 - scripts/         repo tooling (check_findings.py)
 - catch/           data catch: weekly collector of first prints, revisions, manual consensus and market reactions (see catch/README.md; tables in data/catch/, exports in exports/)
