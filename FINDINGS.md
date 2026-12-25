@@ -434,7 +434,7 @@ Status: interim | Run: 2026-12-25 | Source: domestic/quantitative/2026-12-hiking
 ```
 
 ## domestic/quantitative/2026-12-data-lost-its-grip
-Status: interim | Run: 2026-12-14 | Source: domestic/quantitative/2026-12-data-lost-its-grip/RESULT.md
+Status: interim | Run: 2026-12-25 | Source: domestic/quantitative/2026-12-data-lost-its-grip/RESULT.md
 ```yaml
 - id: fw-2026-12-data-lost-its-grip-h1-dampening
   study: domestic/quantitative/2026-12-data-lost-its-grip
@@ -443,14 +443,15 @@ Status: interim | Run: 2026-12-14 | Source: domestic/quantitative/2026-12-data-l
   topic: rates
   hypothesis: "After a Fed hike or hawkish FOMC day, the two-year yield responds less to economic data surprises."
   verdict: killed
-  finding: "No: in the six weeks after commitment the two-year yield reacts more to data, not less; the sensitivity change is +0.47, and dropping 2022-23 only brings it to -0.03."
+  finding: "Still killed, but narrower: the two-year yield's response to data does not halve after a hike. A smaller drop is not ruled out."
   key_stats:
-    - "sensitivity change after commitment: +0.47"
-    - "171 post-commitment release days"
+    - "change in response +0.47, 90% range -0.10 to +1.03, against -0.50 for a halving"
+    - "letting 2022-23 differ: +0.14, range -0.35 to +0.62"
+    - "without 2022-23 after-hike days the range reaches -0.53, just past a halving"
   confidence: "70%"
-  numbers: ["+0.47", "-0.03", "171", "2022-23"]
+  numbers: ["+0.47", "90%", "-0.10 to +1.03", "-0.50", "2022-23", "+0.14", "-0.35 to +0.62", "-0.53"]
   source_file: domestic/quantitative/2026-12-data-lost-its-grip/RESULT.md
-  run_date: 2026-12-14
+  run_date: 2026-12-25
   valid_until: null
   owner: fx-115
   links_to: [fw-2026-12-data-lost-its-grip-h2-asymmetry]
@@ -462,14 +463,15 @@ Status: interim | Run: 2026-12-14 | Source: domestic/quantitative/2026-12-data-l
   topic: rates
   hypothesis: "After the Fed commits to a hawkish path, dovish data surprises stop pulling the two-year yield down."
   verdict: killed
-  finding: "No: dovish surprises moved the two-year yield 1.53 bp per bp of expected move after commitment, versus 1.10 normally."
+  finding: "Still killed, but narrower: soft data still pulls the two-year yield down after a hike. Whether the pull weakens is not settled."
   key_stats:
-    - "dovish sensitivity after commitment: 1.53"
-    - "dovish sensitivity normally: 1.10"
+    - "response to soft data after a hike: 1.53, 90% range 0.89 to 2.17"
+    - "without 2022-23: 1.09, range 0.51 to 1.67"
+    - "chance of finding a halving of the pull: 25%"
   confidence: "70%"
-  numbers: ["1.53", "1.10"]
+  numbers: ["1.53", "90%", "0.89 to 2.17", "2022-23", "1.09", "0.51 to 1.67", "25%"]
   source_file: domestic/quantitative/2026-12-data-lost-its-grip/RESULT.md
-  run_date: 2026-12-14
+  run_date: 2026-12-25
   valid_until: null
   owner: fx-115
   links_to: [fw-2026-12-data-lost-its-grip-h1-dampening]
@@ -480,15 +482,15 @@ Status: interim | Run: 2026-12-14 | Source: domestic/quantitative/2026-12-data-l
   region: US
   topic: fed-policy
   hypothesis: "After the Fed commits, Fed speeches move the two-year yield more relative to data releases than in normal times."
-  verdict: killed
-  finding: "No: speech days moved the two-year yield 0.78 times as much as release days after commitment, against 0.91 normally."
+  verdict: inconclusive
+  finding: "Was killed, now inconclusive: the normal group mixed 2008 speech days with no 2008 release days. From 2016 the gap is -0.05, range -0.20 to +0.10."
   key_stats:
-    - "speech-to-release ratio after commitment: 0.78"
-    - "speech-to-release ratio normally: 0.91"
-  confidence: "65%"
-  numbers: ["0.78", "0.91"]
+    - "speech-to-release ratio from 2016: 0.73 after a hike, 0.77 normally"
+    - "as first published: gap -0.13, range -0.33 to +0.07"
+  confidence: null
+  numbers: ["2008", "2016", "-0.05", "-0.20 to +0.10", "0.73", "0.77", "-0.13", "-0.33 to +0.07"]
   source_file: domestic/quantitative/2026-12-data-lost-its-grip/RESULT.md
-  run_date: 2026-12-14
+  run_date: 2026-12-25
   valid_until: null
   owner: fx-115
   links_to: []

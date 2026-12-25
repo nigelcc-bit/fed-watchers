@@ -1,14 +1,20 @@
+Version: v2, 2026-12-25
+
 # Result: Has data lost its grip on Fed pricing?
 
 Run 2026-12-14. Pre-registration: [PREREGISTRATION.md](PREREGISTRATION.md), committed and pushed at **2026-12-14 05:11:55 UTC** (commit 1ed0326), before any outcome was computed. Charts: [CHARTS.md](CHARTS.md). Every test: [outputs/ledger.csv](outputs/ledger.csv). Code: `run/build.py`, `run/analysis.py`, `run/charts.py`.
+
+**What v2 changes** (v1 is frozen at [versions/v1/RESULT.md](versions/v1/RESULT.md); reasons in [REVISIONS.md](REVISIONS.md) and [the last section](#recheck-of-the-killed-results-added-25-dec-2026-post-hoc)):
+- **H3 speakers: KILLED -> INCONCLUSIVE.** Its data mixed 2008 speech days with no 2008 release days.
+- **H1a and H2 stay KILLED, with narrower claims.** H1a rules out the response halving, not a smaller drop. H2 rules out soft data having no effect, not a weaker effect.
 
 ## Conclusion
 
 **No. After the Fed commits to a hawkish path, the 2-year yield reacts at least as much to data surprises as in normal times, and dovish data still buys relief.**
 
-- **H1a dampening is KILLED.** Sensitivity in post-commitment windows rises rather than falls: d = **+0.47** (HAC se 0.34) against a claim of d < 0. The t-fit agrees on the sign (+0.24).
-- **H2 asymmetry is KILLED.** Dovish surprises move the 2y slightly *more* in POST (1.53bp per bp of expected move vs 1.10 in normal times). The difference-in-differences is **+0.05** (se 0.57), and the t-fit flips its sign.
-- **H3 speakers vs data is KILLED.** Speech days carry *less* weight relative to release days in POST (ratio 0.78 vs 0.91).
+- **H1a dampening is KILLED.** Sensitivity in post-commitment windows rises rather than falls: d = **+0.47** (HAC se 0.34) against a claim of d < 0. The t-fit agrees on the sign (+0.24). (v2: this rules out the response halving, not a smaller drop.)
+- **H2 asymmetry is KILLED.** Dovish surprises move the 2y slightly *more* in POST (1.53bp per bp of expected move vs 1.10 in normal times). The difference-in-differences is **+0.05** (se 0.57), and the t-fit flips its sign. (v2: soft data still pulls the 2y down; whether it pulls less than before is not settled.)
+- **H3 speakers vs data is INCONCLUSIVE (v2; v1 said KILLED).** v1 reported less weight on speech days in POST (ratio 0.78 vs 0.91, gap **-0.13**), but that comparison included 2008 speech days and no 2008 release days. From 2016 on the gap is **-0.05**, with a 90% range of -0.20 to +0.10.
 - **Payrolls (H1c) is the only test with the right sign,** d = **-0.52**, and it is far from significant (one-sided p 0.35). WEAK.
 - **None of the 5 tests survives BH** (every BH-adjusted p is 0.91).
 - **Where we are now (H4):** the rolling sensitivity is **0.92**, the **50th percentile** of its post-2015 history. Data has its normal grip today.
@@ -65,7 +71,7 @@ Non-POST, non-ZLB primary release days (n = 316, R-squared 0.12). bp of 2y per 1
 ## H1 Dampening
 
 ```
-VERDICT: KILLED | confidence 70%
+VERDICT: KILLED, narrowed in v2 to "does not halve" | confidence 70%
 Claim: After a hike or hawkish FOMC day, the 2y responds less to data surprises (d < 0 in d2y = a + g E + d E x POST).
 Method: OLS-HAC (lag 4) and Student-t EM fit; one-sided; leave-one-cycle-out.
 Data: 487 non-ZLB primary release days 2016-2026, 171 in POST | Trials counted: 3 in BH family (H1a, H1b, H1c)
@@ -85,7 +91,7 @@ Data: 487 non-ZLB primary release days 2016-2026, 171 in POST | Trials counted: 
 ## H2 Asymmetry
 
 ```
-VERDICT: KILLED | confidence 70%
+VERDICT: KILLED, narrowed in v2 to "soft data does not stop working" | confidence 70%
 Claim: Dovish surprises are discounted more after commitment: (gamma+ minus gamma-) in POST exceeds normal times.
 Method: d2y on E+, E-, E+ x POST, E- x POST; one-sided Wald on dp - dm; OLS-HAC and t-fit; beta-binomial count.
 Data: 487 days, 171 in POST | Trials counted: 1 in BH family
@@ -105,11 +111,13 @@ Data: 487 days, 171 in POST | Trials counted: 1 in BH family
 ## H3 Speakers vs data
 
 ```
-VERDICT: KILLED | confidence 65%
+VERDICT: INCONCLUSIVE (v2, 25 Dec 2026; v1 said KILLED, confidence 65%)
 Claim: In POST, Board speech days (no primary release) move the 2y more relative to release days than in normal times.
 Method: ratio of mean |d2y|, speech-only days / primary release days, POST minus normal; month block bootstrap, 5,000 draws.
-Data: federalreserve.gov speeches and testimony (Chair, Vice Chairs, Governors), 1,548 events; non-ZLB days 2016-2026 | Trials counted: 1 in BH family
+Data: federalreserve.gov speeches and testimony (Chair, Vice Chairs, Governors), 1,548 events; non-ZLB days Mar 2008 to Dec 2026 as run in v1 (v1 said 2016-2026, which was wrong) | Trials counted: 1 in BH family
 ```
+
+**As published in v1** (includes 64 speech days from 2008 and no release day before 2016):
 
 | | Speech-only days: mean abs d2y | Primary release days: mean abs d2y | Ratio |
 |---|---|---|---|
@@ -117,6 +125,18 @@ Data: federalreserve.gov speeches and testimony (Chair, Vice Chairs, Governors),
 | POST | 4.75bp (180 days) | 6.07bp (171 days) | **0.78** |
 
 - **Difference: -0.13** (90% bootstrap CI -0.33 to +0.07; one-sided p 0.86; BH p 0.91). Wrong sign: in POST, release days gain relative weight.
+
+**Corrected in v2, from 2016-01-04** (deviation D1; same method, same seed):
+
+| Days used | Normal ratio | POST ratio | Gap | 90% range | One-sided p |
+|---|---|---|---|---|---|
+| As published, from Mar 2008 | 0.91 | 0.78 | -0.13 | -0.33 to +0.07 | 0.86 |
+| **From 2016-01-04** | **0.77** | **0.73** | **-0.05** | **-0.20 to +0.10** | **0.71** |
+| 2022 and 2023 only | 0.56 | 0.72 | +0.16 | -0.09 to +0.31 | 0.11 |
+| From 2016 without 2022 and 2023 | 0.80 | 0.86 | +0.05 | -0.19 to +0.33 | 0.37 |
+
+- **Why the published number was off:** 2-year moves on the 2008 speech days averaged **8.2bp**, about twice normal, so they inflated the speech side of the ratio with nothing on the release side.
+- **The sign is not stable:** it is negative when the periods are pooled and positive in each one. Neither is significant.
 - **Data was reachable** from federalreserve.gov's JSON feeds, so H3 counts as a trial. Reserve Bank presidents are not in these feeds.
 
 ## H4 Where we are now (descriptive)
@@ -133,9 +153,9 @@ Data: federalreserve.gov speeches and testimony (Chair, Vice Chairs, Governors),
 | H1b | 0.88 | 0.91 |
 | H1c | 0.35 | 0.91 |
 | H2 | 0.47 | 0.91 |
-| H3 | 0.86 | 0.91 |
+| H3 (v2, from 2016) | 0.71 (v1: 0.86) | 0.91 |
 
-**None survives.** The ledger also logs the t-fits, the leave-one-cycle-out runs and the robustness runs (not in the family).
+**None survives, before or after the H3 correction.** Every BH p is still 0.91. The ledger also logs the t-fits, the leave-one-cycle-out runs and the robustness runs (not in the family).
 
 ## Live test (predictions committed before 08:30 ET on 15 Dec 2026)
 
@@ -182,7 +202,7 @@ Because d came out positive, the "POST" prediction here is *larger* than the nor
   - On 16 Dec the 2y rose **4bp** on an in-line to slightly firm retail report.
   - Neither day says anything about sensitivity.
 - **Contamination check:** no other primary release (core CPI, payrolls, unemployment, ISM manufacturing) printed on 15 or 16 Dec.
-- **This is exactly the weak test the pre-registration warned about.** The scores are recorded; H1a, H1b, H2 and H3 stay KILLED and H1c stays WEAK.
+- **This is exactly the weak test the pre-registration warned about.** The scores are recorded; H1a, H1b, H2 and H3 stay KILLED and H1c stays WEAK. (v2: H3 is now INCONCLUSIVE, for a reason unrelated to this test.)
 
 ## Skills and routes
 
@@ -191,3 +211,34 @@ All four skills were run through the Skill tool:
 - `tail-audit`: every H1 and H2 regression, through the hike-and-equities helpers. OLS p-values use the pre-registered lag 4; the helper's own lag rule is not used for inference;
 - `small-sample-truth`: the H2 count;
 - `chart-pack`: the four exhibits.
+
+## Recheck of the killed results (added 25 Dec 2026; post-hoc)
+
+**A killed result should say what it rules out.** The numbers below come from `run/check_kill_basis.py` (output `outputs/posthoc_kill_basis.json`), which reads the study's own files. The smallest effects that matter were chosen after the results were known.
+
+**H1a, "the 2y responds less to data after a hike": rules out halving, not a smaller drop.**
+
+| Version of the test | Change in response | 90% range | Half of the normal response | Halving ruled out? |
+|---|---|---|---|---|
+| As pre-registered | +0.47 | -0.10 to +1.03 | -0.50 | Yes |
+| Letting 2022-23 have its own normal response | +0.14 | -0.35 to +0.62 | -0.43 | Yes |
+| Dropping the 2022-23 after-hike days | -0.03 | -0.53 to +0.48 | -0.50 | **Just missed** |
+
+- The test would have found a true halving only **42%** of the time. The range does the work here, not the test's power.
+
+**H2, "soft data stops pulling the 2y down": rules out "stops", not "weakens".**
+- After a hike, the 2y moves **1.53**bp per bp of expected move on soft data, with a 90% range of **0.89 to 2.17**. Without 2022-23 it is **1.09** (**0.51 to 1.67**). Both ranges exclude zero.
+- The pre-registered test compares soft with firm data. It would have found a halving of the pull **25%** of the time, so it cannot say whether the pull weakens.
+
+**H3, "speeches matter more relative to data": not settled.**
+- **The fault:** the pre-registered window starts in March 2008, and no usable release day exists before 2016 because the surprise measure needs 24 earlier releases and 2010 to 2015 is at the zero bound. The panel therefore held **64** speech days from 2008 (**46** in the normal group, **18** in the after-hike group) and **0** release days.
+- **Chance of finding it:** a gain of 0.10 in the ratio, about an eighth, would have been found **30%** of the time.
+- **H1a, H1b, H1c, H2 and H4 do not use any day before 2016-01-04.** One H1 robustness row does, by design: "ZLB days included" uses 438 zero-bound release days, 321 of them before 2016. The trailing-36 surprise measure also uses earlier releases to set its scale.
+
+Kill basis: fw-2026-12-data-lost-its-grip-h1-dampening | smallest effect that matters -0.50 (the response halves) | 90% range -0.10 to +1.03 | chance of finding it 42%
+
+Kill basis: fw-2026-12-data-lost-its-grip-h2-asymmetry | smallest effect that matters 0 response to soft data ("stops") | 90% range 0.89 to 2.17 | chance of finding it n/a, the range excludes it
+
+Kill basis: fw-2026-12-data-lost-its-grip-h3-speakers | smallest effect that matters +0.10 | 90% range -0.20 to +0.10 | chance of finding it 30%
+
+The H3 line does not support a kill, which is why that verdict is inconclusive. Its range stops at +0.10, right at the mark, so it does not clearly rule out the effect either.
