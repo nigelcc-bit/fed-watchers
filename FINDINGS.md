@@ -178,14 +178,14 @@ Status: interim | Run: 2026-12-25 | Source: domestic/quantitative/2026-12-hike-a
   region: US
   topic: fed-policy
   hypothesis: "On Fed decision days, stocks react to the surprise in the expected rate path, and the rate hike itself adds nothing."
-  verdict: weak
-  finding: "Partly: the hike itself adds nothing, and rate-path surprises hurt stocks modestly, about 0.16% to 0.34% per 10bp. Only the fat-tailed fit is significant, and only just."
+  verdict: inconclusive
+  finding: "Was weak, now inconclusive: stocks fell about 0.16% to 0.34% per 10bp surprise, but no fit is clearly significant once neighbouring Fed meetings can be related."
   key_stats:
     - "about 0.16% lower stocks per 10bp of surprise"
-    - "hike effect about 0.05%, not significant"
-    - "slope p: 0.46 in the plain fit, 0.040 in the fat-tailed fit"
-  confidence: "55%"
-  numbers: ["-0.16%", "-0.34%", "+10bp", "-0.05%", "0.46", "0.040"]
+    - "slope p: 0.46 in the plain fit, 0.039 in the fat-tailed fit"
+    - "fat-tailed p with neighbouring meetings linked: 0.051, 0.083 or 0.116"
+  confidence: null
+  numbers: ["-0.16%", "-0.34%", "+10bp", "0.46", "0.039", "0.051", "0.083", "0.116"]
   source_file: domestic/quantitative/2026-12-hike-and-equities/RESULT.md
   run_date: 2026-12-25
   valid_until: null
@@ -261,9 +261,9 @@ Status: interim | Run: 2026-12-25 | Source: domestic/quantitative/2026-12-hike-a
   key_stats:
     - "unemployment rate: 6.8bp per typical surprise"
     - "payrolls: 5.0 basis points per typical surprise, down from 14.9"
-    - "4 Dec jobs day: two-year yield fell 7bp against +1.2bp predicted by the joint fit"
+    - "both fits rule out a rise of 3bp: 90% ranges end at -0.9 and -2.4"
   confidence: null
-  numbers: ["-6.8bp", "+5.0", "+14.9", "-7bp", "+1.2bp", "4"]
+  numbers: ["-6.8bp", "+5.0", "+14.9", "+3bp", "90%", "-0.9", "-2.4"]
   source_file: domestic/quantitative/2026-12-hike-and-equities/RESULT.md
   run_date: 2026-12-25
   valid_until: 2027-01-08
@@ -402,14 +402,14 @@ Status: interim | Run: 2026-12-25 | Source: domestic/quantitative/2026-12-hiking
   region: US
   topic: equities
   hypothesis: "Hawkish rate surprises hurt stocks more on Fed days when inflation is supply-driven."
-  verdict: killed
-  finding: "Still killed, but a close call: the main test rules out stocks being hurt twice as much when inflation is supply-driven. The fat-tailed fit no longer does."
+  verdict: inconclusive
+  finding: "Was killed, now inconclusive: the plain fit rules out stocks being hurt twice as much when inflation is supply-driven, but the fat-tailed fit does not."
   key_stats:
     - "interaction +0.041, 90% range -0.084 to +0.165, against -0.113 for a doubling"
     - "fat-tailed fit: 90% range -0.127 to +0.124"
-    - "a smaller difference is not ruled out"
-  confidence: "60%"
-  numbers: ["+0.041", "90%", "-0.084 to +0.165", "-0.113", "-0.127 to +0.124"]
+    - "neither fit finds an effect: estimates +0.041 and -0.010"
+  confidence: null
+  numbers: ["+0.041", "-0.010", "90%", "-0.084 to +0.165", "-0.113", "-0.127 to +0.124"]
   source_file: domestic/quantitative/2026-12-hiking-into-supply/RESULT.md
   run_date: 2026-12-25
   valid_until: null
@@ -550,12 +550,13 @@ Status: complete | Run: 2026-12-25 | Source: domestic/quantitative/2026-12-dot-h
   region: US
   topic: fed-policy
   hypothesis: "Private forecasters show the same 2026 rate compression as Fed participants, pointing to common information."
-  verdict: killed
-  finding: "No: private forecasters' rate dispersion relative to inflation dispersion is 1.56 this year, above their 1.24 historical median."
+  verdict: inconclusive
+  finding: "Was killed, now inconclusive: private forecasters look no tighter than usual this year, but three of five ways to measure spread cannot rule out the Fed's squeeze."
   key_stats:
-    - "SPF ratio 1.56 versus median 1.24"
-  confidence: "60%"
-  numbers: ["1.56", "1.24"]
+    - "SPF ratio 1.56 versus median 1.24; the same squeeze as the Fed's would be 0.93"
+    - "90% range 1.11 to 2.24 with the standard deviation, 0.81 to 4.17 with the interquartile range"
+  confidence: null
+  numbers: ["1.56", "1.24", "0.93", "90%", "1.11 to 2.24", "0.81 to 4.17"]
   source_file: domestic/quantitative/2026-12-dot-herding/RESULT.md
   run_date: 2026-12-25
   valid_until: null

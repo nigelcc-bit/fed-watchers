@@ -1,0 +1,375 @@
+{
+ "p_values": {
+  "hike-and-equities: H5 2y surprise slope": {
+   "n": 262,
+   "p": {
+    "block_1": {
+     "usual_start": 0.03855,
+     "average": 0.03855
+    },
+    "block_2": {
+     "usual_start": 0.04295,
+     "average": 0.05095
+    },
+    "block_4": {
+     "usual_start": 0.06435,
+     "average": 0.0830375
+    },
+    "block_8": {
+     "usual_start": 0.07805,
+     "average": 0.11633125
+    }
+   },
+   "neighbours_slope_at_zero": {
+    "correlation": 0.12689384703976758,
+    "p": 0.15660783039151957
+   },
+   "neighbours_slope_as_fitted": {
+    "correlation": 0.08048363378502917,
+    "p": 0.3064653232661633
+   }
+  },
+  "hike-and-equities: H6 gap": {
+   "n": 190,
+   "p": {
+    "block_1": {
+     "usual_start": 0.02235,
+     "average": 0.02235
+    },
+    "block_2": {
+     "usual_start": 0.0435,
+     "average": 0.042975
+    },
+    "block_4": {
+     "usual_start": 0.03915,
+     "average": 0.045787499999999995
+    },
+    "block_8": {
+     "usual_start": 0.05345,
+     "average": 0.052712499999999995
+    }
+   },
+   "neighbours_slope_at_zero": {
+    "correlation": 0.24518707272873308,
+    "p": 0.006850342517125857
+   },
+   "neighbours_slope_as_fitted": {
+    "correlation": 0.20826377792269232,
+    "p": 0.0136006800340017
+   }
+  },
+  "hike-and-equities: H6 gap without 2008-09": {
+   "n": 174,
+   "p": {
+    "block_1": {
+     "usual_start": 0.0076,
+     "average": 0.0076
+    },
+    "block_2": {
+     "usual_start": 0.016,
+     "average": 0.012199999999999999
+    },
+    "block_4": {
+     "usual_start": 0.01135,
+     "average": 0.015762500000000002
+    },
+    "block_8": {
+     "usual_start": 0.03685,
+     "average": 0.036887500000000004
+    }
+   },
+   "neighbours_slope_at_zero": {
+    "correlation": 0.15465260503524228,
+    "p": 0.10270513525676284
+   },
+   "neighbours_slope_as_fitted": {
+    "correlation": 0.12868518566426146,
+    "p": 0.09655482774138707
+   }
+  },
+  "hike-and-equities: H8 HY spread": {
+   "n": 238,
+   "p": {
+    "block_1": {
+     "usual_start": 0.0611,
+     "average": 0.0611
+    },
+    "block_2": {
+     "usual_start": 0.0731,
+     "average": 0.0652
+    },
+    "block_4": {
+     "usual_start": 0.09475,
+     "average": 0.072425
+    },
+    "block_8": {
+     "usual_start": 0.09365,
+     "average": 0.0606875
+    }
+   },
+   "neighbours_slope_at_zero": {
+    "correlation": 0.03937275692573454,
+    "p": 0.6426321316065803
+   },
+   "neighbours_slope_as_fitted": {
+    "correlation": -0.01316342222742807,
+    "p": 0.8683934196709836
+   }
+  },
+  "hiking-into-supply: H3-a d2y x share": {
+   "n": 262,
+   "p": {
+    "block_1": {
+     "usual_start": 0.91535,
+     "average": 0.91535
+    },
+    "block_2": {
+     "usual_start": 0.91655,
+     "average": 0.916825
+    },
+    "block_4": {
+     "usual_start": 0.9085,
+     "average": 0.9153
+    },
+    "block_8": {
+     "usual_start": 0.8924,
+     "average": 0.8957062499999999
+    }
+   },
+   "neighbours_slope_at_zero": {
+    "correlation": 0.045835012872523305,
+    "p": 0.6445822291114556
+   },
+   "neighbours_slope_as_fitted": {
+    "correlation": 0.047187416270857305,
+    "p": 0.6413320666033302
+   }
+  },
+  "hiking-into-supply: H3-a d2y": {
+   "n": 262,
+   "p": {
+    "block_1": {
+     "usual_start": 0.00285,
+     "average": 0.00285
+    },
+    "block_2": {
+     "usual_start": 0.0045,
+     "average": 0.0048000000000000004
+    },
+    "block_4": {
+     "usual_start": 0.00925,
+     "average": 0.01155
+    },
+    "block_8": {
+     "usual_start": 0.00905,
+     "average": 0.01433125
+    }
+   },
+   "neighbours_slope_at_zero": {
+    "correlation": 0.11129974691850052,
+    "p": 0.14380719035951797
+   },
+   "neighbours_slope_as_fitted": {
+    "correlation": 0.08813138528672591,
+    "p": 0.20281014050702534
+   }
+  },
+  "first-print-payrolls: P5 payrolls, release day": {
+   "n": 207,
+   "p": {
+    "block_1": {
+     "usual_start": 0.00815,
+     "average": 0.00815
+    },
+    "block_2": {
+     "usual_start": 0.0142,
+     "average": 0.014275
+    },
+    "block_4": {
+     "usual_start": 0.0296,
+     "average": 0.029324999999999997
+    },
+    "block_8": {
+     "usual_start": 0.06725,
+     "average": 0.0571125
+    }
+   },
+   "neighbours_slope_at_zero": {
+    "correlation": 0.19990013882336924,
+    "p": 0.03415170758537927
+   },
+   "neighbours_slope_as_fitted": {
+    "correlation": 0.07081977047980195,
+    "p": 0.37481874093704687
+   }
+  },
+  "first-print-payrolls: P5 unemployment, release day": {
+   "n": 207,
+   "p": {
+    "block_1": {
+     "usual_start": 0.0437,
+     "average": 0.0437
+    },
+    "block_2": {
+     "usual_start": 0.05975,
+     "average": 0.06155
+    },
+    "block_4": {
+     "usual_start": 0.09265,
+     "average": 0.0878625
+    },
+    "block_8": {
+     "usual_start": 0.15515,
+     "average": 0.1267
+    }
+   },
+   "neighbours_slope_at_zero": {
+    "correlation": 0.1466374836970069,
+    "p": 0.09740487024351217
+   },
+   "neighbours_slope_as_fitted": {
+    "correlation": 0.06841874383611309,
+    "p": 0.4449722486124306
+   }
+  }
+ },
+ "false_alarms_at_5pct": [
+  {
+   "design": "hike-and-equities: H5 2y surprise slope",
+   "neighbour_correlation": -0.00044835980392714524,
+   "block_1": 0.0474,
+   "block_2": 0.0476,
+   "block_4": 0.0476,
+   "block_8": 0.047
+  },
+  {
+   "design": "hike-and-equities: H5 2y surprise slope",
+   "neighbour_correlation": 0.08948658444806594,
+   "block_1": 0.079,
+   "block_2": 0.067,
+   "block_4": 0.0574,
+   "block_8": 0.0534
+  },
+  {
+   "design": "hike-and-equities: H5 2y surprise slope",
+   "neighbour_correlation": 0.19156858548185,
+   "block_1": 0.1606,
+   "block_2": 0.1226,
+   "block_4": 0.0894,
+   "block_8": 0.0718
+  },
+  {
+   "design": "hike-and-equities: H6 gap",
+   "neighbour_correlation": 0.003272391124105709,
+   "block_1": 0.053,
+   "block_2": 0.0518,
+   "block_4": 0.0516,
+   "block_8": 0.051
+  },
+  {
+   "design": "hike-and-equities: H6 gap",
+   "neighbour_correlation": 0.10794996357233018,
+   "block_1": 0.0842,
+   "block_2": 0.0664,
+   "block_4": 0.0584,
+   "block_8": 0.0532
+  },
+  {
+   "design": "hike-and-equities: H6 gap",
+   "neighbour_correlation": 0.22285846675002458,
+   "block_1": 0.1736,
+   "block_2": 0.127,
+   "block_4": 0.0912,
+   "block_8": 0.0692
+  },
+  {
+   "design": "hike-and-equities: H8 HY spread",
+   "neighbour_correlation": -0.0028146019642741127,
+   "block_1": 0.0516,
+   "block_2": 0.0504,
+   "block_4": 0.0518,
+   "block_8": 0.0536
+  },
+  {
+   "design": "hike-and-equities: H8 HY spread",
+   "neighbour_correlation": 0.10405199870702675,
+   "block_1": 0.086,
+   "block_2": 0.072,
+   "block_4": 0.0648,
+   "block_8": 0.0578
+  },
+  {
+   "design": "hike-and-equities: H8 HY spread",
+   "neighbour_correlation": 0.22446041693648291,
+   "block_1": 0.1834,
+   "block_2": 0.1416,
+   "block_4": 0.101,
+   "block_8": 0.0702
+  }
+ ],
+ "H5_p_against_smallest_effect_-0.02": {
+  "block_1": {
+   "usual_start": 0.3153,
+   "average": 0.3153
+  },
+  "block_2": {
+   "usual_start": 0.32595,
+   "average": 0.343625
+  },
+  "block_4": {
+   "usual_start": 0.35985,
+   "average": 0.39117500000000005
+  },
+  "block_8": {
+   "usual_start": 0.36495,
+   "average": 0.430175
+  }
+ },
+ "supply_H3": {
+  "smallest_effect": -0.11316204841278311,
+  "all_days": {
+   "n": 262,
+   "ols": 0.040543937051772144,
+   "ols_range90": [
+    -0.08379248980486884,
+    0.16488036390841312
+   ],
+   "fat_tail": -0.009659620940749573,
+   "fat_tail_range90": [
+    -0.12728792750345325,
+    0.12355797926279434
+   ]
+  },
+  "without_2008_09": {
+   "n": 246,
+   "ols": 0.006032345451842435,
+   "ols_range90": [
+    -0.11083926743320045,
+    0.12290395833688532
+   ],
+   "fat_tail": -0.012704376179446567,
+   "fat_tail_range90": [
+    -0.14769286522600067,
+    0.09652973008848865
+   ]
+  },
+  "fat_tail_p_against_smallest_effect": {
+   "block_1": {
+    "usual_start": 0.16445,
+    "average": 0.16445
+   },
+   "block_2": {
+    "usual_start": 0.2037,
+    "average": 0.184425
+   },
+   "block_4": {
+    "usual_start": 0.1601,
+    "average": 0.1928875
+   },
+   "block_8": {
+    "usual_start": 0.14585,
+    "average": 0.1726
+   }
+  }
+ }
+}

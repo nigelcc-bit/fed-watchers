@@ -1,16 +1,20 @@
-Version: v3, 2026-12-25
+Version: v4, 2026-12-25
 
 # Result: Hiking into supply?
 
 Run 2026-12-12. Pre-registration: [PREREGISTRATION.md](PREREGISTRATION.md) (committed before any outcome was computed). Charts: [CHARTS.md](CHARTS.md). Every test: [outputs/ledger.csv](outputs/ledger.csv). Code: `run/analysis.py`, `run/charts.py`.
 
-**What v3 changes** (v2 is frozen at [versions/v2/RESULT.md](versions/v2/RESULT.md); reasons in [REVISIONS.md](REVISIONS.md)):
-- **H3 stays KILLED, with confidence cut from 70% to 60%.** The fat-tail p-values and ranges are fixed. The pre-registered test still rules out a doubling, narrowly. The fat-tail fit no longer does.
+**What v4 changes** (v3 is frozen at [versions/v3/RESULT.md](versions/v3/RESULT.md); reasons in [REVISIONS.md](REVISIONS.md)):
+- **H3: KILLED -> INCONCLUSIVE.** The plain fit rules out stocks being hurt twice as much. The fat-tail fit does not. No number changed.
+- **H4 stays KILLED.** Both fits rule out +0.05 on the NFCI.
+
+**What v3 changed** (v2 is frozen at [versions/v2/RESULT.md](versions/v2/RESULT.md); reasons in [REVISIONS.md](REVISIONS.md)):
+- **H3 stayed KILLED in v3, with confidence cut from 70% to 60%.** The fat-tail p-values and ranges are fixed. The pre-registered test still rules out a doubling, narrowly. The fat-tail fit no longer does.
 - **H4 is unchanged.** Its fat-tail p-values are updated and its kill holds.
 
 **What v2 changed** (v1 is frozen at [versions/v1/RESULT.md](versions/v1/RESULT.md); reasons in [REVISIONS.md](REVISIONS.md)):
 - **H1: supported -> prior-only.** Every number stands. The reading rule could only give one answer with core inflation this high, and the "double its on-target average" comparison was not like for like. See [the H1 recheck](#h1-recheck-what-the-reading-rule-can-say-added-25-dec-2026-post-hoc).
-- **H3 and H4 stay KILLED, with narrower claims.** H3 rules out stocks being hurt twice as much, not a smaller difference. H4 rests on the NFCI and on 7 hiking cycles; its credit-spread half is not settled. See [the kill recheck](#what-the-h3-and-h4-kills-rule-out-added-25-dec-2026-post-hoc).
+- **H3 and H4 stayed KILLED in v2, with narrower claims.** H3 ruled out stocks being hurt twice as much, not a smaller difference. H4 rests on the NFCI and on 7 hiking cycles; its credit-spread half is not settled. See [the kill recheck](#what-the-h3-and-h4-kills-rule-out-added-25-dec-2026-post-hoc).
 
 ## Conclusion
 
@@ -18,7 +22,7 @@ Run 2026-12-12. Pre-registration: [PREREGISTRATION.md](PREREGISTRATION.md) (comm
 
 - **Today's mix is demand-heavy.** Demand-driven core is **1.27pp** of **3.26%** core PCE (Oct 2026), about double its **0.62pp** average in months when core was on target. (v2: total core is also 1.64 times its own average, so part of that is just high inflation. Demand is **52%** of the overshoot.) The supply share is **33%**, the **13th percentile** since 1969. Reading **(b) persistent demand**.
 - **The "supply-shock mirage" argument is right on its own numbers:** demand alone, at 1.27pp, is above what is consistent with 2% inflation.
-- **Shapiro's stress channel did not show up here at a size that would matter on the NFCI** (v2 wording; a smaller effect on stocks, and any effect on credit spreads, are not ruled out). After 52 hikes since 1994, NFCI tightened *less* in supply regimes (**-0.029** at 8 weeks, p 0.13), and FOMC-day equity reactions do not depend on the supply share (interaction **+0.041**, 90% CI **-0.084 to +0.165**). Nothing survives the false-discovery check (9 tests, BH q = 0.10).
+- **Shapiro's stress channel did not show up here at a size that would matter on the NFCI** (v2 wording; a smaller effect on stocks, and any effect on credit spreads, are not ruled out; v4: nor is a doubling of the effect on stocks, once fat tails are allowed for). After 52 hikes since 1994, NFCI tightened *less* in supply regimes (**-0.029** at 8 weeks, p 0.13), and FOMC-day equity reactions show no clear link to the supply share (interaction **+0.041**, 90% CI **-0.084 to +0.165**). Nothing survives the false-discovery check (9 tests, BH q = 0.10).
 - **Strongest rival: (d) measurement.** The ambiguous bucket is **0.91pp** (83rd percentile). If it were all supply, supply plus ambiguous would be **61%** of core, which is above the 49% supply-only median used here (not a like-for-like comparison). Revisions also rewrite the split. So "not a supply shock" depends on the SF Fed classification.
 - **(e) AI-category demand is untested.** The SF Fed file has no category detail; BEA NIPA tables 2.4.4U and 2.4.3U would be needed.
 
@@ -77,7 +81,7 @@ Data: SF Fed core PCE; robustness on median CPI and trimmed-mean PCE | Trials co
 ## H3 Shapiro on markets
 
 ```
-VERDICT: KILLED, narrowed in v2 to "not twice as much" | confidence 60% (v3; v1 and v2 said 70%)
+VERDICT: INCONCLUSIVE (v4, 25 Dec 2026; v1 to v3 said KILLED, confidence 70% then 60%)
 Claim: Hawkish 2y surprises hurt stocks more on FOMC days when inflation is supply-driven (d2y x supply share < 0).
 Method: r_SPX on d2y, lagged supply share, d2y x share; OLS-HAC (NW lag 4) and Student-t EM fit (tail-audit).
 Data: 262 scheduled FOMC days 1994-02-04 to 2026-10-28 | Trials counted: 2 in BH family, 1 logged
@@ -211,7 +215,7 @@ Data: Atlanta Fed Wage Growth Tracker 1997 to Nov 2026 (Oct 2026 blank) | Trials
 
 ## What the H3 and H4 kills rule out (added 25 Dec 2026; post-hoc)
 
-**Both stay KILLED, but each rules out less than v1 said.** The numbers come from `run/check_h3_h4_kill_basis.py` (output `outputs/posthoc_h3_h4_kill_basis.json`), which reads the study's own files. The v3 fat-tail numbers come from `../2026-12-hike-and-equities/run/check_tfit_fixed.py` and `check_h5_h8_kill_basis.py` (output `outputs/posthoc_h3_fat_tail.json`). The smallest effects that matter were chosen after the results were known.
+**H4 stays KILLED. H3 moves to INCONCLUSIVE in v4.** Each rules out less than v1 said. The numbers come from `run/check_h3_h4_kill_basis.py` (output `outputs/posthoc_h3_h4_kill_basis.json`), which reads the study's own files. The v3 fat-tail numbers come from `../2026-12-hike-and-equities/run/check_tfit_fixed.py` and `check_h5_h8_kill_basis.py` (output `outputs/posthoc_h3_fat_tail.json`). The smallest effects that matter were chosen after the results were known.
 
 **H3, stocks hurt more in supply-driven periods.** "Twice as much" means an interaction of **-0.113**: the average reaction doubles between a typical demand month and a typical supply month.
 
@@ -223,8 +227,9 @@ Data: Atlanta Fed Wage Growth Tracker 1997 to Nov 2026 (Oct 2026 blank) | Trials
 | **Fat-tail fit, random-sign test (v3)** | -0.010 | **-0.127 to +0.124** | -0.113 | **No** (p 0.16) | 29% (simulated; the OLS test scores 34% on the same basis) |
 | Two groups of days, per +10bp | -0.015% | -0.49% to +0.46% | -0.27% | **No** | 23% |
 
-- **Why it is still KILLED (v3):** the repo's kill standard is about the pre-registered test, and that is the OLS one. Its range excludes a doubling. When its p-value is calibrated with random signs, the p against a doubling is **0.059**, so a 90% range still excludes it, but only just.
-- **The case against:** the `tail-audit` rule wants both fits to rule the effect out. By that rule H3 would be INCONCLUSIVE. This is the closest call in the study, which is why the confidence is cut to 60%. For Cora to review.
+- **Why it is INCONCLUSIVE (v4):** the two fits disagree on the one thing a kill needs. The plain fit rules out a doubling (lower end **-0.084** against **-0.113**). The fat-tail fit does not (**-0.127**), and the data are clearly fat-tailed (nu 2.9). v3 kept the kill because the pre-registered fit is the plain one.
+- **Without 2008-09** (246 days) the plain fit barely rules it out: -0.111 to +0.123. The fat-tail fit gives -0.148 to +0.097. Source: `../2026-12-hike-and-equities/run/check_sign_blocks.py`, output `outputs/posthoc_sign_blocks.json` in that study.
+- **What this does not say:** there is still no evidence that supply-driven inflation makes stocks react more. The best estimates are +0.041 and -0.010.
 - **Not ruled out:** a reaction half as large again in supply periods (an interaction of -0.057).
 
 **H4, stress rises more after hikes in supply-driven periods.** The mark is +0.05 on the NFCI and +15bp on high-yield spreads.
@@ -237,7 +242,9 @@ Data: Atlanta Fed Wage Growth Tracker 1997 to Nov 2026 (Oct 2026 blank) | Trials
 - **Why group by cycle:** hikes in the same cycle share the same economy, so 52 hikes are closer to 7 pieces of evidence than to 52.
 - **Chance of finding the NFCI effect:** **83%** counting each hike, but only about 45% grouped by cycle. The kill rests on the range, which excludes +0.05 either way. The fat-tail range agrees (v3: -0.068 to +0.007).
 
-Kill basis: fw-2026-12-hiking-into-supply-h3-markets | smallest effect that matters -0.113 (stocks hurt twice as much) | 90% range -0.084 to +0.165 | chance of finding it 44%
+Kill basis: fw-2026-12-hiking-into-supply-h3-markets | smallest effect that matters -0.113 (stocks hurt twice as much) | 90% range -0.084 to +0.165 (plain fit), -0.127 to +0.124 (fat-tail fit) | chance of finding it 44%
+
+The line above does not support a kill, which is why the verdict is inconclusive.
 
 Kill basis: fw-2026-12-hiking-into-supply-h4-stress-after-hikes | smallest effect that matters +0.05 on the NFCI at 8 weeks | 90% range -0.060 to +0.002 | chance of finding it 83%
 
