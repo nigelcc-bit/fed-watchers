@@ -9,7 +9,7 @@ import numpy as np
 import pandas as pd
 from scipy import stats
 
-from common import OUT, tail_audit, tail_label
+from common import OUT, t_sign_test, tail_audit, tail_label
 
 P = pd.read_csv(OUT / "fomc_event_panel.csv", parse_dates=["date"]).set_index("date")
 
@@ -22,8 +22,7 @@ def fit(D):
     se = float(np.sqrt(R @ np.asarray(f.cov_params()) @ R))
     p = float(2 * (1 - stats.norm.cdf(abs(diff / se))))
     diff_t = float(R @ t["b"])
-    se_t = float(np.sqrt(R @ t["cov"] @ R))
-    p_t = float(2 * (1 - stats.t.cdf(abs(diff_t / se_t), len(D) - 3)))
+    p_t = t_sign_test(D.r_spx.values, D[names].values, R)["p"]
     return dict(n=len(D), b_real=ta["dreal"]["b_ols"], p_real=ta["dreal"]["p_ols"], b_be=ta["dbe"]["b_ols"], p_be=ta["dbe"]["p_ols"],
                 b_real_t=ta["dreal"]["b_t"], b_be_t=ta["dbe"]["b_t"], diff=diff, se=se, p=p, diff_t=diff_t, p_t=p_t,
                 tail_label=tail_label(diff, p, diff_t, p_t), nu=diag["nu"], lowest_weight_dates=diag["lowest_weight_dates"][:5])

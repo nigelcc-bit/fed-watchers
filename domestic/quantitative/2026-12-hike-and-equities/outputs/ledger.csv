@@ -40,3 +40,17 @@ H6_random_ordinary_sets,H6,"share of 5,000 year-matched ordinary-day sets with a
 tfit_size_t3_normal_X,t_fit,"share of no-effect samples rejected at a nominal 0.05, t(3) errors, normal regressors",600,0.12,,posthoc-2026-12-25,2026-12-25T04:51:47Z
 dec9_read_c_rate_2023_on,dec9 (c),share of days on which the read (c) rule fires,756,0.04497354497354497,,posthoc-2026-12-25,2026-12-25T04:51:47Z
 dec9_read_c_rate_2003_on,dec9 (c),share of days on which the read (c) rule fires,5978,0.08464369354299096,,posthoc-2026-12-25,2026-12-25T04:51:47Z
+H5_2y_surprise_slope_sign,H5,"H5 2y surprise slope: t-fit slope, random-sign test (replaces the t-fit p)",262,0.0395,,posthoc-2026-12-25-tfit,2026-12-25T07:31:25Z
+H5_hike_dummy_sign,H5,"H5 hike dummy: t-fit slope, random-sign test (replaces the t-fit p)",262,0.4089,,posthoc-2026-12-25-tfit,2026-12-25T07:31:25Z
+H5_hike_x_surprise_sign,H5,"H5 hike x surprise: t-fit slope, random-sign test (replaces the t-fit p)",262,0.07365,,posthoc-2026-12-25-tfit,2026-12-25T07:31:25Z
+H6_real_slope_sign,H6,"H6 real slope: t-fit slope, random-sign test (replaces the t-fit p)",190,0.0718,,posthoc-2026-12-25-tfit,2026-12-25T07:31:25Z
+H6_breakeven_slope_sign,H6,"H6 breakeven slope: t-fit slope, random-sign test (replaces the t-fit p)",190,0.2052,,posthoc-2026-12-25-tfit,2026-12-25T07:31:25Z
+H6_gap_sign,H6,"H6 gap: t-fit slope, random-sign test (replaces the t-fit p)",190,0.02295,,posthoc-2026-12-25-tfit,2026-12-25T07:31:25Z
+H6_gap_without_2008_09_sign,H6,"H6 gap without 2008-09: t-fit slope, random-sign test (replaces the t-fit p)",174,0.00685,,posthoc-2026-12-25-tfit,2026-12-25T07:31:25Z
+H8_HY_spread_sign,H8,"H8 HY spread: t-fit slope, random-sign test (replaces the t-fit p)",238,0.0644,,posthoc-2026-12-25-tfit,2026-12-25T07:31:25Z
+H8_CCC_minus_BB_sign,H8,"H8 CCC minus BB: t-fit slope, random-sign test (replaces the t-fit p)",237,0.80125,,posthoc-2026-12-25-tfit,2026-12-25T07:31:25Z
+H8_credit_equity_beta_sign,H8,"H8 credit-equity beta: t-fit slope, random-sign test (replaces the t-fit p)",238,0.14115,,posthoc-2026-12-25-tfit,2026-12-25T07:31:25Z
+H5_chance_ols,H5,"chance of finding the smallest effect that matters (-0.02 per bp), OLS-HAC",262,0.264,,posthoc-2026-12-25-tfit,2026-12-25T07:31:25Z
+H5_chance_fat_tail_fit,H5,"chance of finding the smallest effect that matters (-0.02 per bp), random-sign test",262,0.26515,,posthoc-2026-12-25-tfit,2026-12-25T07:31:25Z
+H8_chance_ols,H8,"chance of finding the smallest effect that matters (1.5 per bp), OLS-HAC",238,0.4077,,posthoc-2026-12-25-tfit,2026-12-25T07:31:25Z
+H8_chance_fat_tail_fit,H8,"chance of finding the smallest effect that matters (1.5 per bp), random-sign test",238,0.8864000000000001,,posthoc-2026-12-25-tfit,2026-12-25T07:31:25Z

@@ -5,7 +5,7 @@ import numpy as np, pandas as pd
 from scipy import stats
 ROOT = Path(__file__).resolve().parents[4]; ST = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "domestic/quantitative/2026-12-hike-and-equities/run"))
-from common import tail_audit, bh_adjust, t_fit  # noqa: E402
+from common import tail_audit, bh_adjust, t_sign_test  # noqa: E402
 import statsmodels.api as sm
 O = ST / "outputs"; TS = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
 PRIMARY = ["Core_CPI_MoM", "Nonfarm_Payrolls", "Unemployment_Rate", "Core_Retail_Sales_MoM", "Core_PPI_MoM", "ISM_Manufacturing_PMI"]
@@ -41,7 +41,7 @@ def h1(df, x, ycol="d2y", audit=True):
     else:
         f = ols(d[ycol].values, X); out = {"g": dict(b_ols=f.params[1], p_ols=f.pvalues[1]), "d": dict(b_ols=f.params[2], p_ols=f.pvalues[2], se_ols=f.bse[2])}; diag = {}
     o = out["d"]; o["p1_ols"] = one_sided(o["b_ols"], o["p_ols"], -1)
-    if "b_t" in o: o["p1_t"] = one_sided(o["b_t"], o["p_t"], -1)
+    if "b_t" in o: o["p1_t"] = t_sign_test(d[ycol].values, X, [0, 0, 1])["p_lower"]
     return dict(n=len(d), n_post=int(d.post.sum()), g=out["g"], d=o, diag=diag, a=float(f.params[0]), f=f)
 
 def h2(df, ycol="d2y", audit=True):
@@ -56,8 +56,8 @@ def h2(df, ycol="d2y", audit=True):
         for k, nm in enumerate(["gp", "gm", "dp", "dm"]):
             out[nm].update(b_ols=float(f.params[k + 1]), se_ols=float(f.bse[k + 1]), p_ols=float(f.pvalues[k + 1]))
         diag["nw_lag"] = 4
-        et = float(c @ t["b"]); st_ = float(np.sqrt(c @ t["cov"] @ c)); p2t = float(2 * (1 - stats.t.cdf(abs(et / st_), len(y) - 5)))
-        res.update(diff_t=et, se_t=st_, p1_t=one_sided(et, p2t, +1), diag=diag, coefs=out,
+        et = float(c @ t["b"]); st_ = float(np.sqrt(c @ t["cov"] @ c))
+        res.update(diff_t=et, se_t=st_, p1_t=t_sign_test(y, X, c)["p_upper"], diag=diag, coefs=out,
                    in_post=dict(gamma_plus=res["gp"] + res["dp"], gamma_minus=res["gm"] + res["dm"]))
     return res
 

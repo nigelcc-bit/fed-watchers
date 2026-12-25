@@ -26,7 +26,7 @@ def one(seed):
     res = []
     for kind in ("wild", "shuffle"):
         ys = fr + rng.choice([-1.0, 1.0], n) * er if kind == "wild" else rng.permutation(y)
-        t = C.t_fit(ys, X, iters=300); dt_ = float(R @ t["b"]); st_ = float(np.sqrt(R @ t["cov"] @ R)); pt = float(2 * stats.t.sf(abs(dt_ / st_), n - 3))
+        t = C.t_fit(ys, X, iters=300, cov="em"); dt_ = float(R @ t["b"]); st_ = float(np.sqrt(R @ t["cov"] @ R)); pt = float(2 * stats.t.sf(abs(dt_ / st_), n - 3))
         f = sm.OLS(ys, Xc).fit(cov_type="HAC", cov_kwds={"maxlags": C.nw_lag(n)}); d = float(R @ f.params); se = float(np.sqrt(R @ f.cov_params() @ R))
         ph = float(2 * stats.norm.sf(abs(d / se)))
         res.append((pt, ph, d, dt_))

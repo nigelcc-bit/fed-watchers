@@ -18,7 +18,7 @@ def one(a):
     seed, kind = a; rng = np.random.default_rng(seed)
     e = rng.standard_t(3, n) if kind == "iid_t3" else (rng.standard_t(5, n) if kind == "iid_t5" else rng.standard_normal(n))
     Xs = X if not kind.endswith("_normalX") else rng.standard_normal((n, 2))
-    t = C.t_fit(e, Xs, iters=300); d = float(R @ t["b"]); s = float(np.sqrt(R @ t["cov"] @ R)); p = float(2 * stats.t.sf(abs(d / s), n - 3))
+    t = C.t_fit(e, Xs, iters=300, cov="em"); d = float(R @ t["b"]); s = float(np.sqrt(R @ t["cov"] @ R)); p = float(2 * stats.t.sf(abs(d / s), n - 3))
     pc = float(2 * stats.t.sf(abs(t["b"][1] / t["se"][1]), n - 3))
     return p, pc
 if __name__ == "__main__":

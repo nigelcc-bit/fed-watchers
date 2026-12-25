@@ -29,3 +29,8 @@ H4_hikes1983_nfci4,H4,"secondary 1983+ hikes, supply dummy, nfci4",94,0.41153345
 H4_hikes1983_nfci8,H4,"secondary 1983+ hikes, supply dummy, nfci8",94,0.6499830290459451,,robust,2026-12-12T02:35:38Z
 H1_rule_at_2p75,H1,months with core PCE y/y >= 2.75% in which the reading rule returns (b),339,descriptive,,posthoc-2026-12-25,2026-12-25T04:52:25Z
 H1_overshoot_share,H1,"share of the 1.27pp Oct 2026 overshoot: demand 0.52, ambiguous 0.39, supply 0.10",123,descriptive,,posthoc-2026-12-25,2026-12-25T04:52:25Z
+H3_a_d2y_sign,H3-a,"H3-a d2y: t-fit slope, random-sign test (replaces the t-fit p)",262,0.00345,,posthoc-2026-12-25-tfit,2026-12-25T07:31:25Z
+H3_a_d2y_x_share_sign,H3-a,"H3-a d2y x share: t-fit slope, random-sign test (replaces the t-fit p)",262,0.91865,,posthoc-2026-12-25-tfit,2026-12-25T07:31:25Z
+H3_b_dreal_sign,H3-b,"H3-b dreal: t-fit slope, random-sign test (replaces the t-fit p)",190,0.0602,,posthoc-2026-12-25-tfit,2026-12-25T07:31:25Z
+H4_hikes_nfci4_sign,H4,"H4 hikes nfci4: t-fit slope, random-sign test (replaces the t-fit p)",52,0.10275,,posthoc-2026-12-25-tfit,2026-12-25T07:31:25Z
+H4_hikes_nfci8_sign,H4,"H4 hikes nfci8: t-fit slope, random-sign test (replaces the t-fit p)",52,0.17485,,posthoc-2026-12-25-tfit,2026-12-25T07:31:25Z
