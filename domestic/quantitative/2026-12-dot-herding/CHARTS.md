@@ -2,7 +2,7 @@
 
 As of 2026-12-21.
 
-> **Data integrity:** All series measured, none starred. Macro dispersion uses 0.2-point histogram bucket midpoints; 2026 is aggregate-only and its T2 ratio is a projection. Pack verdict: KILLED for herding as pre-registered (charts 1-3, 5). Chart 4 is **withdrawn as evidence** in v4: its test cannot identify a pull toward the median. The earlier version is in [versions/v3/](versions/v3/CHARTS.md).
+> **Data integrity:** All series measured, none starred. Macro dispersion uses 0.2-point histogram bucket midpoints; 2026 is aggregate-only and its T2 ratio is a projection. Pack verdict: INCONCLUSIVE for herding (v5; v1 to v4 said KILLED): charts 1-3 and 5 show no squeeze, but the test would have caught a 30% one only about 15% of the time. Chart 4 is **withdrawn as evidence** in v4: its test cannot identify a pull toward the median. The earlier version is in [versions/v3/](versions/v3/CHARTS.md).
 
 | # | Finding | Method |
 |---|---|---|

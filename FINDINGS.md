@@ -498,7 +498,7 @@ Status: interim | Run: 2026-12-25 | Source: domestic/quantitative/2026-12-data-l
 ```
 
 ## domestic/quantitative/2026-12-dot-herding
-Status: complete | Run: 2026-12-24 | Source: domestic/quantitative/2026-12-dot-herding/RESULT.md
+Status: complete | Run: 2026-12-25 | Source: domestic/quantitative/2026-12-dot-herding/RESULT.md
 ```yaml
 - id: fw-2026-12-dot-herding-h1-compression
   study: domestic/quantitative/2026-12-dot-herding
@@ -506,16 +506,16 @@ Status: complete | Run: 2026-12-24 | Source: domestic/quantitative/2026-12-dot-h
   region: US
   topic: fed-policy
   hypothesis: "The December 2026 cluster of Fed rate projections is tighter than participants' own economic forecasts imply, a sign of herding."
-  verdict: killed
-  finding: "Did not clear the pre-registered bar (T1b 36th percentile); H1 could never have been the rule's verdict. H0 not rejected, low power at N=14; modest herding is not ruled out."
+  verdict: inconclusive
+  finding: "Was killed, now inconclusive: the test could never have passed, and dots 30% tighter than normal had about a 15% chance of being seen. Herding is unproven, not disproved."
   key_stats:
+    - "2026 ratio at the 36th percentile of past Decembers"
+    - "a 70% squeeze would be caught 62% of the time"
     - "rate dispersion 0.29pp, 50th percentile"
-    - "dots 1.82 times as dispersed as own forecasts imply"
-    - "an H1 verdict needed a 2026 ratio below Dec 2020's 0.00"
-  confidence: "55%"
-  numbers: ["H0 not rejected; the study has low power at N=14", "T1b 36th percentile", "a 2026 ratio below Dec 2020's 0.00", "0.29pp", "50th percentile", "1.82"]
+  confidence: null
+  numbers: ["30%", "15%", "36th percentile", "2026", "70%", "62%", "0.29pp", "50th percentile"]
   source_file: domestic/quantitative/2026-12-dot-herding/RESULT.md
-  run_date: 2026-12-24
+  run_date: 2026-12-25
   valid_until: null
   owner: fx-115
   links_to: [fw-2026-12-dot-herding-revision-pull, fw-2026-12-data-lost-its-grip-h1-dampening]
@@ -534,7 +534,7 @@ Status: complete | Run: 2026-12-24 | Source: domestic/quantitative/2026-12-dot-h
   confidence: null
   numbers: ["**g = 0.24**", "g is **0.242221** with the median as the target, and also with 0, with 100", "**0.12** toward a random peer"]
   source_file: domestic/quantitative/2026-12-dot-herding/RESULT.md
-  run_date: 2026-12-24
+  run_date: 2026-12-25
   valid_until: null
   owner: fx-115
   links_to: [fw-2026-12-dot-herding-h1-compression]
@@ -552,7 +552,7 @@ Status: complete | Run: 2026-12-24 | Source: domestic/quantitative/2026-12-dot-h
   confidence: "60%"
   numbers: ["1.56", "1.24"]
   source_file: domestic/quantitative/2026-12-dot-herding/RESULT.md
-  run_date: 2026-12-24
+  run_date: 2026-12-25
   valid_until: null
   owner: fx-115
   links_to: [fw-2026-12-dot-herding-h1-compression]
