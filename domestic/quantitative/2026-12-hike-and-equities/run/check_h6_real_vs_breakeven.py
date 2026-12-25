@@ -90,7 +90,7 @@ print("B", json.dumps(out["B_false_positive"], indent=0), flush=True)
 
 # B5: the t-fit leg (the rule also needs p_t < 0.05); slower, so fewer runs
 def tfit_p(y_):
-    t = C.t_fit(y_, X, iters=300); dt_ = float(R @ t["b"]); st_ = float(np.sqrt(R @ t["cov"] @ R))
+    t = C.t_fit(y_, X, iters=300, cov="em"); dt_ = float(R @ t["b"]); st_ = float(np.sqrt(R @ t["cov"] @ R))
     return dt_, float(2 * stats.t.sf(abs(dt_ / st_), n - 3))
 t0 = time.time(); d_t, p_t = tfit_p(y); one = time.time() - t0
 MT = 400 if one < 0.25 else 150

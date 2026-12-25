@@ -1,10 +1,15 @@
-Version: v2, 2026-12-25
+Version: v3, 2026-12-25
 
 # Does the hike hurt stocks? Results
 
 Run 2026-12-01. Pre-registration: `PREREGISTRATION.md`, commit **7470295**, made before any H5-H8 outcome was computed. This is a follow-on to `domestic/quantitative/2026-11-peak-hawk-or-2018/`. Status: **interim**; the 9 Dec read-out and the 4- and 8-week checks are pending.
 
-**What v2 changes** (v1 is frozen at [versions/v1/RESULT.md](versions/v1/RESULT.md); reasons in [REVISIONS.md](REVISIONS.md)):
+**What v3 changes** (v2 is frozen at [versions/v2/RESULT.md](versions/v2/RESULT.md); reasons in [REVISIONS.md](REVISIONS.md) and [the last section](#the-fat-tail-fit-fixed-added-25-dec-2026-post-hoc)):
+- **The fat-tail p-values are fixed.** Putting the missing factor back was not enough, which corrects v2's reading. Every t-fit p below now comes from a random-sign test; the old value is shown beside it.
+- **H8: WEAK -> INCONCLUSIVE.** Its WEAK needed one significant fit, and now neither is (0.12 and 0.064).
+- **H5 stays WEAK.** Its slope is still significant in the fat-tailed fit, but at 0.040, not below 0.001.
+
+**What v2 changed** (v1 is frozen at [versions/v1/RESULT.md](versions/v1/RESULT.md); reasons in [REVISIONS.md](REVISIONS.md)):
 - **H6: HOLDS -> WEAK.** The gap between real yields and breakevens is not a Fed-day effect, and its pass does not survive a calibrated p.
 - **9 Dec reads: supported -> prior-only.** Read (c) is still a HIT. One hit on one day, from a rule with a known base rate, is not support, and the study's own deciding check is due around 5 Feb 2027.
 - No pre-registered number was recomputed or replaced. The new evidence is in the dated post-hoc sections at the end.
@@ -22,13 +27,13 @@ Method: fomc-reaction framing; OLS-HAC r_SPX = a + b d2y + c Hike + d Hike x d2y
 Data: 262 scheduled FOMC decision days 1994-02-04 to 2026-10-28 (51 hikes), FRED DGS2, Yahoo ^GSPC, run 2026-12-01 | Trials counted: 27 (ledger)
 ```
 
-| Coefficient | OLS-HAC (p) | t-fit (p) | BH p | Tail-audit |
+| Coefficient | OLS-HAC (p) | t-fit (p; v1 and v2 value) | BH p | Tail-audit |
 |---|---|---|---|---|
-| b, d2y (% S&P per bp) | **-0.0164** (0.46) | **-0.0339** (<0.001) | 0.68 | WEAK |
-| c, Hike dummy (%) | -0.054 (0.79) | -0.103 (0.37) | 0.79 | WEAK |
-| d, Hike x d2y | -0.035 (0.28) | -0.033 (0.03) | 0.56 | WEAK |
+| b, d2y (% S&P per bp) | **-0.0164** (0.46) | **-0.0339** (**0.040**; was <0.001) | 0.68 | WEAK |
+| c, Hike dummy (%) | -0.054 (0.79) | -0.103 (0.41; was 0.37) | 0.79 | WEAK |
+| d, Hike x d2y | -0.035 (0.28) | -0.033 (0.074; was 0.03) | 0.56 | WEAK; v3: no effect found in either fit |
 
-- **Conclusion:** the hike itself adds nothing measurable. The Hike dummy is about **-0.05%** and far from significant in both fits. The surprise slope is negative in both fits but significant only once fat tails are modelled (nu = **2.9**, so tails are very heavy). On the pre-registered rule that is WEAK, not HOLDS.
+- **Conclusion:** the hike itself adds nothing measurable. The Hike dummy is about **-0.05%** and far from significant in both fits. The surprise slope is negative in both fits but significant only once fat tails are modelled (nu = **2.9**, so tails are very heavy), and then only just (p **0.040** in v3). On the pre-registered rule that is WEAK, not HOLDS.
 - **Sizing number for 9 Dec:**
   - **About -0.16% of S&P per +10bp of 2y surprise** (OLS; 90% interval -0.53% to +0.20%), or **-0.34%** in the t-fit.
   - On hike days the slope is steeper: about **-0.52%** per +10bp (OLS) and **-0.67%** (t-fit). The interaction is not significant after BH, so this is descriptive.
@@ -48,9 +53,9 @@ Data: 190 scheduled FOMC days 2003-01-29 to 2026-10-28, FRED DFII10 and T10YIE, 
 
 | | OLS-HAC | t-fit |
 |---|---|---|
-| bR, real yield (% S&P per bp) | **-0.019** (p 0.20) | -0.024 (p 0.002) |
-| bB, breakeven (% S&P per bp) | **+0.064** (p 0.11) | +0.043 (p 0.03) |
-| **bR - bB** | **-0.083** (p **0.012**, BH **0.075**) | **-0.067** (p **0.0003**) |
+| bR, real yield (% S&P per bp) | **-0.019** (p 0.20) | -0.024 (p 0.072; was 0.002) |
+| bB, breakeven (% S&P per bp) | **+0.064** (p 0.11) | +0.043 (p 0.21; was 0.03) |
+| **bR - bB** | **-0.083** (p **0.012**, BH **0.075**) | **-0.067** (p **0.023**; was 0.0003) |
 
 - **Conclusion (v2):** the gap has the claimed sign, but it is not a Fed-day effect.
   - **Ordinary days show it too:** the gap is **-0.068** on 5,738 non-FOMC days, against **-0.083** on FOMC days. The extra gap on FOMC days is **-0.015** (p **0.69**).
@@ -90,24 +95,26 @@ Every event is listed in `outputs/h7_events.csv`.
 ## H8 Credit transmission
 
 ```
-VERDICT: WEAK | confidence 55%
+VERDICT: INCONCLUSIVE (v3, 25 Dec 2026; v1 and v2 said WEAK, confidence 55%)
 Claim: hawkish FOMC surprises widen HY credit spreads over the following 20 sessions
 Method: OLS-HAC dHY OAS(t, t+20] on FOMC-day d2y; CCC-BB secondary; tail-audit
 Data: 238 scheduled FOMC days 1997-02-05 to 2026-10-28, ICE BofA OAS rebuilt (pack), run 2026-12-01 | Trials counted: 27 (ledger)
 ```
 
-| | OLS-HAC (p, BH) | t-fit (p) | Tail-audit |
+| | OLS-HAC (p, BH) | t-fit (p; v1 and v2 value) | Tail-audit |
 |---|---|---|---|
-| HY OAS, bp per bp of d2y | **+1.62** (0.12, BH 0.36) | **+0.86** (0.004) | WEAK |
-| CCC minus BB, bp per bp | +0.83 (0.57, BH 0.69) | -0.15 (0.74) | **KILLED** (sign flips) |
-| FOMC-day credit-to-equity beta, bp HY per +1% S&P | **-1.42** (0.10) | -0.85 (0.013) | WEAK |
+| HY OAS, bp per bp of d2y | **+1.62** (0.12, BH 0.36) | **+0.86** (**0.064**; was 0.004) | WEAK |
+| CCC minus BB, bp per bp | +0.83 (0.57, BH 0.69) | -0.15 (0.80; was 0.74) | **KILLED** (sign flips) |
+| FOMC-day credit-to-equity beta, bp HY per +1% S&P | **-1.42** (0.10) | -0.85 (0.14; was 0.013) | WEAK |
 
-- **Conclusion:** a +10bp hawkish surprise has gone with roughly **+9bp to +16bp** of HY widening over the next 20 sessions. It is significant only in the fat-tailed fit, and the tails are extreme (nu about 2.1; the lowest-weight days are 2008-09 crisis meetings). The quality spread (CCC minus BB) shows nothing. On the day itself, a 1% S&P fall has gone with about **1 to 1.4bp** of HY widening.
+- **Conclusion:** a +10bp hawkish surprise has gone with roughly **+9bp to +16bp** of HY widening over the next 20 sessions. It is significant in neither fit (v3: p 0.12 and 0.064), and the tails are extreme (nu about 2.1; the lowest-weight days are 2008-09 crisis meetings). The quality spread (CCC minus BB) shows nothing. On the day itself, a 1% S&P fall has gone with about **1 to 1.4bp** of HY widening, also significant in neither fit.
+- **Why not KILLED (v3):** both 90% ranges still contain the smallest effect that matters, +15bp per +10bp, and the pre-registered OLS test would have found it only about **41%** of the time. Details: [H8 in the last section](#the-fat-tail-fit-fixed-added-25-dec-2026-post-hoc).
+- **The WEAK in the tail-audit column** is the pre-registered label. It now comes only from the slope changing size between the fits.
 - **Would change if:** HY OAS widens by **15bp or more** by 16 Dec 2026 (read (c)), or over the 20 sessions to about **8 Jan 2027**, after a hawkish 9 Dec.
 - **Rival explanation:** 2008-09 drives the OLS slope. Outside crises, FOMC surprises barely move credit.
 - **Next:** read (c) on 9 Dec plus 5 sessions.
 
-**False-discovery check:** Benjamini-Hochberg at q = 0.10 across the six H5-H8 p-values. As pre-registered, H6's difference passed (BH 0.075) and every other BH p was above 0.36. **With a calibrated p for H6 (BH 0.12 to 0.15), no test in the H5 to H8 family survives** (v2, post-hoc).
+**False-discovery check:** Benjamini-Hochberg at q = 0.10 across the six H5-H8 p-values. As pre-registered, H6's difference passed (BH 0.075) and every other BH p was above 0.36. **With a calibrated p for H6 (BH 0.12 to 0.15), no test in the H5 to H8 family survives** (v2, post-hoc). v3 does not change this: the check uses the OLS p-values, not the t-fit ones.
 
 ## Data-surprise map (section 4; run 2026-12-01, before this week's releases)
 
@@ -234,7 +241,7 @@ End-2027 implied: 4.600 (4.465 on 25 Nov). Pricing has drifted hawkish since the
 **The risk is a hawkish surprise. That real yields carry it on Fed days in particular is not shown (v2).**
 - Stocks lose about **0.2% to 0.3% per +10bp** of 2y surprise (more on hike days, about 0.5% to 0.7%).
 - A real-yield move goes with worse stock returns than a breakeven move, but the same gap shows on ordinary days, so it says nothing special about the Fed. **With a calibrated p, no test in the H5 to H8 family survives the false-discovery check.**
-- **Credit amplification is weak and crisis-driven.** The earnings-offset argument cannot be tested on this history (N = 17, with 7 in one group).
+- **Credit amplification is not settled (v3).** The slope points to wider spreads, but neither fit is significant. The earnings-offset argument cannot be tested on this history (N = 17, with 7 in one group).
 
 **For 9 Dec:**
 - **Mostly priced:** a +25bp with in-line guidance is about 94% priced, and should be noise.
@@ -243,7 +250,7 @@ End-2027 implied: 4.600 (4.465 on 25 Nov). Pricing has drifted hawkish since the
 
 ## Ledger and deviations
 
-`outputs/ledger.csv`: 27 rows at the 1 Dec run (v2 adds 11 post-hoc rows). These are the H5-H8 tests and tail-audits, the superseded first H7 run, the nine release tests, the two joint fits and the beta. Killed: CCC-BB transmission (sign flip in the t-fit), "payrolls matter more now", "core CPI y/y matters more now".
+`outputs/ledger.csv`: 27 rows at the 1 Dec run (v2 adds 11 post-hoc rows, v3 adds 14). These are the H5-H8 tests and tail-audits, the superseded first H7 run, the nine release tests, the two joint fits and the beta. Killed: CCC-BB transmission (sign flip in the t-fit), "payrolls matter more now", "core CPI y/y matters more now".
 
 **Deviations from PREREGISTRATION.md**
 1. **H7 input rebuilt.** The pack's `fwd_12m_eps` is **0% filled from 2018 to 2023**. The first H7 run used it as provided, which gave momentum of exactly 0 for 12 of 17 events and a false +99% jump. That run is invalid; it is kept in the ledger as superseded (it was INCONCLUSIVE with groups 2 / 15).
@@ -453,7 +460,7 @@ The provisional 10y in the 9 Dec section (-6.7bp, CBOE ^TNX) understated the FRE
 | bR, real (% S&P per bp) | -0.019 (p 0.20) | **-0.027** (p 0.14) |
 | bB, breakeven | +0.064 (p 0.11) | **+0.049** (p 0.16) |
 | **bR - bB**, OLS-HAC | -0.083 (p 0.012) | **-0.076** (p **0.015**) |
-| bR - bB, t-fit | -0.067 (p 0.0003) | **-0.075** (p **0.0001**) |
+| bR - bB, t-fit (v3 p; was) | -0.067 (p 0.023; 0.0003) | **-0.075** (p **0.007**; 0.0001) |
 | Tail label | HOLDS | **HOLDS** |
 
 - **The real-vs-breakeven gap holds without the crisis.** It shrinks by **8%** under OLS and grows under the t-fit.
@@ -500,7 +507,7 @@ Read (e) was a MISS either way.
 **Caveats (the score stands as pre-registered):**
 - **Most of the widening came after the FOMC day.** On 9 Dec itself HY moved only +5bp. The rest came from 10 Dec (CPI day) onward, so other news is mixed into the window. The rule cannot separate Fed-driven widening from the rest.
 - **This sits uneasily with the reviewer note's "priced in" reading** of the day itself. The two can both be true: rates and stocks barely moved on 9 Dec, while credit softened over the following week.
-- **H8's "Would change if" is not triggered.** It asked for 15bp of widening "after a hawkish 9 Dec", but 9 Dec was not hawkish (d2y -5bp). The H8 verdict (WEAK) is unchanged. The 20-session window to about 8 Jan 2027 remains open.
+- **H8's "Would change if" is not triggered.** It asked for 15bp of widening "after a hawkish 9 Dec", but 9 Dec was not hawkish (d2y -5bp). The H8 verdict (WEAK) is unchanged. (v3: now INCONCLUSIVE, for a reason unrelated to this day.) The 20-session window to about 8 Jan 2027 remains open.
 
 ## 10 Dec CPI: descriptive context (added 19 Dec 2026; no pre-registered rule covers it)
 
@@ -565,7 +572,9 @@ Read (e) was a MISS either way.
 
 ## The fat-tail fit gives p-values that are too small (added 25 Dec 2026; post-hoc)
 
-**The covariance formula in `t_fit` (`run/common.py`) is wrong, and the model is also misspecified for FOMC-day returns.** No verdict changes because of this. The code is left as it is, because published labels depend on it.
+**Fixed in v3: see [the last section](#the-fat-tail-fit-fixed-added-25-dec-2026-post-hoc).** What follows is v2's account of the fault. Its "factor put back" columns are not safe p-values: they still reject far too often on FOMC-day data.
+
+**The covariance formula in `t_fit` (`run/common.py`) was wrong, and the model is also misspecified for FOMC-day returns.** v2 changed no verdict because of this and left the code as it was.
 
 - **The formula.** `t_fit` reports the covariance the EM algorithm would have if it knew the weights. For fat-tailed errors with nu degrees of freedom that is too small by a factor of (nu + 3) / (nu + 1): at nu = 3 the variance should be 1.5 times larger and the standard error 1.22 times larger.
 - **The evidence.** On clean t(3) errors with ordinary regressors, where nothing else can go wrong, the fit rejects a true "no effect" **12.0%** of the time at a nominal 5%. Putting the factor back brings that to **5.8%**.
@@ -600,7 +609,7 @@ Read (e) was a MISS either way.
 
 - **Findings to review:** `fw-2026-12-hike-and-equities-h5-surprise-not-hike` and `fw-2026-12-hike-and-equities-h8-credit`. H6 also needed a t-fit p below 0.05 for its old HOLDS. No finding in hiking-into-supply depends on a t-fit p; its H3 uses the sign of the t-fit slope, not its p.
 - **Also uses `t_fit`, not reviewed here:** 2026-12-data-lost-its-grip and 2026-12-first-print-payrolls.
-- **Test:** `tests/test_tfit_size.py` measures the false-positive rate and marks it as a known fault until the formula is changed.
+- **Test:** `tests/test_tfit_size.py` measured the false-positive rate and marked it as a known fault. v3 replaces it with tests that must pass.
 
 ## Read (c) base rate (added 25 Dec 2026; post-hoc)
 
@@ -617,3 +626,69 @@ Read (e) was a MISS either way.
 - **The longer history gives the higher rate.** The brief asked for 1997 on. The breakeven series starts in 2003, so the three-leg rule cannot go back further. The credit leg alone can: it fires on **28.2%** of 7,814 days since 1997-01-07, and on **45.9%** of days after a 10bp widening.
 - **What decides it:** `PREREGISTRATION.md` section 5 says the growth scare is supported if FactSet earnings momentum is below zero at 8 weeks, and unresolved otherwise. That needs the issue around **5 Feb 2027**.
 - **Not pre-registered.** Scripts: `run/check_dec9_read_c_base_rate.py` and `run/check_dec9_read_c_full_history.py`. Only counts are written to `outputs/`; no licensed spread value is.
+
+## The fat-tail fit, fixed (added 25 Dec 2026; post-hoc)
+
+**Putting the missing factor back was not enough.** v2 found the formula fault and showed "factor put back" p-values. Where the big misses sit on the days with big rate moves, as they do in the real data, those still raise false alarms 15% to 31% of the time in the table below, against a nominal 5%. v3 replaces them with a random-sign test, which stays between 3.3% and 7.0% on every design of 100 or more events.
+
+**Two faults**
+- **The formula** left out (nu + 3) / (nu + 1). `t_fit` now includes it. `cov="em"` keeps the old formula so old numbers can be reproduced.
+- **The assumption** was that every Fed day is equally noisy. Real misses are bigger on days with big rate moves, so no single standard error from this model is safe here.
+
+**False alarms at a nominal 5%** (10,000 simulated samples per row, `run/check_tfit_false_alarms.py`, `outputs/posthoc_tfit_false_alarms.json`):
+
+| No-effect data | Published | Factor back | Random-sign test |
+|---|---|---|---|
+| t(3) noise, ordinary regressors, n 190 | 11.6% | 5.9% | 5.5% |
+| t(3) noise on H6's days | 12.1% | 5.9% | 5.2% |
+| H6 returns shuffled | 11.2% | 5.6% | 5.1% |
+| H6 real misses, random signs | 23.5% | **15.3%** | 4.9% |
+| H5 real misses, random signs | 32.8% | **23.7%** | 5.3% |
+| H8 real misses, random signs | 28.5% | **16.4%** | 4.6% |
+| H6 days, noise grows with the rate move | 36.6% | **24.8%** | **7.0%** (worst case) |
+| H5 days, noise grows with the rate move | 41.7% | **29.9%** | 4.8% |
+| H8 days, noise grows with the rate move | 43.2% | **31.2%** | 5.3% |
+
+- **How the test works:** fit the line with the tested slope held at zero, keep the size of each day's contribution, and give it a random sign. The p-value is the share of sign patterns at least as extreme as the real one. No standard error is used.
+- **How it was chosen:** the desk set the rule before these runs: the simplest method with 7.5% or less on every design with n of 100 or more. Second derivatives (worst 21.9%), a sandwich error (10.5%) and a leverage-corrected one (9.8%) also fail.
+- **Source of the idea:** Hemerik, Goeman and Finos (2020), JRSS B 82(3), 841-864, https://doi.org/10.1111/rssb.12369. Their paper covers generalized linear models. Using it on a Student-t regression is the desk's extension, so the evidence here is the simulations.
+- **What it assumes:** a miss is about as likely up as down. With skewed noise the false-alarm rate was 3.3% to 5.4%.
+
+**Every slope in this study** (`run/check_tfit_fixed.py`, `outputs/posthoc_tfit_fixed.csv`; no published output file was changed):
+
+| Test | OLS p | t-fit p, published | Factor back | **t-fit p, v3** | v3 90% range |
+|---|---|---|---|---|---|
+| H5, 2y surprise slope | 0.46 | 0.00004 | 0.0008 | **0.040** | -0.050 to -0.009 |
+| H5, hike dummy | 0.79 | 0.37 | 0.46 | **0.41** | -0.30 to +0.11 |
+| H5, hike x surprise | 0.28 | 0.031 | 0.080 | **0.074** | -0.068 to -0.004 |
+| H6, real slope | 0.20 | 0.002 | 0.012 | **0.072** | -0.041 to -0.003 |
+| H6, breakeven slope | 0.11 | 0.035 | 0.083 | **0.21** | -0.012 to +0.103 |
+| H6, gap | 0.012 | 0.0003 | 0.0025 | **0.023** | -0.114 to -0.020 |
+| H6, gap without 2008-09 | 0.015 | 0.0001 | 0.0013 | **0.007** | -0.117 to -0.032 |
+| H8, HY spread | 0.12 | 0.0035 | 0.023 | **0.064** | +0.13 to +1.56 |
+| H8, CCC minus BB | 0.57 | 0.74 | 0.80 | **0.80** | -1.26 to +0.89 |
+| H8, credit-equity beta | 0.10 | 0.013 | 0.048 | **0.14** | -2.04 to +0.09 |
+
+- **Across the repo** 34 slopes were tested with this fit. **15** had a published t-fit p below 0.05. **6** still do.
+- The random-sign p moves by about 0.002 to 0.003 from one set of random signs to the next.
+
+**H8 is INCONCLUSIVE, not KILLED.** The study's own rule would now read KILLED, because neither fit is significant. That does not meet the repo's kill standard. The smallest effect that matters is +15bp on HY spreads per +10bp surprise, or 1.5 per bp.
+- **Ranges:** OLS -0.09 to +3.33, fat-tail +0.13 to +1.56. Both contain 1.5.
+- **Chance of finding it:** **41%** with OLS, the pre-registered test. With the fat-tail fit it is **89%**.
+- **The 89% differs from the desk's 79%.** The desk measured the noise with the slope forced to zero, which counts part of any real effect as noise. Both are in `outputs/posthoc_h5_h8_kill_basis.json` (`run/check_h5_h8_kill_basis.py`).
+- **So the two halves of the kill standard point different ways on the fat-tail fit.** It would usually have found +15bp and did not reach 5%, which leans to KILLED. Its range includes +15bp and excludes zero, which leans to WEAK. The pre-registered test settles neither. INCONCLUSIVE is the label that claims least. For Cora to review.
+- **A second method agrees:** refitting on 20,000 random-sign samples gives p 0.080. Dropping any one meeting gives 0.026 to 0.103.
+- **Honest limit:** a leverage-corrected error gives p 0.036, but that method failed the false-alarm rule.
+
+**H5 stays WEAK.** The smallest effect that matters is -0.20% on the S&P per +10bp, half the size in Bernanke and Kuttner (about 1% per 25bp; abstract at https://www.federalreserve.gov/pubs/feds/2004/200416/200416abs.html). Their surprise is in the fed funds rate and this one is in the 2-year, so the comparison is rough.
+- **Ranges per +10bp:** OLS -0.53% to +0.20%, fat-tail -0.50% to -0.09%. Both contain -0.20%.
+- **Chance of finding it:** 26% with OLS and 27% with the fat-tail fit (19% the desk's way). The study could not have killed it.
+- **A second method agrees:** p 0.037. Dropping any one meeting gives 0.018 to 0.069, and 5% of drops push it above 0.05.
+
+**Labels in the code.** `tail_label` returns HOLDS when a slope is insignificant in both fits. It is the pre-registered code, so it is unchanged. Where that happens the text says "no effect found in either fit".
+
+**One more use of the fit, not on the desk's list:** `run/surprise_map.py` calls `t_fit` for the release-by-release slopes. It reports the slopes only, which are unchanged, and no p-value.
+
+Kill basis: fw-2026-12-hike-and-equities-h8-credit | smallest effect that matters +1.5bp per bp of surprise | 90% range -0.09 to +3.33 (OLS, pre-registered) | chance of finding it 41%
+
+The line above does not support a kill, which is why the verdict is inconclusive. The smallest effects that matter were chosen after the results were known.

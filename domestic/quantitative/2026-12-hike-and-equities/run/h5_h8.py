@@ -8,7 +8,7 @@ import numpy as np
 import pandas as pd
 from scipy import stats
 
-from common import OUT, PACK, PROC, SDATA, SEED, fomc_events, fred, ols_hac, tail_audit, t_fit, yahoo
+from common import OUT, PACK, PROC, SDATA, SEED, fomc_events, fred, ols_hac, tail_audit, t_sign_test, yahoo
 
 START, END = pd.Timestamp("1994-02-04"), pd.Timestamp("2026-10-28")
 
@@ -75,7 +75,7 @@ def h6(P, L):
     p = float(2 * (1 - stats.norm.cdf(abs(diff / se))))
     diff_t = float(R @ t["b"])
     se_t = float(np.sqrt(R @ t["cov"] @ R))
-    p_t = float(2 * (1 - stats.t.cdf(abs(diff_t / se_t), len(D) - 3)))
+    p_t = t_sign_test(D.r_spx.values, D[names].values, R)["p"]
     L.add("H6_diff", "H6", "bR - bB (real minus breakeven slope), Wald HAC", len(D), p, family="H5-H8")
     L.add("H6_tail", "H6", f"tail-audit diff: OLS {diff:.4f} vs t {diff_t:.4f}", len(D),
           "KILLED" if np.sign(diff) != np.sign(diff_t) else ("WEAK" if (p < 0.05) != (p_t < 0.05) or abs(diff_t - diff) / abs(diff) > 0.25 else "HOLDS"))

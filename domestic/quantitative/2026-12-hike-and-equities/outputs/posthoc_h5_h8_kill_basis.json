@@ -1,0 +1,50 @@
+{
+ "H8": {
+  "n": 238,
+  "smallest_effect": 1.5,
+  "chance_of_finding_fat_tail_fit": {
+   "slope_zero": 0.78575,
+   "fitted": 0.8864000000000001
+  },
+  "chance_of_finding_ols": {
+   "slope_zero": 0.4113,
+   "fitted": 0.4077
+  },
+  "p_refit_20000_random_sign_samples": 0.08025,
+  "drop_one_meeting": {
+   "p_min": 0.0263,
+   "p_max": 0.1025,
+   "share_above_005": 0.9537815126050421
+  },
+  "ols_range90": [
+   -0.09484878540251152,
+   3.33008545207932
+  ],
+  "fat_tail_p_against_smallest_effect": 0.13058,
+  "ols_p_against_smallest_effect_calibrated": 0.92504
+ },
+ "H5": {
+  "n": 262,
+  "smallest_effect": -0.02,
+  "chance_of_finding_fat_tail_fit": {
+   "slope_zero": 0.18845,
+   "fitted": 0.26515
+  },
+  "chance_of_finding_ols": {
+   "slope_zero": 0.2552,
+   "fitted": 0.264
+  },
+  "p_refit_20000_random_sign_samples": 0.03675000000000001,
+  "drop_one_meeting": {
+   "p_min": 0.0177,
+   "p_max": 0.0692,
+   "share_above_005": 0.04580152671755725
+  },
+  "ols_range90": [
+   -0.05253619819329595,
+   0.019753194119073315
+  ],
+  "fat_tail_p_against_smallest_effect": 0.31769,
+  "ols_p_against_smallest_effect_calibrated": 0.89304
+ }
+}

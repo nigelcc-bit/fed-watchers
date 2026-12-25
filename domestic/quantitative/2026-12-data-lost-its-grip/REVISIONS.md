@@ -16,3 +16,7 @@ Follows the repo rule in [`docs/REVISIONS.md`](../../../docs/REVISIONS.md).
 - `outputs/results.json` and `outputs/ledger.csv` keep the v1 H3 numbers. The corrected ones are in `outputs/posthoc_kill_basis.json`.
 - `run/analysis.py` still starts its panel in March 2008, as pre-registered.
 - `CHARTS.md` has no H3 chart. Its H1a and H2 captions still say KILLED, which is still the verdict.
+
+## Challenges that did not change the result
+
+- **2026-12-25, research desk check (Claude checking Claude's work), relayed by Nigel: the fat-tail fit's p-values were too small.** Checked with the random-sign test from hike-and-equities v3. H1a, change after a hike: two-sided p 0.24 -> 0.30, 90% range -0.14 to +0.65, which still rules out a halving (-0.50). H1b: 0.39 -> 0.35. H1c: 0.61 -> 0.70. H2: 0.90 -> 0.90, 90% range -0.79 to +0.79. No verdict here rests on a t-fit p and `RESULT.md` quotes none, so there is no new version. `run/analysis.py` now uses the new test; `outputs/results.json` and `outputs/ledger.csv` keep the old values. The smallest effect that matters for H1a was chosen after the results were known.

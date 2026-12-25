@@ -1,6 +1,10 @@
+Version: v2, 2026-12-25
+
 # Result: How much is a first payroll print worth? (INTERIM)
 
 Run 2026-12-06. Pre-registration: `PREREGISTRATION.md` (commit b02ebcb, made before any outcome was computed).
+
+**What v2 changes** (v1 is frozen at [versions/v1/RESULT.md](versions/v1/RESULT.md); reasons in [REVISIONS.md](REVISIONS.md)): one line in P5. At t+3 the fat-tail p for payrolls no longer crosses 0.05. P5 stays WEAK and no verdict changes.
 
 **Status: interim.**
 
@@ -99,8 +103,10 @@ Data: FRED DGS2; Investing.com consensus (hike-and-equities pack); 207 jobs repo
 - **Why WEAK:** the payroll effect fades a little more than the unemployment effect, but by less than the pre-registered 25% and not reliably.
 - **Tail-audit:**
   - Fat tails are strong: nu about 2.1-2.3, LR 48-120 against a critical value of 2.71.
-  - Release day, payrolls: HOLDS (t-fit +0.79).
-  - t+3, payrolls: WEAK (t-fit +0.55, p crosses 0.05).
+  - Release day, payrolls: HOLDS (t-fit +0.79, p 0.007).
+  - t+3, payrolls: no effect found in either fit at 5% (t-fit +0.55, p **0.090**). v1 said WEAK because its p was 0.018, but that p-value was too small (v2).
+  - Unemployment (v2): p 0.043 on release day (was 0.0007) and 0.085 at t+3 (was 0.008).
+  - v2 p-values come from the random-sign test described in `../2026-12-hike-and-equities/RESULT.md`, last section.
   - Under the t-fit the fade ratios are about 0.70 (payrolls) vs 0.99 (unemployment), which is closer to "discounted".
 - **Caveat on the full sample:**
   - The unemployment coefficient has the wrong sign (+0.76; higher unemployment should lower yields).
@@ -208,10 +214,11 @@ Data: FRED UNRATE, CLF16OV, CE16OV, UNEMPLOY, CES0500000003, flows LNS17900000/1
 3. **P7 extra sensitivity** excluding windows into March 2020: not pre-registered, reported only.
 4. **BH** covers 5 tests, not the full P1-P7 family. It will be recomputed when P1-P4 run.
 5. **P5 sample** starts 2009-08 rather than 2008, because `surprise_z_rolling36` needs 36 prior surprises in the pack.
+6. **P5 fat-tail p-values** (v2, 25 Dec 2026, post-hoc) come from a random-sign test, not from the t-fit's standard error.
 
 ## Trial ledger
 
-`outputs/ledger.csv` (5 tests). Every test's BH-adjusted p is >= 0.39. The wage test (p-equivalent 0.94) points against the direction tested.
+`outputs/ledger.csv` (5 tests, plus 4 post-hoc rows added in v2). Every test's BH-adjusted p is >= 0.39. The wage test (p-equivalent 0.94) points against the direction tested.
 
 ## Files
 

@@ -1,0 +1,18 @@
+{
+ "n": 262,
+ "smallest_effect": -0.11316204841278311,
+ "chance_of_finding_fat_tail_fit": {
+  "slope_zero": 0.2968,
+  "fitted": 0.28925
+ },
+ "chance_of_finding_ols": {
+  "slope_zero": 0.34745,
+  "fitted": 0.3439
+ },
+ "ols_range90": [
+  -0.0837924898048687,
+  0.16488036390841293
+ ],
+ "fat_tail_p_against_smallest_effect": 0.164765,
+ "ols_p_against_smallest_effect_calibrated": 0.05946
+}

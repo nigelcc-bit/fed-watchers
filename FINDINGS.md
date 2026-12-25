@@ -179,12 +179,13 @@ Status: interim | Run: 2026-12-25 | Source: domestic/quantitative/2026-12-hike-a
   topic: fed-policy
   hypothesis: "On Fed decision days, stocks react to the surprise in the expected rate path, and the rate hike itself adds nothing."
   verdict: weak
-  finding: "Partly: the hike itself adds nothing, and rate-path surprises hurt stocks only modestly, about 0.16% to 0.34% per 10bp, a link that is fragile in fat-tailed data."
+  finding: "Partly: the hike itself adds nothing, and rate-path surprises hurt stocks modestly, about 0.16% to 0.34% per 10bp. Only the fat-tailed fit is significant, and only just."
   key_stats:
     - "about 0.16% lower stocks per 10bp of surprise"
     - "hike effect about 0.05%, not significant"
+    - "slope p: 0.46 in the plain fit, 0.040 in the fat-tailed fit"
   confidence: "55%"
-  numbers: ["-0.16%", "-0.34%", "+10bp", "-0.05%"]
+  numbers: ["-0.16%", "-0.34%", "+10bp", "-0.05%", "0.46", "0.040"]
   source_file: domestic/quantitative/2026-12-hike-and-equities/RESULT.md
   run_date: 2026-12-25
   valid_until: null
@@ -235,12 +236,14 @@ Status: interim | Run: 2026-12-25 | Source: domestic/quantitative/2026-12-hike-a
   region: US
   topic: credit
   hypothesis: "Hawkish Fed surprises widen high-yield credit spreads over the following month."
-  verdict: weak
-  finding: "Weakly: a 10bp hawkish surprise has gone with about 9bp to 16bp wider junk-bond spreads, but the link is clear only in fat-tailed fits driven by crisis years."
+  verdict: inconclusive
+  finding: "Was weak, now inconclusive: a 10bp hawkish surprise went with about 9bp to 16bp wider junk spreads, but neither fit is significant once the fat-tail p-value is fixed."
   key_stats:
-    - "junk spreads about 9bp to 16bp wider per 10bp surprise"
-  confidence: "55%"
-  numbers: ["+9bp to +16bp", "+10bp"]
+    - "p 0.12 in the plain fit, 0.064 in the fat-tailed fit (was 0.004)"
+    - "90% ranges, bp per bp: -0.09 to +3.33 and +0.13 to +1.56, against 1.5 that would matter"
+    - "chance the main test finds that: 41%"
+  confidence: null
+  numbers: ["+9bp to +16bp", "+10bp", "0.12", "0.064", "0.004", "90%", "-0.09 to +3.33", "+0.13 to +1.56", "1.5", "41%"]
   source_file: domestic/quantitative/2026-12-hike-and-equities/RESULT.md
   run_date: 2026-12-25
   valid_until: null
@@ -290,7 +293,7 @@ Status: interim | Run: 2026-12-25 | Source: domestic/quantitative/2026-12-hike-a
 ```
 
 ## domestic/quantitative/2026-12-first-print-payrolls
-Status: interim | Run: 2026-12-06 | Source: domestic/quantitative/2026-12-first-print-payrolls/RESULT.md
+Status: interim | Run: 2026-12-25 | Source: domestic/quantitative/2026-12-first-print-payrolls/RESULT.md
 ```yaml
 - id: fw-2026-12-first-print-payrolls-p5-market-fade
   study: domestic/quantitative/2026-12-first-print-payrolls
@@ -306,7 +309,7 @@ Status: interim | Run: 2026-12-06 | Source: domestic/quantitative/2026-12-first-
   confidence: "55%"
   numbers: ["0.86", "1.17", "1.41", "0.19", "2023", "3"]
   source_file: domestic/quantitative/2026-12-first-print-payrolls/RESULT.md
-  run_date: 2026-12-06
+  run_date: 2026-12-25
   valid_until: 2027-01-08
   owner: fx-115
   links_to: [fw-2026-12-first-print-payrolls-p6-breakeven]
@@ -325,7 +328,7 @@ Status: interim | Run: 2026-12-06 | Source: domestic/quantitative/2026-12-first-
   confidence: "60%"
   numbers: ["-23k", "-265k", "+196k", "90%", "0.29", "24"]
   source_file: domestic/quantitative/2026-12-first-print-payrolls/RESULT.md
-  run_date: 2026-12-06
+  run_date: 2026-12-25
   valid_until: 2027-02-06
   owner: fx-115
   links_to: [fw-2026-12-first-print-payrolls-p5-market-fade]
@@ -344,7 +347,7 @@ Status: interim | Run: 2026-12-06 | Source: domestic/quantitative/2026-12-first-
   confidence: "60%"
   numbers: ["25%", "22%", "74", "0.68", "6"]
   source_file: domestic/quantitative/2026-12-first-print-payrolls/RESULT.md
-  run_date: 2026-12-06
+  run_date: 2026-12-25
   valid_until: 2027-01-08
   owner: fx-115
   links_to: []
@@ -400,12 +403,13 @@ Status: interim | Run: 2026-12-25 | Source: domestic/quantitative/2026-12-hiking
   topic: equities
   hypothesis: "Hawkish rate surprises hurt stocks more on Fed days when inflation is supply-driven."
   verdict: killed
-  finding: "Still killed, but narrower: hawkish surprises do not hurt stocks twice as much when inflation is supply-driven. A smaller difference is not ruled out."
+  finding: "Still killed, but a close call: the main test rules out stocks being hurt twice as much when inflation is supply-driven. The fat-tailed fit no longer does."
   key_stats:
     - "interaction +0.041, 90% range -0.084 to +0.165, against -0.113 for a doubling"
-    - "splitting days into two groups cannot rule out a doubling"
-  confidence: "70%"
-  numbers: ["+0.041", "90%", "-0.084 to +0.165", "-0.113"]
+    - "fat-tailed fit: 90% range -0.127 to +0.124"
+    - "a smaller difference is not ruled out"
+  confidence: "60%"
+  numbers: ["+0.041", "90%", "-0.084 to +0.165", "-0.113", "-0.127 to +0.124"]
   source_file: domestic/quantitative/2026-12-hiking-into-supply/RESULT.md
   run_date: 2026-12-25
   valid_until: null

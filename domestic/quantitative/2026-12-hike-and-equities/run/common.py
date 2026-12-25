@@ -125,8 +125,11 @@ def ols_hac(y, X):
     return sm.OLS(y, Xc).fit(cov_type="HAC", cov_kwds={"maxlags": nw_lag(len(y))})
 
 
-def t_fit(y, X, iters=1000):
-    """Linear regression with Student-t errors by EM (tail-audit). Returns coef, cov, nu, weights, residuals, LR vs Gaussian."""
+def t_fit(y, X, iters=1000, cov="information"):
+    """Linear regression with Student-t errors by EM (tail-audit). Returns coef, cov, nu, weights, residuals, LR vs Gaussian.
+    cov="information" (default) is the textbook covariance. cov="em" is the formula used up to 25 Dec 2026; it is too small by
+    (nu + 3) / (nu + 1) and is kept only to reproduce old numbers. Neither is safe when the size of the misses changes from day
+    to day, so take p-values from t_sign_test, not from cov."""
     y = np.asarray(y, float)
     Xm = np.column_stack([np.ones(len(y)), np.asarray(X, float)])
     b = np.linalg.lstsq(Xm, y, rcond=None)[0]
@@ -150,11 +153,52 @@ def t_fit(y, X, iters=1000):
         if done:
             break
     w = (nu + 1) / (nu - 2 + e ** 2 / s2)
-    cov = s2 * np.linalg.inv(Xm.T @ (Xm * w[:, None]))
+    V = s2 * np.linalg.inv(Xm.T @ (Xm * w[:, None])) * ((nu + 3) / (nu + 1) if cov == "information" else 1.0)
     b_ols = np.linalg.lstsq(Xm, y, rcond=None)[0]
     e_ols = y - Xm @ b_ols
     ll_g = float(np.sum(stats.norm.logpdf(e_ols, scale=e_ols.std())))
-    return dict(b=b, cov=cov, se=np.sqrt(np.diag(cov)), nu=float(nu), w=w, e=e, lr=2 * (ll(nu, e, s2) - ll_g), n=len(y))
+    return dict(b=b, cov=V, se=np.sqrt(np.diag(V)), nu=float(nu), w=w, e=e, lr=2 * (ll(nu, e, s2) - ll_g), n=len(y))
+
+
+def t_sign_test(y, X, c, null=0.0, flips=19999, seed=SEED, iters=1000):
+    """p-values for c'b = null in the Student-t regression, c in the order [const, X columns]. The fit is redone with c'b held at
+    the null; each day's contribution to the score then keeps its size and gets a random sign. No standard error is used, so
+    days with big rate moves and big misses do not make the p-value too small. Assumes misses are about equally likely up or down."""
+    Xm, c = np.column_stack([np.ones(len(y)), np.asarray(X, float)]), np.asarray(c, float)
+    x = Xm @ (c / (c @ c))                               # with Z below, the coefficient on x is exactly c'b
+    Z = Xm @ np.linalg.svd(c[None])[2][1:].T
+    y0 = np.asarray(y, float) - null * x
+    if np.allclose(c[1:], 0):
+        raise ValueError("t_sign_test is for slopes, not the constant")
+    B = np.linalg.lstsq(Z, np.ones(len(x)), rcond=None)[0]   # the constant is in the span of Z; rotate it to the front for t_fit
+    Zr = Z @ np.linalg.svd(B[None])[2][1:].T
+    f = t_fit(y0, Zr, iters=iters)
+    Zc = np.column_stack([np.ones(len(x)), Zr])
+    xr = x - Zc @ np.linalg.solve(Zc.T @ (Zc * f["w"][:, None]), Zc.T @ (f["w"] * x))
+    a = f["w"] * f["e"] * xr
+    R = np.random.default_rng(seed).choice([-1.0, 1.0], (flips, len(a))) @ a
+    T, eps = a.sum(), 1e-9 * np.abs(a).sum()
+    return dict(p=float((1 + np.sum(np.abs(R) >= abs(T) - eps)) / (flips + 1)), p_lower=float((1 + np.sum(R <= T + eps)) / (flips + 1)),
+                p_upper=float((1 + np.sum(R >= T - eps)) / (flips + 1)))
+
+
+def t_sign_range(y, X, c, level=0.90, flips=4999, seed=SEED):
+    """Range of values of c'b that t_sign_test does not reject, found by bisection on each side of the estimate."""
+    t = t_fit(y, X)
+    c = np.asarray(c, float)
+    est, se = float(c @ t["b"]), float(np.sqrt(c @ t["cov"] @ c))
+
+    def edge(side):
+        inn, k = 0.0, 1.0
+        while t_sign_test(y, X, c, est + side * k * se, flips, seed)["p"] >= 1 - level:
+            inn, k = k, k * 1.5
+            if k > 60:
+                return side * np.inf
+        for _ in range(12):
+            m = (inn + k) / 2
+            inn, k = (m, k) if t_sign_test(y, X, c, est + side * m * se, flips, seed)["p"] >= 1 - level else (inn, m)
+        return est + side * k * se
+    return [float(edge(-1)), float(edge(1))]
 
 
 def hill(resid, frac):
@@ -185,7 +229,7 @@ def tail_audit(y, X, names, dates, df_resid=None):
     for i, nm in enumerate(["const"] + names):
         bo, po = float(np.asarray(f.params)[i]), float(np.asarray(f.pvalues)[i])
         bt, st_ = float(t["b"][i]), float(t["se"][i])
-        pt = float(2 * (1 - stats.t.cdf(abs(bt / st_), dfr)))
+        pt = float(2 * (1 - stats.t.cdf(abs(bt / st_), dfr))) if nm == "const" else t_sign_test(y, X, np.eye(len(names) + 1)[i])["p"]
         out[nm] = dict(b_ols=bo, se_ols=float(np.asarray(f.bse)[i]), p_ols=po, b_t=bt, se_t=st_, p_t=pt,
                        label=tail_label(bo, po, bt, pt) if nm != "const" else "")
     h5, k5 = hill(t["e"], 0.05)

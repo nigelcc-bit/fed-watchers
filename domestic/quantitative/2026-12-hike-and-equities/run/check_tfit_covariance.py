@@ -30,7 +30,7 @@ def one(a):
     elif kind.startswith("t5"): ys = rng.standard_t(5, m)
     elif "shuffled" in kind: ys = rng.permutation(y)
     else: ys = fr + rng.choice([-1.0, 1.0], n) * er
-    t = C.t_fit(ys, Xs, iters=300); d = float(R @ t["b"]); s = float(np.sqrt(R @ t["cov"] @ R)); k = np.sqrt((t["nu"] + 3) / (t["nu"] + 1))
+    t = C.t_fit(ys, Xs, iters=300, cov="em"); d = float(R @ t["b"]); s = float(np.sqrt(R @ t["cov"] @ R)); k = np.sqrt((t["nu"] + 3) / (t["nu"] + 1))
     return d, s, s * k, 2 * stats.t.sf(abs(d / s), m - 3), 2 * stats.t.sf(abs(d / (s * k)), m - 3), t["nu"]
 
 
@@ -43,7 +43,7 @@ if __name__ == "__main__":
                              true_sd_of_estimate=float(r[:, 0].std(ddof=1)), mean_reported_se=float(r[:, 1].mean()), mean_corrected_se=float(r[:, 2].mean()),
                              median_nu=float(np.median(r[:, 5])))
             print(kind, {k: round(v, 4) for k, v in out[kind].items()}, flush=True)
-    t = C.t_fit(y, X); d = float(R @ t["b"]); s = float(np.sqrt(R @ t["cov"] @ R)); k = float(np.sqrt((t["nu"] + 3) / (t["nu"] + 1)))
+    t = C.t_fit(y, X, cov="em"); d = float(R @ t["b"]); s = float(np.sqrt(R @ t["cov"] @ R)); k = float(np.sqrt((t["nu"] + 3) / (t["nu"] + 1)))
     out["H6_observed"] = dict(diff_t=d, nu=t["nu"], se_reported=s, p_reported=float(2 * stats.t.sf(abs(d / s), n - 3)), se_corrected=s * k,
                               p_corrected=float(2 * stats.t.sf(abs(d / (s * k)), n - 3)))
     print("H6_observed", out["H6_observed"]); Path(sys.argv[2]).write_text(json.dumps(out, indent=1))
