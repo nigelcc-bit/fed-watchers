@@ -1,6 +1,13 @@
+Version: v2, 2026-12-25
+
 # Does the hike hurt stocks? Results
 
 Run 2026-12-01. Pre-registration: `PREREGISTRATION.md`, commit **7470295**, made before any H5-H8 outcome was computed. This is a follow-on to `domestic/quantitative/2026-11-peak-hawk-or-2018/`. Status: **interim**; the 9 Dec read-out and the 4- and 8-week checks are pending.
+
+**What v2 changes** (v1 is frozen at [versions/v1/RESULT.md](versions/v1/RESULT.md); reasons in [REVISIONS.md](REVISIONS.md)):
+- **H6: HOLDS -> WEAK.** The gap between real yields and breakevens is not a Fed-day effect, and its pass does not survive a calibrated p.
+- **9 Dec reads: supported -> prior-only.** Read (c) is still a HIT. One hit on one day, from a rule with a known base rate, is not support, and the study's own deciding check is due around 5 Feb 2027.
+- No pre-registered number was recomputed or replaced. The new evidence is in the dated post-hoc sections at the end.
 
 **The debate, as relayed in the brief and unverified:**
 - **"It will hurt":** one camp says the risk is a "hawkish hike" with tough guidance.
@@ -33,7 +40,7 @@ Data: 262 scheduled FOMC decision days 1994-02-04 to 2026-10-28 (51 hikes), FRED
 ## H6 Channel: real yields vs breakevens
 
 ```
-VERDICT: HOLDS | confidence 65%
+VERDICT: WEAK (v2, 25 Dec 2026; v1 said HOLDS, confidence 65%)
 Claim: FOMC-day equity reactions are more negative when the 10y move is carried by real yields than by breakevens
 Method: fomc-reaction 10y split; OLS-HAC r_SPX = a + bR dDFII10 + bB dT10YIE; Wald test bR - bB; tail-audit
 Data: 190 scheduled FOMC days 2003-01-29 to 2026-10-28, FRED DFII10 and T10YIE, run 2026-12-01 | Trials counted: 27 (ledger)
@@ -45,10 +52,11 @@ Data: 190 scheduled FOMC days 2003-01-29 to 2026-10-28, FRED DFII10 and T10YIE, 
 | bB, breakeven (% S&P per bp) | **+0.064** (p 0.11) | +0.043 (p 0.03) |
 | **bR - bB** | **-0.083** (p **0.012**, BH **0.075**) | **-0.067** (p **0.0003**) |
 
-- **Conclusion:** the channel matters more than the size.
-  - **+10bp of real yield** goes with about **-0.19%** on the S&P.
-  - **+10bp of breakeven** goes with about **+0.64%**: inflation-compensation moves read as growth.
-  - The gap is significant after BH and survives the fat-tailed fit; the coefficient moves 19%, under the 25% bar.
+- **Conclusion (v2):** the gap has the claimed sign, but it is not a Fed-day effect.
+  - **Ordinary days show it too:** the gap is **-0.068** on 5,738 non-FOMC days, against **-0.083** on FOMC days. The extra gap on FOMC days is **-0.015** (p **0.69**).
+  - **The pass was narrow.** H6 needed a raw p of 0.0167 or less to clear BH. The published p is 0.0125, but the test rejects too often on data with no gap. The calibrated p is **0.019 to 0.026**, which misses.
+  - **Neither slope is significant alone** in the main fit, per +10bp: real yield **-0.19%** (90% range -0.43% to +0.06%), breakeven **+0.64%** (90% range -0.02% to +1.30%).
+  - Details: [the H6 recheck](#h6-recheck-calibrated-p-and-ordinary-days-added-25-dec-2026-post-hoc).
 - **Would change if:** on **9 Dec** a move with at least 60% of the 10y in real yields comes with S&P **up** more than 1%.
 - **Rival explanation:** breakevens rise on growth news, so the breakeven coefficient may be capturing good-news days rather than an inflation channel.
 - **Next:** read (b) on 9 Dec uses the real-yield share of d10y.
@@ -99,7 +107,7 @@ Data: 238 scheduled FOMC days 1997-02-05 to 2026-10-28, ICE BofA OAS rebuilt (pa
 - **Rival explanation:** 2008-09 drives the OLS slope. Outside crises, FOMC surprises barely move credit.
 - **Next:** read (c) on 9 Dec plus 5 sessions.
 
-**False-discovery check:** Benjamini-Hochberg at q = 0.10 across the six H5-H8 p-values. Only **H6's difference survives** (BH 0.075). Every other BH p is above 0.36.
+**False-discovery check:** Benjamini-Hochberg at q = 0.10 across the six H5-H8 p-values. As pre-registered, H6's difference passed (BH 0.075) and every other BH p was above 0.36. **With a calibrated p for H6 (BH 0.12 to 0.15), no test in the H5 to H8 family survives** (v2, post-hoc).
 
 ## Data-surprise map (section 4; run 2026-12-01, before this week's releases)
 
@@ -223,9 +231,9 @@ End-2027 implied: 4.600 (4.465 on 25 Nov). Pricing has drifted hawkish since the
 
 **The 25bp itself does not.** Since 1994 the hike dummy adds nothing, and a fully priced hike should leave stocks to other news.
 
-**The risk is a hawkish surprise carried by real yields.**
+**The risk is a hawkish surprise. That real yields carry it on Fed days in particular is not shown (v2).**
 - Stocks lose about **0.2% to 0.3% per +10bp** of 2y surprise (more on hike days, about 0.5% to 0.7%).
-- A real-yield move is clearly worse than a breakeven move (**-0.19% vs +0.64%** per 10bp of 10y). That is the only result that survives the false-discovery check.
+- A real-yield move goes with worse stock returns than a breakeven move, but the same gap shows on ordinary days, so it says nothing special about the Fed. **With a calibrated p, no test in the H5 to H8 family survives the false-discovery check.**
 - **Credit amplification is weak and crisis-driven.** The earnings-offset argument cannot be tested on this history (N = 17, with 7 in one group).
 
 **For 9 Dec:**
@@ -235,7 +243,7 @@ End-2027 implied: 4.600 (4.465 on 25 Nov). Pricing has drifted hawkish since the
 
 ## Ledger and deviations
 
-`outputs/ledger.csv`: 27 rows. These are the H5-H8 tests and tail-audits, the superseded first H7 run, the nine release tests, the two joint fits and the beta. Killed: CCC-BB transmission (sign flip in the t-fit), "payrolls matter more now", "core CPI y/y matters more now".
+`outputs/ledger.csv`: 27 rows at the 1 Dec run (v2 adds 11 post-hoc rows). These are the H5-H8 tests and tail-audits, the superseded first H7 run, the nine release tests, the two joint fits and the beta. Killed: CCC-BB transmission (sign flip in the t-fit), "payrolls matter more now", "core CPI y/y matters more now".
 
 **Deviations from PREREGISTRATION.md**
 1. **H7 input rebuilt.** The pack's `fwd_12m_eps` is **0% filled from 2018 to 2023**. The first H7 run used it as provided, which gave momentum of exactly 0 for 12 of 17 events and a false +99% jump. That run is invalid; it is kept in the ledger as superseded (it was INCONCLUSIVE with groups 2 / 15).
@@ -450,7 +458,7 @@ The provisional 10y in the 9 Dec section (-6.7bp, CBOE ^TNX) understated the FRE
 
 - **The real-vs-breakeven gap holds without the crisis.** It shrinks by **8%** under OLS and grows under the t-fit.
   - Per 10bp: real **-0.27%**, breakeven **+0.49%**.
-- **The crisis was not driving H6.** The H6 verdict (HOLDS) stands.
+- **The crisis was not driving H6.** This check did not change the verdict at the time (HOLDS); v2 changes it to WEAK for other reasons.
 - **9 Dec fits the sign:** real yields carried 78% of a 9bp fall in the 10y, and stocks did not fall.
 
 ## Cohort split on 9 Dec: company-specific (added 11 Dec 2026)
@@ -487,7 +495,7 @@ Read (e) was a MISS either way.
 | HY OAS, widest point within 5 sessions vs 8 Dec | **+31bp** (threshold +15bp) | Yes |
 | 2s10s, 9 Dec vs 8 Dec | **-4bp** (flattened) | Yes |
 
-**Updated scoreboard:** (a) MISS, (b) MISS, **(c) HIT**, (e) MISS; falsifier not triggered.
+**Updated scoreboard:** (a) MISS, (b) MISS, **(c) HIT**, (e) MISS; falsifier not triggered. (v2: the HIT stands, but it is prior-only evidence. See [the base rate](#read-c-base-rate-added-25-dec-2026-post-hoc).)
 
 **Caveats (the score stands as pre-registered):**
 - **Most of the widening came after the FOMC day.** On 9 Dec itself HY moved only +5bp. The rest came from 10 Dec (CPI day) onward, so other news is mixed into the window. The rule cannot separate Fed-driven widening from the rest.
@@ -523,3 +531,89 @@ Read (e) was a MISS either way.
 - **Consensus:** the 14 Dec Investing.com pack (gitignored), backfilled to `catch/consensus/consensus.csv` on 19 Dec.
 - **Prints:** the ALFRED first-print vintage in `data/catch/first_prints.parquet`.
 - **Surprises:** appended to `data/catch/surprises.parquet` by the collector's own `update_surprises` step. The sd comes from `catch/derived/surprise_sd.csv` (as of 2026-11-10).
+
+## H6 recheck: calibrated p and ordinary days (added 25 Dec 2026; post-hoc)
+
+**H6 moves from HOLDS to WEAK.** The research desk raised it, and every number was rerun here before the label changed. None of this was pre-registered: both checks are logged as deviations in [REVISIONS.md](REVISIONS.md) and as ledger rows in the family "posthoc-2026-12-25". Scripts: `run/check_h6_real_vs_breakeven.py` and `run/check_h6_addons.py`; outputs `outputs/posthoc_h6_*.json`.
+
+**1. The pass does not survive a calibrated p.** The published result reproduces: gap **-0.0829**, p **0.0125**, BH p 0.0749, n 190. The same test was then run on made-up data with no gap, 20,000 times for each design:
+
+| How the no-gap data were made | Rejects at a nominal 5% | Rejects at H6's own bar (p 0.0167) | Calibrated p of the published result |
+|---|---|---|---|
+| Real residuals with random signs | 8.0% | 3.3% | **0.026** |
+| Real returns, shuffled | 7.2% | 2.8% | **0.022** |
+| Fat-tailed noise, t(3) | 6.4% | 2.5% | **0.019** |
+| Normal noise | 6.6% | 2.8% | **0.022** |
+
+- **The bar:** H6 is the smallest of six p-values, so BH at q = 0.10 needs a raw p of 0.10 / 6 = **0.0167** or less. Every calibrated p is above it. BH p becomes 0.12 to 0.15.
+- **A stricter standard error agrees:** HC3 gives p 0.022. One day, 2009-03-18, carries 0.30 of the leverage (the average day carries 0.016).
+- **It is not one day's result:** dropping any single day leaves every p below 0.05 (largest 0.040).
+- **Chance of finding it:** a true gap of this size would clear the bar about **55%** of the time.
+
+**2. Ordinary days show the same gap.** The same regression on the **5,738** business days from 2003-01-02 to 2026-10-28 that were not FOMC days:
+
+| Sample | Real yield slope | Breakeven slope | Gap |
+|---|---|---|---|
+| FOMC days (n 190) | -0.019 | +0.064 | **-0.083** (p 0.012) |
+| Ordinary days (n 5,738) | +0.040 | +0.109 | **-0.068** (z -7.4) |
+| Extra gap on FOMC days | | | **-0.015** (se 0.037, p 0.69, 90% range -0.076 to +0.047) |
+
+- **Random sets of ordinary days pass as well.** Of 5,000 sets of 190 ordinary days matched by year, **30%** clear H6's own bar with the claimed sign, and **36%** show a gap at least as negative.
+- **Reading:** stocks do worse when a yield rise comes from real yields, on any day. H6 does not show that the Fed adds to it.
+
+**No replacement test was run.** The desk noticed, after looking, that the 10-year slope is lower on FOMC days than on ordinary days. That would need its own pre-registration on data not yet seen. None is written here.
+
+## The fat-tail fit gives p-values that are too small (added 25 Dec 2026; post-hoc)
+
+**The covariance formula in `t_fit` (`run/common.py`) is wrong, and the model is also misspecified for FOMC-day returns.** No verdict changes because of this. The code is left as it is, because published labels depend on it.
+
+- **The formula.** `t_fit` reports the covariance the EM algorithm would have if it knew the weights. For fat-tailed errors with nu degrees of freedom that is too small by a factor of (nu + 3) / (nu + 1): at nu = 3 the variance should be 1.5 times larger and the standard error 1.22 times larger.
+- **The evidence.** On clean t(3) errors with ordinary regressors, where nothing else can go wrong, the fit rejects a true "no effect" **12.0%** of the time at a nominal 5%. Putting the factor back brings that to **5.8%**.
+
+| No-effect data | Runs | Rejects at 5%, as reported | Rejects at 5%, factor put back |
+|---|---|---|---|
+| t(3) errors, ordinary regressors, n 190 | 600 | **12.0%** | 5.8% |
+| t(3) errors, ordinary regressors, n 1,000 | 300 | 10.3% | 5.0% |
+| t(3) errors, H6's regressors | 600 | 14.7% | 6.7% |
+| t(5) errors, H6's regressors | 400 | 9.0% | 6.2% |
+| H6's returns, shuffled | 600 | 9.5% | 5.2% |
+| H6's residuals with random signs | 600 | **22.0%** | **13.7%** |
+
+- **The misspecification.** In the last row the big misses stay on the days with big rate moves, as in the real data. The fit assumes every day has the same spread, so it still rejects 13.7% after the fix. On that design no t-fit p should be read at face value.
+- **The desk's numbers reproduce:** on H6's design the fit rejects 12.3% (shuffled) to 24.6% (random signs) of 1,000 runs. With clean errors on H6's regressors it rejects 11.7% (t(3)) and 6.0% (normal).
+- **One desk case was mislabelled.** The 5.7% "t(3) noise with normal regressors" case drew normal noise, so it did not show that the fit is sound on ordinary regressors. With real t(3) noise the figure is 12.0%. The fault is therefore general, not specific to this design.
+- **H6's own t-fit p** goes from 0.0003 to 0.0025 with the factor put back.
+
+**Results that are significant in the t-fit only, for review** (`run/list_tfit_dependence.py`, full list in `outputs/posthoc_tfit_dependence.csv`; the last column fixes the formula only):
+
+| Study | Test | OLS p | t-fit p as published | t-fit p, factor put back | Rests on it |
+|---|---|---|---|---|---|
+| hike-and-equities | H5, 2y surprise slope | 0.46 | <0.001 | <0.001 | **The H5 verdict:** WEAK, not KILLED |
+| hike-and-equities | H5, hike x surprise | 0.28 | 0.031 | **0.080** | Its WEAK label only; it would read HOLDS as "no effect in either fit" |
+| hike-and-equities | H6, real yield slope | 0.20 | 0.002 | 0.012 | Its WEAK label |
+| hike-and-equities | H6, breakeven slope | 0.11 | 0.035 | **0.083** | Its WEAK label; it stays WEAK because the slope moves more than 25% |
+| hike-and-equities | H8, HY spread | 0.12 | 0.004 | 0.023 | **The H8 verdict:** WEAK, not KILLED |
+| hike-and-equities | H8, credit-equity beta | 0.10 | 0.013 | 0.048 | Its WEAK label |
+| hiking-into-supply | H3, 2y surprise slope | 0.12 | <0.001 | <0.001 | A control, not a finding |
+| hiking-into-supply | H3-b, real yield slope | 0.29 | 0.001 | 0.008 | A control, not a finding |
+| hiking-into-supply | H4, NFCI 4 weeks after hikes | 0.13 | 0.013 | 0.036 | Its WEAK label; the H4 verdict does not use it |
+
+- **Findings to review:** `fw-2026-12-hike-and-equities-h5-surprise-not-hike` and `fw-2026-12-hike-and-equities-h8-credit`. H6 also needed a t-fit p below 0.05 for its old HOLDS. No finding in hiking-into-supply depends on a t-fit p; its H3 uses the sign of the t-fit slope, not its p.
+- **Also uses `t_fit`, not reviewed here:** 2026-12-data-lost-its-grip and 2026-12-first-print-payrolls.
+- **Test:** `tests/test_tfit_size.py` measures the false-positive rate and marks it as a known fault until the formula is changed.
+
+## Read (c) base rate (added 25 Dec 2026; post-hoc)
+
+**Read (c) stays a HIT. The finding moves from supported to prior-only.** The rule fires on ordinary days too, and the pre-registration's own test of the growth scare has not come due.
+
+- **All three legs reproduce:** breakeven -2bp, 2s10s -4bp, HY OAS +31bp by 15 Dec. HY had already widened **12bp** in the three sessions before.
+
+| How often the rule fires | 2023-11-28 to 2026-12-08 (FRED) | 2003-01-03 to 2026-12-08 (licensed ICE file) |
+|---|---|---|
+| All days | **34 of 756 (4.5%)** | **506 of 5,978 (8.5%)** |
+| After HY had widened 10bp or more in the prior three sessions | **10 of 108 (9.3%)** | **174 of 1,265 (13.8%)** |
+| Scheduled FOMC days | 1 of 24 (4.2%) | 19 of 190 (10.0%) |
+
+- **The longer history gives the higher rate.** The brief asked for 1997 on. The breakeven series starts in 2003, so the three-leg rule cannot go back further. The credit leg alone can: it fires on **28.2%** of 7,814 days since 1997-01-07, and on **45.9%** of days after a 10bp widening.
+- **What decides it:** `PREREGISTRATION.md` section 5 says the growth scare is supported if FactSet earnings momentum is below zero at 8 weeks, and unresolved otherwise. That needs the issue around **5 Feb 2027**.
+- **Not pre-registered.** Scripts: `run/check_dec9_read_c_base_rate.py` and `run/check_dec9_read_c_full_history.py`. Only counts are written to `outputs/`; no licensed spread value is.

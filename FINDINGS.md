@@ -1,5 +1,5 @@
 # Findings: fed-watchers
-Last updated: 2026-12-11
+Last updated: 2026-12-25
 
 ## domestic/quantitative/2026-11-peak-hawk-or-2018
 Status: complete | Run: 2026-12-09 | Source: domestic/quantitative/2026-11-peak-hawk-or-2018/RESULT.md
@@ -170,7 +170,7 @@ Status: complete | Run: 2026-12-09 | Source: domestic/qualitative/2026-11-25-pea
 Moved to https://github.com/nigelcc-bit/useless-data/tree/main/quick-lookups/2026-11-27-token-pricing
 
 ## domestic/quantitative/2026-12-hike-and-equities
-Status: interim | Run: 2026-12-11 | Source: domestic/quantitative/2026-12-hike-and-equities/RESULT.md
+Status: interim | Run: 2026-12-25 | Source: domestic/quantitative/2026-12-hike-and-equities/RESULT.md
 ```yaml
 - id: fw-2026-12-hike-and-equities-h5-surprise-not-hike
   study: domestic/quantitative/2026-12-hike-and-equities
@@ -186,7 +186,7 @@ Status: interim | Run: 2026-12-11 | Source: domestic/quantitative/2026-12-hike-a
   confidence: "55%"
   numbers: ["-0.16%", "-0.34%", "+10bp", "-0.05%"]
   source_file: domestic/quantitative/2026-12-hike-and-equities/RESULT.md
-  run_date: 2026-12-11
+  run_date: 2026-12-25
   valid_until: null
   owner: fx-115
   links_to: [fw-2026-12-hike-and-equities-h6-real-vs-breakeven]
@@ -197,16 +197,15 @@ Status: interim | Run: 2026-12-11 | Source: domestic/quantitative/2026-12-hike-a
   region: US
   topic: rates
   hypothesis: "Stocks fall more on Fed days when a rise in the 10-year yield comes from real yields rather than from inflation expectations."
-  verdict: supported
-  finding: "Yes: a 10bp real-yield rise has gone with about 0.19% lower stocks, while a 10bp rise in inflation expectations has gone with about 0.64% higher stocks."
+  verdict: weak
+  finding: "Was supported, now weak: the gap is not a Fed-day effect. Ordinary days show it too, and the calibrated p, 0.019 to 0.026, misses the 0.0167 bar."
   key_stats:
-    - "real yields up 10bp: stocks about 0.19% lower"
-    - "inflation expectations up 10bp: stocks about 0.64% higher"
-    - "gap holds without 2008-09: p 0.015"
-  confidence: "65%"
-  numbers: ["-0.19%", "+0.64%", "+10bp", "2008-09", "0.015"]
+    - "gap on Fed days -0.083, on 5,738 ordinary days -0.068"
+    - "extra gap on Fed days: -0.015, p 0.69"
+  confidence: null
+  numbers: ["0.019 to 0.026", "0.0167", "-0.083", "5,738", "-0.068", "-0.015", "0.69", "+10bp"]
   source_file: domestic/quantitative/2026-12-hike-and-equities/RESULT.md
-  run_date: 2026-12-11
+  run_date: 2026-12-25
   valid_until: null
   owner: fx-115
   links_to: [fw-2026-12-hike-and-equities-h5-surprise-not-hike]
@@ -225,7 +224,7 @@ Status: interim | Run: 2026-12-11 | Source: domestic/quantitative/2026-12-hike-a
   confidence: "50%"
   numbers: ["17 events 2014-03-19 to 2026-06-17", "8/10", "5/7"]
   source_file: domestic/quantitative/2026-12-hike-and-equities/RESULT.md
-  run_date: 2026-12-11
+  run_date: 2026-12-25
   valid_until: 2027-02-05
   owner: fx-115
   links_to: [fw-2026-11-peak-hawk-or-2018-h3-2018-analogy]
@@ -243,7 +242,7 @@ Status: interim | Run: 2026-12-11 | Source: domestic/quantitative/2026-12-hike-a
   confidence: "55%"
   numbers: ["+9bp to +16bp", "+10bp"]
   source_file: domestic/quantitative/2026-12-hike-and-equities/RESULT.md
-  run_date: 2026-12-11
+  run_date: 2026-12-25
   valid_until: null
   owner: fx-115
   links_to: [fw-2026-12-hike-and-equities-h5-surprise-not-hike]
@@ -263,7 +262,7 @@ Status: interim | Run: 2026-12-11 | Source: domestic/quantitative/2026-12-hike-a
   confidence: null
   numbers: ["-6.8bp", "+5.0", "+14.9", "-7bp", "+1.2bp", "4"]
   source_file: domestic/quantitative/2026-12-hike-and-equities/RESULT.md
-  run_date: 2026-12-11
+  run_date: 2026-12-25
   valid_until: 2027-01-08
   owner: fx-115
   links_to: [fw-2026-12-hike-and-equities-h5-surprise-not-hike]
@@ -274,17 +273,17 @@ Status: interim | Run: 2026-12-11 | Source: domestic/quantitative/2026-12-hike-a
   region: US
   topic: fed-policy
   hypothesis: "The 9 Dec market reaction matches one of the pre-registered reads: priced in, guidance shock, growth scare or misattribution."
-  verdict: supported
-  finding: "Growth scare hit on all three legs: credit spreads widened +31bp within five sessions, breakevens fell and the curve flattened; rates and stocks barely moved on the day."
+  verdict: prior-only
+  finding: "Was supported, now prior-only: the growth-scare read hit, but its rule fires on 4.5% to 8.5% of all days, and the deciding earnings check is due around 5 Feb 2027."
   key_stats:
-    - "HY spread +31bp within five sessions, +5bp on the day"
-    - "2y -5bp, 10y -9bp, S&P +0.01%"
-    - "breakeven -2bp, 2s10s -4bp"
-  confidence: "50%"
-  numbers: ["+31bp", "+5bp", "-5bp", "-9bp", "+0.01%", "-2bp", "-4bp", "2", "10"]
+    - "HY spread +31bp by 15 Dec, breakeven -2bp, curve -4bp"
+    - "rule fires on 34 of 756 days since late 2023, 506 of 5,978 since 2003"
+    - "after a similar earlier widening: 9.3% and 13.8% of days"
+  confidence: null
+  numbers: ["4.5%", "8.5%", "5 Feb 2027", "+31bp", "15 Dec", "-2bp", "-4bp", "34 of 756", "2023", "506 of 5,978", "2003", "9.3%", "13.8%"]
   source_file: domestic/quantitative/2026-12-hike-and-equities/RESULT.md
-  run_date: 2026-12-11
-  valid_until: null
+  run_date: 2026-12-25
+  valid_until: 2027-02-05
   owner: fx-115
   links_to: [fw-2026-11-peak-hawk-or-2018-h1-peak-hawk, fw-2026-12-hike-and-equities-h5-surprise-not-hike]
   people: []
@@ -353,7 +352,7 @@ Status: interim | Run: 2026-12-06 | Source: domestic/quantitative/2026-12-first-
 ```
 
 ## domestic/quantitative/2026-12-hiking-into-supply
-Status: interim | Run: 2026-12-12 | Source: domestic/quantitative/2026-12-hiking-into-supply/RESULT.md
+Status: interim | Run: 2026-12-25 | Source: domestic/quantitative/2026-12-hiking-into-supply/RESULT.md
 ```yaml
 - id: fw-2026-12-hiking-into-supply-h1-where-we-are
   study: domestic/quantitative/2026-12-hiking-into-supply
@@ -361,17 +360,17 @@ Status: interim | Run: 2026-12-12 | Source: domestic/quantitative/2026-12-hiking
   region: US
   topic: inflation
   hypothesis: "Demand-driven core PCE inflation is at or above the level consistent with 2% inflation, so the Fed is not hiking into a supply shock."
-  verdict: supported
-  finding: "Yes on the SF Fed split: demand-driven core is 1.27pp, about double its 0.62pp on-target average, rising 3 months in a row; supply's share is 33%."
+  verdict: prior-only
+  finding: "Was supported, now prior-only: demand is 52% of October's overshoot, ambiguous 39%, supply 10%. But the rule gives this answer in all 339 months with core at 2.75% or more."
   key_stats:
-    - "demand-driven core: 1.27pp"
-    - "on-target average: 0.62pp"
-    - "supply share: 33%, 13th percentile"
-  confidence: "70%"
-  numbers: ["1.27pp", "0.62pp", "3 months in a row", "33%", "13th percentile"]
+    - "demand-driven core: 1.27pp against a 0.62pp on-target average, up 3 months in a row"
+    - "supply share of core: 33%, 13th percentile"
+    - "November live test: demand-driven core 1.45pp, 59% of the overshoot"
+  confidence: null
+  numbers: ["52%", "39%", "10%", "339 of 339", "2.75%", "1.27pp", "0.62pp", "3 months in a row", "33%", "13th percentile", "1.45pp", "59%"]
   source_file: domestic/quantitative/2026-12-hiking-into-supply/RESULT.md
-  run_date: 2026-12-12
-  valid_until: 2026-12-31
+  run_date: 2026-12-25
+  valid_until: 2027-01-28
   owner: fx-115
   links_to: [fw-2026-12-hiking-into-supply-h4-stress-after-hikes]
   people: []
@@ -389,7 +388,7 @@ Status: interim | Run: 2026-12-12 | Source: domestic/quantitative/2026-12-hiking
   confidence: "55%"
   numbers: ["22/50", "32.6%", "33.1% to 55.6%"]
   source_file: domestic/quantitative/2026-12-hiking-into-supply/RESULT.md
-  run_date: 2026-12-12
+  run_date: 2026-12-25
   valid_until: null
   owner: fx-115
   links_to: []
@@ -408,7 +407,7 @@ Status: interim | Run: 2026-12-12 | Source: domestic/quantitative/2026-12-hiking
   confidence: "70%"
   numbers: ["+0.041", "-0.084 to +0.165", "-0.21%", "-0.30%", "+10bp"]
   source_file: domestic/quantitative/2026-12-hiking-into-supply/RESULT.md
-  run_date: 2026-12-12
+  run_date: 2026-12-25
   valid_until: null
   owner: fx-115
   links_to: [fw-2026-12-hike-and-equities-h6-real-vs-breakeven]
@@ -427,7 +426,7 @@ Status: interim | Run: 2026-12-12 | Source: domestic/quantitative/2026-12-hiking
   confidence: "70%"
   numbers: ["52 hikes", "since 1994", "-0.029", "-5.5bp", "8 weeks"]
   source_file: domestic/quantitative/2026-12-hiking-into-supply/RESULT.md
-  run_date: 2026-12-12
+  run_date: 2026-12-25
   valid_until: null
   owner: fx-115
   links_to: [fw-2026-12-hiking-into-supply-h1-where-we-are]

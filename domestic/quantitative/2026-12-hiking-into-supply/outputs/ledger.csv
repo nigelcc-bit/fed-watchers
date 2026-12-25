@@ -27,3 +27,5 @@ H4_hawk_hy20,H4,"supply-regime dummy, hy20 after hawk, OLS-HAC",37,0.43152022318
 H4_hawk_hy20_tfit,H4,"supply-regime dummy, hy20 after hawk, t-fit",37,0.2690292701239769,,tail,2026-12-12T02:35:38Z
 H4_hikes1983_nfci4,H4,"secondary 1983+ hikes, supply dummy, nfci4",94,0.411533459985689,,robust,2026-12-12T02:35:38Z
 H4_hikes1983_nfci8,H4,"secondary 1983+ hikes, supply dummy, nfci8",94,0.6499830290459451,,robust,2026-12-12T02:35:38Z
+H1_rule_at_2p75,H1,months with core PCE y/y >= 2.75% in which the reading rule returns (b),339,descriptive,,posthoc-2026-12-25,2026-12-25T04:52:25Z
+H1_overshoot_share,H1,"share of the 1.27pp Oct 2026 overshoot: demand 0.52, ambiguous 0.39, supply 0.10",123,descriptive,,posthoc-2026-12-25,2026-12-25T04:52:25Z
