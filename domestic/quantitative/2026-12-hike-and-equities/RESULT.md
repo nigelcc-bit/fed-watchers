@@ -703,7 +703,7 @@ The line above does not support a kill, which is why the verdict is inconclusive
 
 **The check:** give 2, 4 or 8 meetings in a row the same random sign, instead of one sign each. A block can start at any meeting, so the table shows the average over every start (`run/check_sign_blocks.py`, `outputs/posthoc_sign_blocks.json`).
 
-| Slope | 1 meeting (v3) | 2 | 4 | 8 |
+| Slope | 1 meeting (rerun; v3 published 0.040, 0.023, 0.007 and 0.064) | 2 | 4 | 8 |
 |---|---|---|---|---|
 | **H5, 2y surprise slope** | **0.039** | **0.051** | **0.083** | **0.116** |
 | H6, gap | 0.022 | 0.043 | 0.046 | 0.053 |
@@ -713,7 +713,7 @@ The line above does not support a kill, which is why the verdict is inconclusive
 - **The start matters.** With the usual start, H5 gives 0.043, 0.064 and 0.078. Cora's 0.065 is the 4-meeting version of this.
 - **How bad the problem can be:** with a neighbour correlation of about 0.1, the one-sign test gives false alarms **8% to 9%** of the time instead of 5%. At about 0.2 it is **16% to 18%**. Blocks of 4 bring these to about 6% and 9% to 10%, so blocks reduce the fault and do not remove it.
 - **Is it there in H5?** Not shown. The neighbour correlation is **0.13** (p 0.16), and **0.08** (p 0.31) once the fitted slope is taken out. In H6 it is clearer: 0.25 (p 0.007).
-- **Why H5 moves anyway:** its label rested on one p-value of 0.039. Every other version misses 0.05, and the pre-registered plain fit is at 0.46. It is not a kill: both 90% ranges contain the -0.02 that matters.
+- **Why H5 moves anyway:** its label rested on one p-value of 0.039. Every average over starts misses 0.05 (one single start, blocks of 2, gives 0.043), and the pre-registered plain fit is at 0.46. It is not a kill: both 90% ranges contain the -0.02 that matters.
 - **H6 stays WEAK.** Its pre-registered p is 0.012 in the plain fit, which already allows for related neighbours. Its gap was never shown to be a Fed-day effect.
 - **H8 stays INCONCLUSIVE.**
 
