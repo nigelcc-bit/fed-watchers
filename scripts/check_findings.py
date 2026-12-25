@@ -11,7 +11,10 @@ Exit 1 on any error:
   - a links_to id does not exist
   - a complete study or note has no section: any folder under domestic/ or international/
     containing a RESULT.md, or any non-template .md under */qualitative/
-Warn (exit 0) when valid_until is in the past.
+  - a finding with verdict killed and run_date 2026-12-26 or later has no kill basis in its `source_file`:
+    a line "Kill basis: <finding id> | smallest effect that matters <x> | 90% range <a> to <b> | chance of finding it <p>",
+    or "Kill basis: <finding id> | fact" when the claim was settled by a plain factual check
+Warn (exit 0) when valid_until is in the past, or when an older killed finding has no kill basis line.
 
 A section whose whole body is one line "Moved to https://github.com/<owner>/<repo>/..." marks a study that
 moved to another repo: it is accepted without a yaml block or a local path, and still counts for coverage.
@@ -46,6 +49,7 @@ STATUS_RE = re.compile(r"^Status: (\S+) \| Run: (\S+) \| Source: (\S+)\s*$")
 # A study moved to another repo: the section body is exactly one line pointing at its new home.
 MOVED_RE = re.compile(r"^Moved to https://github\.com/[\w.-]+/[\w.-]+/\S+$")
 BLOCK_RE = re.compile(r"```yaml\n(.*?)```", re.S)
+KILL_BASIS_FROM = dt.date(2026, 12, 26)  # killed findings run from this date on must state what the kill rules out (README, Studies)
 
 
 def _date(v):
@@ -75,7 +79,7 @@ def required_sections(root):
                 continue
             req.add(rel.as_posix())
     for note in root.glob("*/qualitative/**/*.md"):
-        if note.name.startswith("_") or note.name.lower() == "readme.md":
+        if note.name.startswith("_") or note.name.lower() in ("readme.md", "revisions.md") or "versions" in note.relative_to(root).parts:
             continue
         req.add(note.relative_to(root).as_posix())
     return req
@@ -230,6 +234,9 @@ def check(root, today=None):
                 for n in nums:
                     if n not in src_text:
                         errors.append(f"{fwhere}: number '{n}' not found verbatim in {sf}")
+                if f["verdict"] == "killed" and rd and isinstance(fid, str) and not re.search(rf"^Kill basis: {re.escape(fid)} \|[ \t]*\S", src_text, re.M):
+                    msg = f"{fwhere}: killed, but {sf} has no 'Kill basis: {fid} | ...' line"
+                    (errors if rd >= KILL_BASIS_FROM else warnings).append(msg)
             findings.append((fwhere, f))
 
     for fwhere, f in findings:

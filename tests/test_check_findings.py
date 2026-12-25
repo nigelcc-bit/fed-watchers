@@ -81,7 +81,7 @@ def run(root, today=TODAY):
 def test_good_file_passes(tmp_path):
     errors, warnings = run(make_repo(tmp_path))
     assert errors == []
-    assert warnings == []
+    assert all("Kill basis" in w for w in warnings)  # GOOD holds two killed findings from before the kill-basis rule
 
 
 def test_cli_exit_codes(tmp_path):
@@ -305,3 +305,63 @@ def test_moved_section_still_counts_for_coverage(tmp_path):
                                             "## domestic/quantitative/2026-11-demo-old\n", 1) + MOVED)
     errors, _ = run(root)
     assert any("no FINDINGS.md section for 'domestic/quantitative/2026-11-demo'" in e for e in errors)
+
+
+# ---------- kill basis: what a killed finding rules out ----------
+
+BASIS = "Kill basis: fw-2026-11-demo-h1 | smallest effect that matters 9bp | 90% range 38bp to 43bp | chance of finding it 85%\n"
+
+
+def killed_repo(tmp_path, run_date, extra=""):
+    """GOOD with the quant finding re-run on run_date and `extra` added to its source file; the note keeps its old date."""
+    head, note = GOOD.split("## domestic/qualitative/")
+    root = make_repo(tmp_path, head.replace("Run: 2026-11-25", f"Run: {run_date}").replace("run_date: 2026-11-25", f"run_date: {run_date}") + "## domestic/qualitative/" + note)
+    with open(root / "domestic/quantitative/2026-11-demo/RESULT.md", "a") as fh:
+        fh.write(extra)
+    return run(root)
+
+
+def basis_messages(messages):
+    return [m for m in messages if "Kill basis: fw-2026-11-demo-h1" in m]
+
+
+def test_new_killed_finding_without_basis_fails(tmp_path):
+    errors, _ = killed_repo(tmp_path, "2026-12-26")
+    assert len(basis_messages(errors)) == 1
+
+
+def test_new_killed_finding_with_basis_passes(tmp_path):
+    errors, warnings = killed_repo(tmp_path, "2026-12-26", BASIS)
+    assert errors == [] and basis_messages(warnings) == []
+
+
+def test_fact_basis_passes(tmp_path):
+    errors, warnings = killed_repo(tmp_path, "2026-12-26", "Kill basis: fw-2026-11-demo-h1 | fact\n")
+    assert errors == [] and basis_messages(warnings) == []
+
+
+def test_old_killed_finding_without_basis_warns_only(tmp_path):
+    errors, warnings = killed_repo(tmp_path, "2026-12-25")
+    assert errors == [] and len(basis_messages(warnings)) == 1
+
+
+@pytest.mark.parametrize("line", ["Kill basis: fw-2026-11-demo-h10 | fact\n", "Kill basis: fw-2026-11-demo-h1 |\n"])
+def test_basis_for_another_id_or_empty_basis_fails(tmp_path, line):
+    errors, _ = killed_repo(tmp_path, "2026-12-26", line)
+    assert len(basis_messages(errors)) == 1
+
+
+def test_not_killed_needs_no_basis(tmp_path):
+    root = make_repo(tmp_path, GOOD.replace("verdict: killed", "verdict: inconclusive"))
+    errors, warnings = run(root)
+    assert errors == [] and warnings == []
+
+
+def test_note_versions_and_revisions_need_no_section(tmp_path):
+    root = make_repo(tmp_path)
+    d = root / "domestic/qualitative/2026-11-25-demo-note"
+    (d / "versions/v1").mkdir(parents=True)
+    (d / "versions/v1/2026-11-25-demo-note.md").write_text("old\n")
+    (d / "REVISIONS.md").write_text("# Revisions\n")
+    errors, _ = run(root)
+    assert errors == []

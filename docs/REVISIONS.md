@@ -37,6 +37,8 @@ YYYY-MM-<slug>/
     v1/RESULT.md          as first issued, frozen
 ```
 
+A qualitative note that made a falsifiable call follows the same steps. Its frozen copies and its `REVISIONS.md` live in a folder named after the note, beside it: `domestic/qualitative/<note>/versions/vN/<note>.md`.
+
 ## Reports that cite a study
 
 A report in `octopus-vault` that relies on a study names the study version it used (for example "fed-watchers 2026-12-first-print-payrolls v2"). When a study moves to a new version and a call in an issued report depended on the old one, the vault report gets its own new `vN/` and a `CHANGELOG.md` line. See `octopus-vault/reports/FILING_GUIDE.md`.

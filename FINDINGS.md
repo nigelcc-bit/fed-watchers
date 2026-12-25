@@ -2,7 +2,7 @@
 Last updated: 2026-12-25
 
 ## domestic/quantitative/2026-11-peak-hawk-or-2018
-Status: complete | Run: 2026-12-09 | Source: domestic/quantitative/2026-11-peak-hawk-or-2018/RESULT.md
+Status: complete | Run: 2026-12-25 | Source: domestic/quantitative/2026-11-peak-hawk-or-2018/RESULT.md
 ```yaml
 - id: fw-2026-11-peak-hawk-or-2018-h1-peak-hawk
   study: domestic/quantitative/2026-11-peak-hawk-or-2018
@@ -18,7 +18,7 @@ Status: complete | Run: 2026-12-09 | Source: domestic/quantitative/2026-11-peak-
   confidence: "60%"
   numbers: ["4.625%", "4.125%", "2027", "9", "+2"]
   source_file: domestic/quantitative/2026-11-peak-hawk-or-2018/RESULT.md
-  run_date: 2026-12-09
+  run_date: 2026-12-25
   valid_until: 2027-01-27
   owner: fx-115
   links_to: [fw-2026-11-25-peak-hawk-debate-peak-camp]
@@ -38,7 +38,7 @@ Status: complete | Run: 2026-12-09 | Source: domestic/quantitative/2026-11-peak-
   confidence: "55%"
   numbers: ["4.125%", "3.18 / 4.20 / 7.38", "56 of 96", "58%", "90%"]
   source_file: domestic/quantitative/2026-11-peak-hawk-or-2018/RESULT.md
-  run_date: 2026-12-09
+  run_date: 2026-12-25
   valid_until: 2027-01-27
   owner: fx-115
   links_to: [fw-2026-11-25-peak-hawk-debate-not-tight-enough-camp, fw-2026-11-25-peak-hawk-debate-credit-camp]
@@ -49,16 +49,16 @@ Status: complete | Run: 2026-12-09 | Source: domestic/quantitative/2026-11-peak-
   region: US
   topic: equities
   hypothesis: "When the Fed raises rates while stocks are down 10% or more, a quick bottom and a rebound usually follow, as in December 2018."
-  verdict: killed
-  finding: "Not as a rule: a quick bottom and rebound followed only 5 of 13 such hikes, no better than usual; rebounds mostly came when the Fed reversed course."
+  verdict: inconclusive
+  finding: "Was killed, now inconclusive: 5 of 13 such hikes brought a quick bottom and rebound. That rules out about two in three, not a bit more than half."
   key_stats:
-    - "quick bottom and rebound in 5 of 13 past cases"
-    - "rebound in 4 of 5 cases when the Fed reversed"
-    - "rebound in 1 of 8 cases when it did not"
-  confidence: "60%"
-  numbers: ["13 events", "5/13", "4 of 5", "1 of 8", "0.40", "0.45", "10%", "2018"]
+    - "90% range for the true rate: 21% to 61%, against a 45% base rate"
+    - "a true rate of 60% would be found 35% of the time"
+    - "rebound in 4 of 5 cases when the Fed reversed, 1 of 8 when it did not"
+  confidence: null
+  numbers: ["5 of 13", "21% to 61%", "45%", "60%", "35%", "4 of 5", "1 of 8", "90%", "10%", "2018"]
   source_file: domestic/quantitative/2026-11-peak-hawk-or-2018/RESULT.md
-  run_date: 2026-12-09
+  run_date: 2026-12-25
   valid_until: null
   owner: fx-115
   links_to: [fw-2026-11-25-peak-hawk-debate-2018-camp]
@@ -78,7 +78,7 @@ Status: complete | Run: 2026-12-09 | Source: domestic/quantitative/2026-11-peak-
   confidence: "50%"
   numbers: ["+116bp", "+10bp", "+2.8%", "-7.2%"]
   source_file: domestic/quantitative/2026-11-peak-hawk-or-2018/RESULT.md
-  run_date: 2026-12-09
+  run_date: 2026-12-25
   valid_until: 2027-01-27
   owner: fx-115
   links_to: [fw-2026-11-25-peak-hawk-debate-credit-camp]
@@ -86,7 +86,7 @@ Status: complete | Run: 2026-12-09 | Source: domestic/quantitative/2026-11-peak-
 ```
 
 ## domestic/qualitative/2026-11-25-peak-hawk-debate.md
-Status: complete | Run: 2026-12-09 | Source: domestic/qualitative/2026-11-25-peak-hawk-debate.md
+Status: complete | Run: 2026-12-25 | Source: domestic/qualitative/2026-11-25-peak-hawk-debate.md
 ```yaml
 - id: fw-2026-11-25-peak-hawk-debate-2018-camp
   study: domestic/qualitative/2026-11-25-peak-hawk-debate.md
@@ -94,15 +94,15 @@ Status: complete | Run: 2026-12-09 | Source: domestic/qualitative/2026-11-25-pea
   region: US
   topic: equities
   hypothesis: "Hiking into falling stocks rhymes with December 2018, when a sharp low and strong rebound followed once the Fed turned."
-  verdict: killed
-  finding: "The pattern does not hold in general: rebounds after such hikes came mainly when the Fed later reversed, and nothing yet signals one."
+  verdict: inconclusive
+  finding: "Was killed, now inconclusive: this rests on the same 13 cases as the study's own test, not on separate evidence, and 5 of 13 is too few to settle it."
   key_stats:
-    - "quick bottom and rebound in 5 of 13 past cases"
-    - "rebound in 4 of 5 cases with a Fed reversal versus 1 of 8 without"
+    - "quick bottom and rebound in 5 of 13 past cases, 90% range 21% to 61%"
+    - "rebound in 4/5 cases with a Fed reversal versus 1/8 without"
   confidence: null
-  numbers: ["5/13", "45%", "4/5", "1/8"]
+  numbers: ["5 of 13", "21% to 61%", "90%", "4/5", "1/8"]
   source_file: domestic/qualitative/2026-11-25-peak-hawk-debate.md
-  run_date: 2026-12-09
+  run_date: 2026-12-25
   valid_until: null
   owner: fx-115
   links_to: [fw-2026-11-peak-hawk-or-2018-h3-2018-analogy]
@@ -121,7 +121,7 @@ Status: complete | Run: 2026-12-09 | Source: domestic/qualitative/2026-11-25-pea
   confidence: null
   numbers: ["+116bp"]
   source_file: domestic/qualitative/2026-11-25-peak-hawk-debate.md
-  run_date: 2026-12-09
+  run_date: 2026-12-25
   valid_until: 2027-01-27
   owner: fx-115
   links_to: [fw-2026-11-peak-hawk-or-2018-h4-credit-confirms, fw-2026-11-peak-hawk-or-2018-h2-behind-curve]
@@ -140,7 +140,7 @@ Status: complete | Run: 2026-12-09 | Source: domestic/qualitative/2026-11-25-pea
   confidence: null
   numbers: ["4.00-4.25%", "4.625%", "4.125%", "2027", "9"]
   source_file: domestic/qualitative/2026-11-25-peak-hawk-debate.md
-  run_date: 2026-12-09
+  run_date: 2026-12-25
   valid_until: 2027-01-27
   owner: fx-115
   links_to: [fw-2026-11-peak-hawk-or-2018-h1-peak-hawk]
@@ -159,7 +159,7 @@ Status: complete | Run: 2026-12-09 | Source: domestic/qualitative/2026-11-25-pea
   confidence: null
   numbers: ["3.18 / 4.20 / 7.38", "56 of 96", "58%", "4.125%", "90%"]
   source_file: domestic/qualitative/2026-11-25-peak-hawk-debate.md
-  run_date: 2026-12-09
+  run_date: 2026-12-25
   valid_until: 2027-01-27
   owner: fx-115
   links_to: [fw-2026-11-peak-hawk-or-2018-h2-behind-curve]
@@ -400,12 +400,12 @@ Status: interim | Run: 2026-12-25 | Source: domestic/quantitative/2026-12-hiking
   topic: equities
   hypothesis: "Hawkish rate surprises hurt stocks more on Fed days when inflation is supply-driven."
   verdict: killed
-  finding: "No: the interaction is +0.041 with an interval of -0.084 to +0.165, and it flips sign in the fat-tail fit."
+  finding: "Still killed, but narrower: hawkish surprises do not hurt stocks twice as much when inflation is supply-driven. A smaller difference is not ruled out."
   key_stats:
-    - "supply regime: -0.21% per 10bp"
-    - "demand regime: -0.30% per 10bp"
+    - "interaction +0.041, 90% range -0.084 to +0.165, against -0.113 for a doubling"
+    - "splitting days into two groups cannot rule out a doubling"
   confidence: "70%"
-  numbers: ["+0.041", "-0.084 to +0.165", "-0.21%", "-0.30%", "+10bp"]
+  numbers: ["+0.041", "90%", "-0.084 to +0.165", "-0.113"]
   source_file: domestic/quantitative/2026-12-hiking-into-supply/RESULT.md
   run_date: 2026-12-25
   valid_until: null
@@ -419,12 +419,13 @@ Status: interim | Run: 2026-12-25 | Source: domestic/quantitative/2026-12-hiking
   topic: financial-conditions
   hypothesis: "Financial stress rises more after Fed hikes when inflation is supply-driven."
   verdict: killed
-  finding: "No: after 52 hikes since 1994, financial conditions tightened less in supply regimes, -0.029 on NFCI at 8 weeks, and HY spreads 5.5bp less."
+  finding: "Still killed, but narrower: financial conditions did not tighten much more after hikes in supply-driven periods. This rests on 7 hiking cycles; credit spreads are not settled."
   key_stats:
-    - "NFCI gap at 8 weeks: -0.029"
-    - "HY spread gap: -5.5bp"
+    - "NFCI gap at 8 weeks: -0.029, 90% range -0.060 to +0.002"
+    - "grouped by hiking cycle: -0.082 to +0.024, against the +0.05 that would matter"
+    - "52 hikes since 1994 in 7 cycles"
   confidence: "70%"
-  numbers: ["52 hikes", "since 1994", "-0.029", "-5.5bp", "8 weeks"]
+  numbers: ["7 cycles", "52 hikes", "since 1994", "8 weeks", "-0.029", "90%", "-0.060 to +0.002", "-0.082 to +0.024", "+0.05"]
   source_file: domestic/quantitative/2026-12-hiking-into-supply/RESULT.md
   run_date: 2026-12-25
   valid_until: null
@@ -434,7 +435,7 @@ Status: interim | Run: 2026-12-25 | Source: domestic/quantitative/2026-12-hiking
 ```
 
 ## domestic/quantitative/2026-12-data-lost-its-grip
-Status: interim | Run: 2026-12-14 | Source: domestic/quantitative/2026-12-data-lost-its-grip/RESULT.md
+Status: interim | Run: 2026-12-25 | Source: domestic/quantitative/2026-12-data-lost-its-grip/RESULT.md
 ```yaml
 - id: fw-2026-12-data-lost-its-grip-h1-dampening
   study: domestic/quantitative/2026-12-data-lost-its-grip
@@ -443,14 +444,15 @@ Status: interim | Run: 2026-12-14 | Source: domestic/quantitative/2026-12-data-l
   topic: rates
   hypothesis: "After a Fed hike or hawkish FOMC day, the two-year yield responds less to economic data surprises."
   verdict: killed
-  finding: "No: in the six weeks after commitment the two-year yield reacts more to data, not less; the sensitivity change is +0.47, and dropping 2022-23 only brings it to -0.03."
+  finding: "Still killed, but narrower: the two-year yield's response to data does not halve after a hike. A smaller drop is not ruled out."
   key_stats:
-    - "sensitivity change after commitment: +0.47"
-    - "171 post-commitment release days"
+    - "change in response +0.47, 90% range -0.10 to +1.03, against -0.50 for a halving"
+    - "letting 2022-23 differ: +0.14, range -0.35 to +0.62"
+    - "without 2022-23 after-hike days the range reaches -0.53, just past a halving"
   confidence: "70%"
-  numbers: ["+0.47", "-0.03", "171", "2022-23"]
+  numbers: ["+0.47", "90%", "-0.10 to +1.03", "-0.50", "2022-23", "+0.14", "-0.35 to +0.62", "-0.53"]
   source_file: domestic/quantitative/2026-12-data-lost-its-grip/RESULT.md
-  run_date: 2026-12-14
+  run_date: 2026-12-25
   valid_until: null
   owner: fx-115
   links_to: [fw-2026-12-data-lost-its-grip-h2-asymmetry]
@@ -462,14 +464,15 @@ Status: interim | Run: 2026-12-14 | Source: domestic/quantitative/2026-12-data-l
   topic: rates
   hypothesis: "After the Fed commits to a hawkish path, dovish data surprises stop pulling the two-year yield down."
   verdict: killed
-  finding: "No: dovish surprises moved the two-year yield 1.53 bp per bp of expected move after commitment, versus 1.10 normally."
+  finding: "Still killed, but narrower: soft data still pulls the two-year yield down after a hike. Whether the pull weakens is not settled."
   key_stats:
-    - "dovish sensitivity after commitment: 1.53"
-    - "dovish sensitivity normally: 1.10"
+    - "response to soft data after a hike: 1.53, 90% range 0.89 to 2.17"
+    - "without 2022-23: 1.09, range 0.51 to 1.67"
+    - "chance of finding a halving of the pull: 25%"
   confidence: "70%"
-  numbers: ["1.53", "1.10"]
+  numbers: ["1.53", "90%", "0.89 to 2.17", "2022-23", "1.09", "0.51 to 1.67", "25%"]
   source_file: domestic/quantitative/2026-12-data-lost-its-grip/RESULT.md
-  run_date: 2026-12-14
+  run_date: 2026-12-25
   valid_until: null
   owner: fx-115
   links_to: [fw-2026-12-data-lost-its-grip-h1-dampening]
@@ -480,15 +483,15 @@ Status: interim | Run: 2026-12-14 | Source: domestic/quantitative/2026-12-data-l
   region: US
   topic: fed-policy
   hypothesis: "After the Fed commits, Fed speeches move the two-year yield more relative to data releases than in normal times."
-  verdict: killed
-  finding: "No: speech days moved the two-year yield 0.78 times as much as release days after commitment, against 0.91 normally."
+  verdict: inconclusive
+  finding: "Was killed, now inconclusive: the normal group mixed 2008 speech days with no 2008 release days. From 2016 the gap is -0.05, range -0.20 to +0.10."
   key_stats:
-    - "speech-to-release ratio after commitment: 0.78"
-    - "speech-to-release ratio normally: 0.91"
-  confidence: "65%"
-  numbers: ["0.78", "0.91"]
+    - "speech-to-release ratio from 2016: 0.73 after a hike, 0.77 normally"
+    - "as first published: gap -0.13, range -0.33 to +0.07"
+  confidence: null
+  numbers: ["2008", "2016", "-0.05", "-0.20 to +0.10", "0.73", "0.77", "-0.13", "-0.33 to +0.07"]
   source_file: domestic/quantitative/2026-12-data-lost-its-grip/RESULT.md
-  run_date: 2026-12-14
+  run_date: 2026-12-25
   valid_until: null
   owner: fx-115
   links_to: []
@@ -496,7 +499,7 @@ Status: interim | Run: 2026-12-14 | Source: domestic/quantitative/2026-12-data-l
 ```
 
 ## domestic/quantitative/2026-12-dot-herding
-Status: complete | Run: 2026-12-24 | Source: domestic/quantitative/2026-12-dot-herding/RESULT.md
+Status: complete | Run: 2026-12-25 | Source: domestic/quantitative/2026-12-dot-herding/RESULT.md
 ```yaml
 - id: fw-2026-12-dot-herding-h1-compression
   study: domestic/quantitative/2026-12-dot-herding
@@ -504,16 +507,16 @@ Status: complete | Run: 2026-12-24 | Source: domestic/quantitative/2026-12-dot-h
   region: US
   topic: fed-policy
   hypothesis: "The December 2026 cluster of Fed rate projections is tighter than participants' own economic forecasts imply, a sign of herding."
-  verdict: killed
-  finding: "Did not clear the pre-registered bar (T1b 36th percentile); H1 could never have been the rule's verdict. H0 not rejected, low power at N=14; modest herding is not ruled out."
+  verdict: inconclusive
+  finding: "Was killed, now inconclusive: the test could never have passed, and dots 30% tighter than normal had about a 15% chance of being seen. Herding is unproven, not disproved."
   key_stats:
+    - "2026 ratio at the 36th percentile of past Decembers"
+    - "a 70% squeeze would be caught 62% of the time"
     - "rate dispersion 0.29pp, 50th percentile"
-    - "dots 1.82 times as dispersed as own forecasts imply"
-    - "an H1 verdict needed a 2026 ratio below Dec 2020's 0.00"
-  confidence: "55%"
-  numbers: ["H0 not rejected; the study has low power at N=14", "T1b 36th percentile", "a 2026 ratio below Dec 2020's 0.00", "0.29pp", "50th percentile", "1.82"]
+  confidence: null
+  numbers: ["30%", "15%", "36th percentile", "2026", "70%", "62%", "0.29pp", "50th percentile"]
   source_file: domestic/quantitative/2026-12-dot-herding/RESULT.md
-  run_date: 2026-12-24
+  run_date: 2026-12-25
   valid_until: null
   owner: fx-115
   links_to: [fw-2026-12-dot-herding-revision-pull, fw-2026-12-data-lost-its-grip-h1-dampening]
@@ -532,7 +535,7 @@ Status: complete | Run: 2026-12-24 | Source: domestic/quantitative/2026-12-dot-h
   confidence: null
   numbers: ["**g = 0.24**", "g is **0.242221** with the median as the target, and also with 0, with 100", "**0.12** toward a random peer"]
   source_file: domestic/quantitative/2026-12-dot-herding/RESULT.md
-  run_date: 2026-12-24
+  run_date: 2026-12-25
   valid_until: null
   owner: fx-115
   links_to: [fw-2026-12-dot-herding-h1-compression]
@@ -550,7 +553,7 @@ Status: complete | Run: 2026-12-24 | Source: domestic/quantitative/2026-12-dot-h
   confidence: "60%"
   numbers: ["1.56", "1.24"]
   source_file: domestic/quantitative/2026-12-dot-herding/RESULT.md
-  run_date: 2026-12-24
+  run_date: 2026-12-25
   valid_until: null
   owner: fx-115
   links_to: [fw-2026-12-dot-herding-h1-compression]

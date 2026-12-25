@@ -1,4 +1,4 @@
-Version: v4, 2026-12-24
+Version: v5, 2026-12-25
 
 # Result: Dot herding
 
@@ -9,7 +9,7 @@ Run 2026-12-21.
 - **Per-SEP table:** [outputs/events.csv](outputs/events.csv).
 - **Charts:** [CHARTS.md](CHARTS.md).
 - **Code:** `run/parse_*.py`, `run/gates.py`, `run/analysis.py`, `run/charts.py`; follow-up checks in `run/t2b_rerun.py`, `run/t3_identification_check.py` and `scripts/trim_*.py`.
-- **Version history:** v1 issued 21 Dec 2026 (PR #25), frozen at [versions/v1/RESULT.md](versions/v1/RESULT.md). v2 adds corrections and disclosures, listed in [REVISIONS.md](REVISIONS.md) and in [the last section](#follow-up-corrections-and-disclosures-added-2026-12-21-post-results); it is frozen at [versions/v2/RESULT.md](versions/v2/RESULT.md). v3 changes wording and aligns the confidence to 55%; it is frozen at [versions/v3/RESULT.md](versions/v3/RESULT.md). No pre-registered number, verdict or test result changed in v2 or v3. **v4 withdraws T3a, T3b and T3c** as evidence of a pull toward the median: the test cannot identify it. The overall verdict (H0 not rejected) does not change.
+- **Version history:** v1 issued 21 Dec 2026 (PR #25), frozen at [versions/v1/RESULT.md](versions/v1/RESULT.md). v2 adds corrections and disclosures, listed in [REVISIONS.md](REVISIONS.md) and in [the last section](#follow-up-corrections-and-disclosures-added-2026-12-21-post-results); it is frozen at [versions/v2/RESULT.md](versions/v2/RESULT.md). v3 changes wording and aligns the confidence to 55%; it is frozen at [versions/v3/RESULT.md](versions/v3/RESULT.md). No pre-registered number, verdict or test result changed in v2 or v3. **v4 withdraws T3a, T3b and T3c** as evidence of a pull toward the median: the test cannot identify it. The overall verdict (H0 not rejected) does not change. v4 is frozen at [versions/v4/RESULT.md](versions/v4/RESULT.md). **v5 moves H1 (herding) from KILLED to INCONCLUSIVE:** the test it was killed on had little chance of seeing a real squeeze. No test number changes, and H0 is still not rejected.
 
 ## Verdict: H0 not rejected; the study has low power at N=14
 
@@ -26,7 +26,7 @@ Run 2026-12-21.
 - **The placebo does not rule out plain mean reversion.** It is lower because one peer's dot adds noise to the regressor, which shrinks the slope. Adding pure noise of the same size to the median gives **0.12** as well.
 - **What is left:** whether revisions pull toward the median is **inconclusive**. It is not shown to be false.
 
-**H1 is still killed, on its other leg.** Dots are not compressed below what own forecasts imply: historically they are **1.82 times** as dispersed as participants' own forecasts predict under a common rule, not less. Herding as pre-registered needs both parts.
+**H1 is inconclusive (v5; v1 to v4 said killed).** The 2026 ratio sits at the **36th percentile**, which misses the pre-registered bar, but the bar would have caught dots 30% tighter than normal only about **15%** of the time. So herding is unproven, not disproved. Historically, dots are **1.82 times** as dispersed as participants' own forecasts predict under a common rule, not less. That speaks to 2012-2020 on average, not to a squeeze in 2026.
 
 **Would change if:**
 - the **Dec 2021 compilation and key** (due about January 2027 on the Fed's 5-year schedule) show 2021's excess tightness ratio below 1;
@@ -39,7 +39,7 @@ Run 2026-12-21.
 | Hypothesis | Status | Deciding numbers |
 |---|---|---|
 | **H0** no anomaly | **NOT REJECTED (verdict; low power at N=14)** | T1h t **-0.03**, p **0.97**; T1a and T1b BH p **0.78** and **0.67** |
-| **H1** herding | **KILLED** | Killed means it did not clear the pre-registered bar (T1b 36th percentile). The rule could never have returned H1 as the verdict, because that needed a 2026 ratio below Dec 2020's 0.00. Modest herding is not ruled out. T1b rank **6 of 15**; T2c 2026 ratio **1.42** sits inside the 2012-2020 range. The revision-pull leg (T3) is **withdrawn**, not failed: the kill rests on T1b |
+| **H1** herding | **INCONCLUSIVE** (v5; was KILLED) | It did not clear the pre-registered bar (T1b 36th percentile), but a 30% squeeze would have been seen about **15%** of the time. The rule could never have returned H1 as the verdict, because that needed a 2026 ratio below Dec 2020's 0.00. Herding is not ruled out. T1b rank **6 of 15**; T2c 2026 ratio **1.42** sits inside the 2012-2020 range. The revision-pull leg (T3) is **withdrawn**, not failed |
 | **H2** shared rule shift | Not reached (H0 wins first); not killed | Dots are **more** dispersed than the rule predicts (pooled **1.82**); 2026 projection **1.42** is not below every past December |
 | **H3** common information | **KILLED** | SPF 2026 rate/inflation ratio **1.56**, above its 2012-2025 median **1.24** (rank **12 of 15**) |
 
@@ -242,7 +242,7 @@ The old `outputs/t2_meetings.csv` held per-meeting ratios from the **all-SEP rul
   - **Step 3 of the decision rule** needed T2c below every past ratio, so **H1 could never have been the verdict** under the pre-registered rule. This is a design flaw, disclosed here; the rule is not rewritten.
 - **The verdict does not depend on these legs:**
   - **H0 is decided at step 1:** no T1a or T1b BH p is below 0.10, and T1h does not reject.
-  - **The H1 kill stands separately on T1b:** the rate/core ratio is at the **36th percentile** (rank 6 of 15), not at or below the 2/15 compression threshold.
+  - **The H1 kill stands separately on T1b** (v5: it no longer does, see [the H1 recheck](#h1-recheck-could-the-test-have-seen-a-squeeze-added-25-dec-2026-post-hoc))**:** the rate/core ratio is at the **36th percentile** (rank 6 of 15), not at or below the 2/15 compression threshold.
 - **A better rule** would have compared T2c with the non-zero-bound Decembers only. That is noted for future studies and not applied here.
 
 ### 5. POST-HOC trimmed-dissenter sensitivity (one rule only)
@@ -286,3 +286,25 @@ The old `outputs/t2_meetings.csv` held per-meeting ratios from the **all-SEP rul
 - **When it resolves:** when the Dec 2021 SEP compilation is published (about Jan 2027).
 
 That release also feeds the T2 extension. T3 and H4 need new pre-registrations first (v4).
+
+## H1 recheck: could the test have seen a squeeze? (added 25 Dec 2026; post-hoc)
+
+**H1 moves from KILLED to INCONCLUSIVE.** T1b asks whether the 2026 rate/core ratio is among the two lowest of 15 Decembers. The audit asked how often that bar would catch a real squeeze. The numbers were reproduced from `outputs/t4_spf.csv` with `run/h1_power_check.py` (output `outputs/posthoc_h1_power.json`).
+
+Each past December was squeezed in turn and ranked against the others. Dec 2020 is left out because its ratio is already 0.
+
+| If the dots were | T1b would have caught it in | Chance of finding it |
+|---|---|---|
+| 30% tighter than normal | 2 of 13 Decembers | **15%** |
+| 50% tighter | 5 of 13 | 38% |
+| 70% tighter | 8 of 13 | 62% |
+
+- **Even a 70% squeeze would be missed about four times in ten.** Failing this test says little.
+- **The rule could not have returned H1 in any case,** as v2 already disclosed.
+- **Where 2026 sits:** 5 of 14 past Decembers are at or below it. The 90% range for that share is 19% to 58%.
+- **What does not change:** no test number, H0 (not rejected, low power), H2 (not reached), H3 (KILLED). The per-test labels in the T1 and T2 tables are the pre-registered rule's own and are left as they were.
+- **The 30% mark was chosen after the result was known.**
+
+Kill basis: fw-2026-12-dot-herding-h1-compression | smallest effect that matters 30% tighter than normal | 90% range 19% to 58% of past Decembers at or below 2026 | chance of finding it 15%
+
+The line above does not support a kill, which is why the verdict is inconclusive.
