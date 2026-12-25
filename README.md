@@ -76,6 +76,8 @@ Every study lives in its own folder, named `YYYY-MM-<slug>`. Each one follows th
 1. `PREREGISTRATION.md` is committed before any outcome is computed.
 2. Scripts in `run/` rerun the study end to end.
 3. `RESULT.md` opens with one verdict card per hypothesis (HOLDS, WEAK, KILLED or INCONCLUSIVE, with a confidence figure).
+   - KILLED needs the 90% range to rule out the smallest effect that matters, or a test shown to find that effect at least 80% of the time. Otherwise INCONCLUSIVE. Not significant is not killed. State the smallest effect that matters in the pre-registration, before any outcome is computed.
+   - This applies to new studies, from 26 Dec 2026. Each killed finding carries one line in its result file: `Kill basis: <finding id> | smallest effect that matters <x> | 90% range <a> to <b> | chance of finding it <p>`, or `Kill basis: <finding id> | fact` for a plain factual check. `scripts/check_findings.py` enforces it.
 4. The study gets a section in `FINDINGS.md`.
 
 Killed results are reported as prominently as survivors.
