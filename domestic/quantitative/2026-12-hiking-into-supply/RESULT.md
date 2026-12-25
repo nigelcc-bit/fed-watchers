@@ -1,12 +1,17 @@
+Version: v2, 2026-12-25
+
 # Result: Hiking into supply?
 
 Run 2026-12-12. Pre-registration: [PREREGISTRATION.md](PREREGISTRATION.md) (committed before any outcome was computed). Charts: [CHARTS.md](CHARTS.md). Every test: [outputs/ledger.csv](outputs/ledger.csv). Code: `run/analysis.py`, `run/charts.py`.
+
+**What v2 changes** (v1 is frozen at [versions/v1/RESULT.md](versions/v1/RESULT.md); reasons in [REVISIONS.md](REVISIONS.md)):
+- **H1: supported -> prior-only.** Every number stands. The reading rule could only give one answer with core inflation this high, and the "double its on-target average" comparison was not like for like. See [the H1 recheck](#h1-recheck-what-the-reading-rule-can-say-added-25-dec-2026-post-hoc).
 
 ## Conclusion
 
 **No, on the SF Fed split the Fed is not hiking into a supply shock, and in this sample history does not show stress flaring more after hikes in supply-driven regimes.**
 
-- **Today's mix is demand-heavy.** Demand-driven core is **1.27pp** of **3.26%** core PCE (Oct 2026), about double its **0.62pp** average in months when core was on target. The supply share is **33%**, the **13th percentile** since 1969. Reading **(b) persistent demand**.
+- **Today's mix is demand-heavy.** Demand-driven core is **1.27pp** of **3.26%** core PCE (Oct 2026), about double its **0.62pp** average in months when core was on target. (v2: total core is also 1.64 times its own average, so part of that is just high inflation. Demand is **52%** of the overshoot.) The supply share is **33%**, the **13th percentile** since 1969. Reading **(b) persistent demand**.
 - **The "supply-shock mirage" argument is right on its own numbers:** demand alone, at 1.27pp, is above what is consistent with 2% inflation.
 - **Shapiro's stress channel did not show up here.** After 52 hikes since 1994, NFCI tightened *less* in supply regimes (**-0.029** at 8 weeks, p 0.13), and FOMC-day equity reactions do not depend on the supply share (interaction **+0.041**, 90% CI **-0.084 to +0.165**). Nothing survives the false-discovery check (9 tests, BH q = 0.10).
 - **Strongest rival: (d) measurement.** The ambiguous bucket is **0.91pp** (83rd percentile). If it were all supply, supply plus ambiguous would be **61%** of core, which is above the 49% supply-only median used here (not a like-for-like comparison). Revisions also rewrite the split. So "not a supply shock" depends on the SF Fed classification.
@@ -27,7 +32,7 @@ Run 2026-12-12. Pre-registration: [PREREGISTRATION.md](PREREGISTRATION.md) (comm
 ## H1 Where we are (descriptive)
 
 ```
-VERDICT: (b) PERSISTENT DEMAND | confidence 70%
+VERDICT: (b) PERSISTENT DEMAND, prior-only (v2, 25 Dec 2026; v1 recorded it as supported, confidence 70%)
 Claim: Demand-driven core PCE is at or above its target-consistent level, or rising for 3 months.
 Method: SF Fed Shapiro split; target band = months with core PCE 1.75-2.25%.
 Data: SF Fed core contributions Dec 1969 to Oct 2026 | Trials counted: 0 (descriptive)
@@ -42,7 +47,7 @@ Data: SF Fed core contributions Dec 1969 to Oct 2026 | Trials counted: 0 (descri
 
 - **Target-consistent level:** **0.62pp** mean (n = 123 months; 10th-90th percentile **0.25 to 0.93**). Today is above the top of that band.
 - **Path:** 1.15 (Jul), 1.20 (Aug), 1.26 (Sep), 1.27 (Oct): **rising 3 months in a row**. Both (b) triggers fire.
-- **Confidence 70%:** the reading is mechanical, but the split is a model estimate on revised data (cap 80%) and the ambiguous bucket is large.
+- **Confidence 70% (v1):** the reading is mechanical, but the split is a model estimate on revised data (cap 80%) and the ambiguous bucket is large.
 
 ## H2 Momentum
 
@@ -143,6 +148,59 @@ Data: Atlanta Fed Wage Growth Tracker 1997 to Nov 2026 (Oct 2026 blank) | Trials
 - **Release:** Nov 2026 core PCE on 23 Dec 2026, then the SF Fed update a few days later.
 - **Rule on demand-driven core y/y for Nov:** **>= 1.35 and rising for a 4th month**: hawks' case strengthens. **<= 1.20**: mirage case strengthens. **In between:** no change.
 - **Starting point:** Oct **1.27**, after 1.15, 1.20, 1.26. Score in a dated section below once the SF Fed publishes.
+
+## Live test scored (2026-12-24)
+
+**Outcome: the hawks' case strengthens.** Demand-driven core PCE y/y for Nov 2026 is **1.45pp**, above the **1.35** threshold, and it rose for a 4th straight month on the newly published path.
+
+| Core PCE y/y contribution (pp) | Jul | Aug | Sep | Oct | **Nov** |
+|---|---|---|---|---|---|
+| Demand-driven, 12 Dec vintage | 1.15 | 1.20 | 1.26 | 1.27 | |
+| **Demand-driven, 23 Dec vintage** | 1.18 | 1.21 | 1.26 | **1.33** | **1.45** |
+| Supply-driven, 23 Dec vintage | 0.99 | 1.04 | 1.06 | 1.12 | **1.15** |
+| Ambiguous, 23 Dec vintage | 0.83 | 0.80 | 0.85 | 0.86 | **0.80** |
+| Sum (core PCE y/y), 23 Dec vintage | 3.00 | 3.05 | 3.17 | 3.31 | **3.40** |
+| Supply share of core, 23 Dec vintage | 33.0% | 34.1% | 33.4% | 33.8% | **33.8%** |
+
+- **Rule check (PREREGISTRATION section 5):** Nov **1.45 >= 1.35**; Nov 1.45 > Oct 1.33 > Sep 1.26 > Aug 1.21 > Jul 1.18, so rising for a 4th straight month. Both conditions hold: **hawks' case strengthens**. The rule uses the newly published Oct value, as pre-registered.
+- **Oct was revised:** demand-driven core **1.27 to 1.33**; Jul 1.15 to 1.18 and Aug 1.20 to 1.21; Sep unchanged at 1.26. In the core columns only Jul to Oct changed versus the 12 Dec vintage (no change above 0.005 in any earlier month). The revision alone would have put Oct close to the 1.35 line.
+- **Supply share stays low:** **33.8%** in Nov, against the 49% full-sample median used for regimes. H1's reading (b) persistent demand is reinforced, not changed.
+- **BEA first print (Nov 2026, released 23 Dec 2026):** core PCE price index (PCEPILFE) **131.710**, m/m **+0.25%** (the data catch rounds to 0.2), y/y **3.41%** (vs 127.363 in Nov 2025). Oct index revised from 131.312 to 131.387. No consensus row for PCEPILFE is entered in `catch/consensus/consensus.csv`, so no surprise is computed. The SF Fed Nov total (3.40) matches the BEA y/y to rounding.
+- **Source:** SF Fed, Supply- and Demand-Driven PCE Inflation (page marked "Updated 12/23/2026"), `supply-demand-pce-inflation.xlsx` and `supply-demand-pce-core-yoy-chart-4.csv`, fetched 2026-12-24 and committed as `data/raw/pce_supply_demand_wages/1_sf_fed_supply_demand_pce/*_2026-12-23.*`. BEA numbers from the data-catch run of 2026-12-24 (ALFRED/FRED first-print vintage, PR #30).
+- **What this does not change:** H2 to H4 are unaffected (they are historical tests). The 12 Dec run used the earlier vintage; it is not re-run here. The look-ahead caveat applies with more force now, since a single update moved Oct by 0.06pp.
+
+## H1 recheck: what the reading rule can say (added 25 Dec 2026; post-hoc)
+
+**H1 moves from supported to prior-only.** Every number was reproduced first. Scripts: `run/check_h1_demand_level_base_rate.py` (12 Dec vintage) and `run/check_h1_november_vintage.py` (23 Dec vintage).
+
+**1. With inflation this high, the rule could not have said anything else.** It returns "persistent demand" when demand-driven core is at or above its on-target average, or has risen for 3 months. Applied to every month in the file:
+
+| Months | n | Rule returns (b) persistent demand |
+|---|---|---|
+| Core PCE at 2.75% or more | 339 | **100%** (339 of 339) |
+| 2021 and 2022, when supply problems were widely blamed | 24 | **100%** (24 of 24) |
+| All months | 680 | 76% |
+| Since 1994 | 394 | 58% |
+| Core on target (1.75% to 2.25%) | 123 | 61% |
+| Core below 1.75% | 175 | 36% |
+
+**2. Like for like, demand is about half of the overshoot.** Each part is measured against its own average in the 123 on-target months. "Overshoot" is today's value minus that average.
+
+| Part of core PCE | Oct 2026 (pp) | On-target average (pp) | Ratio | Share of the 1.27pp overshoot |
+|---|---|---|---|---|
+| Demand-driven | 1.27 | 0.62 | 2.06 | **52%** |
+| Ambiguous | 0.91 | 0.42 | 2.19 | **39%** |
+| Supply-driven | 1.08 | 0.96 | 1.13 | **10%** |
+| Total | 3.26 | 1.99 | 1.64 | 100% |
+
+- **What holds up:** supply is the smallest part of the overshoot by a wide margin. That is the like-for-like evidence against a supply shock.
+- **What does not:** "demand is double its on-target level" on its own. The ambiguous part has more than doubled too, and the SF Fed cannot say what it is.
+- **The third month of the rise was one rounding step:** September to October is +0.01 on the 12 Dec vintage. The 23 Dec vintage revised it to +0.07.
+- Shares add to 101% because of rounding.
+
+**3. November strengthens the demand reading.** The SF Fed file was updated on 23 Dec, and the study's own live test was scored on it above: demand-driven core **1.45pp**, at or above 1.35 and rising for 4 months. I rescored it from the committed file with the same result. On that vintage demand is **59%** of the 1.41pp overshoot, ambiguous **27%** and supply **13%**.
+- **Why this does not restore "supported":** the live test only separates a rising demand part from a falling one. The rule for H1 itself still cannot return another answer at this level of core inflation.
+- **Next check:** the SF Fed update after the December PCE release on **28 Jan 2027** (BEA schedule, read on 25 Dec 2026).
 
 ## Skills and routes
 

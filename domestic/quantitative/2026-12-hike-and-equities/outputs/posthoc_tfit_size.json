@@ -1,0 +1,26 @@
+{
+ "iid_t3": {
+  "M": 600,
+  "diff_reject_5pct": 0.11666666666666667,
+  "diff_reject_1pct": 0.051666666666666666,
+  "single_coef_reject_5pct": 0.105
+ },
+ "iid_t5": {
+  "M": 600,
+  "diff_reject_5pct": 0.1,
+  "diff_reject_1pct": 0.023333333333333334,
+  "single_coef_reject_5pct": 0.09833333333333333
+ },
+ "iid_normal": {
+  "M": 600,
+  "diff_reject_5pct": 0.06,
+  "diff_reject_1pct": 0.011666666666666667,
+  "single_coef_reject_5pct": 0.055
+ },
+ "iid_t3_normalX": {
+  "M": 600,
+  "diff_reject_5pct": 0.056666666666666664,
+  "diff_reject_1pct": 0.008333333333333333,
+  "single_coef_reject_5pct": 0.06333333333333334
+ }
+}

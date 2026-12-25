@@ -1,0 +1,25 @@
+study,test,b_ols,p_ols,b_tfit,p_tfit,nu,p_tfit_corrected,label,label_corrected,significant_in_one_fit_only,still_one_fit_only_corrected
+hike-and-equities,H5: d2y,-0.01639,0.4557,-0.03388,4.337e-05,2.891,0.0008343,WEAK,WEAK,True,True
+hike-and-equities,H5: hike,-0.05439,0.7927,-0.1026,0.3675,2.891,0.4638,WEAK,WEAK,False,False
+hike-and-equities,H5: hike_x_d2y,-0.03521,0.2803,-0.03285,0.03123,2.891,0.07953,WEAK,HOLDS,True,False
+hike-and-equities,H6: dreal,-0.01878,0.204,-0.02417,0.002292,3.102,0.01206,WEAK,WEAK,True,True
+hike-and-equities,H6: dbe,0.06408,0.1114,0.04284,0.03486,3.102,0.08303,WEAK,WEAK,True,False
+hike-and-equities,H6: real minus breakeven gap,-0.08286,0.01248,-0.06702,0.0002503,3.102,0.002528,HOLDS,HOLDS,False,False
+hike-and-equities,H6: gap without 2008-09,-0.076,0.01489,-0.07543,0.0001294,3.567,0.001316,HOLDS,HOLDS,False,False
+hike-and-equities,H8 dhy_20: d2y,1.618,0.1202,0.8617,0.003501,2.07,0.0226,WEAK,WEAK,True,True
+hike-and-equities,H8 dcccbb_20: d2y,0.825,0.5728,-0.148,0.7415,2.054,0.7976,KILLED,KILLED,False,False
+hike-and-equities,H8 credit_equity_beta: r_spx,-1.423,0.1027,-0.8543,0.01317,2.443,0.0481,WEAK,WEAK,True,True
+hiking-into-supply,H3a: d2y,-0.02663,0.1242,-0.04415,7.158e-10,2.897,3.959e-07,WEAK,WEAK,True,True
+hiking-into-supply,H3a: s_c,0.06457,0.9063,-0.4076,0.1778,2.897,0.2731,KILLED,KILLED,False,False
+hiking-into-supply,H3a: d2y_x_s,0.04054,0.5917,-0.00966,0.8347,2.897,0.8653,KILLED,KILLED,False,False
+hiking-into-supply,H3b: dreal,-0.01821,0.2857,-0.0274,0.001209,2.836,0.008365,WEAK,WEAK,True,True
+hiking-into-supply,H3b: dbe,0.06085,0.1163,0.03106,0.1114,2.836,0.1963,WEAK,WEAK,False,False
+hiking-into-supply,H3b: s_c,1.008,0.3078,0.4964,0.361,2.836,0.4587,WEAK,WEAK,False,False
+hiking-into-supply,H3b: dreal_x_s,0.03989,0.6384,-0.03864,0.5086,2.836,0.5919,KILLED,KILLED,False,False
+hiking-into-supply,H3b: dbe_x_s,0.2023,0.5067,-0.313,0.12,2.836,0.207,KILLED,KILLED,False,False
+hiking-into-supply,H4 hikes nfci4,-0.01544,0.1271,-0.02278,0.01329,3.682,0.0365,WEAK,WEAK,True,True
+hiking-into-supply,H4 hikes nfci8,-0.029,0.1294,-0.02913,0.181,300,0.1824,HOLDS,HOLDS,False,False
+hiking-into-supply,H4 hikes hy20,-5.48,0.5707,-7.888,0.3676,8.053,0.4145,WEAK,WEAK,False,False
+hiking-into-supply,H4 hawk nfci4,0.01516,0.7847,-0.007966,0.4999,2.05,0.5996,KILLED,KILLED,False,False
+hiking-into-supply,H4 hawk nfci8,0.002633,0.9715,-0.01398,0.5545,2.05,0.6457,KILLED,KILLED,False,False
+hiking-into-supply,H4 hawk hy20,20.86,0.4315,-11.96,0.269,2.05,0.3887,KILLED,KILLED,False,False

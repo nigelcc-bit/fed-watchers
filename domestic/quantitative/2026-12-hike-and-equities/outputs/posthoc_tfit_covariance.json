@@ -1,0 +1,64 @@
+{
+ "t3_errors_normal_X_n190": {
+  "runs": 600,
+  "reject_5pct_as_reported": 0.12,
+  "reject_5pct_with_information_factor": 0.058333333333333334,
+  "true_sd_of_estimate": 0.12929014982746603,
+  "mean_reported_se": 0.10363326143103156,
+  "mean_corrected_se": 0.12596823361315393,
+  "median_nu": 3.0244102268344877
+ },
+ "t3_errors_normal_X_n1000": {
+  "runs": 300,
+  "reject_5pct_as_reported": 0.10333333333333333,
+  "reject_5pct_with_information_factor": 0.05,
+  "true_sd_of_estimate": 0.05572407199820945,
+  "mean_reported_se": 0.04460284649083582,
+  "mean_corrected_se": 0.05455860605102579,
+  "median_nu": 3.0010887911227933
+ },
+ "t3_errors_H6_design": {
+  "runs": 600,
+  "reject_5pct_as_reported": 0.14666666666666667,
+  "reject_5pct_with_information_factor": 0.06666666666666667,
+  "true_sd_of_estimate": 0.02736332618858802,
+  "mean_reported_se": 0.02105367963318828,
+  "mean_corrected_se": 0.025652031263903478,
+  "median_nu": 2.9858103308207165
+ },
+ "t5_errors_H6_design": {
+  "runs": 400,
+  "reject_5pct_as_reported": 0.09,
+  "reject_5pct_with_information_factor": 0.0625,
+  "true_sd_of_estimate": 0.02494612266230317,
+  "mean_reported_se": 0.02116277285855499,
+  "mean_corrected_se": 0.024211553543939487,
+  "median_nu": 5.175060535405484
+ },
+ "H6_returns_shuffled": {
+  "runs": 600,
+  "reject_5pct_as_reported": 0.095,
+  "reject_5pct_with_information_factor": 0.051666666666666666,
+  "true_sd_of_estimate": 0.02114839897907103,
+  "mean_reported_se": 0.018145852906017966,
+  "mean_corrected_se": 0.021672913988119494,
+  "median_nu": 3.7002330521136493
+ },
+ "H6_wild_null_imposed": {
+  "runs": 600,
+  "reject_5pct_as_reported": 0.22,
+  "reject_5pct_with_information_factor": 0.13666666666666666,
+  "true_sd_of_estimate": 0.029143726983615944,
+  "mean_reported_se": 0.018741901053195828,
+  "mean_corrected_se": 0.022523254596440237,
+  "median_nu": 3.511243009088882
+ },
+ "H6_observed": {
+  "diff_t": -0.06701878350360752,
+  "nu": 3.1023006176349717,
+  "se_reported": 0.017949658589094683,
+  "p_reported": 0.00025032299412111185,
+  "se_corrected": 0.021892192110244967,
+  "p_corrected": 0.002528257533259233
+ }
+}

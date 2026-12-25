@@ -29,3 +29,14 @@ S4_beta_2y10y,S4,"2y-10y beta, 2026 daily: 0.74",226,descriptive,,,2026-12-01T07
 S4_beta_2y10y_refresh,S4,"2y-10y beta, 2026 daily to 2026-12-08: 0.75 (was 0.74)",233,descriptive,,S4,2026-12-09T22:28:08Z
 S4_oos_jobs_20261204,S4,"4 Dec jobs day out of sample: actual -7.0bp vs joint +1.2, payrolls-only -5.5, unemployment-only +8.0",1,descriptive,,S4,2026-12-09T22:28:08Z
 H6_diff_ex_2008_09,H6,bR - bB ex 2008-09: OLS -0.0760 (p 0.0149) vs t -0.0754; tail HOLDS,174,0.014889065371586296,,H6-robustness,2026-12-11T01:13:22Z
+H6_calibrated_wild_null_imposed,H6,"share of 20,000 no-gap draws with abs z at or above the published z",190,0.0255,,posthoc-2026-12-25,2026-12-25T04:51:47Z
+H6_calibrated_shuffle_returns,H6,"share of 20,000 no-gap draws with abs z at or above the published z",190,0.0219,,posthoc-2026-12-25,2026-12-25T04:51:47Z
+H6_calibrated_t3_noise,H6,"share of 20,000 no-gap draws with abs z at or above the published z",190,0.0194,,posthoc-2026-12-25,2026-12-25T04:51:47Z
+H6_calibrated_normal_noise,H6,"share of 20,000 no-gap draws with abs z at or above the published z",190,0.02215,,posthoc-2026-12-25,2026-12-25T04:51:47Z
+H6_HC3,H6,"bR - bB, HC3 standard errors",190,0.022035924042144894,,posthoc-2026-12-25,2026-12-25T04:51:47Z
+H6_ordinary_days,H6,"bR - bB on non-FOMC days, 2003-01-02 to 2026-10-28",5738,1.829801442363556e-13,,posthoc-2026-12-25,2026-12-25T04:51:47Z
+H6_extra_gap_on_FOMC_days,H6,"FOMC gap minus ordinary-day gap, HC3",5928,0.6939660346517686,,posthoc-2026-12-25,2026-12-25T04:51:47Z
+H6_random_ordinary_sets,H6,"share of 5,000 year-matched ordinary-day sets with a gap at least as negative",190,0.3552,,posthoc-2026-12-25,2026-12-25T04:51:47Z
+tfit_size_t3_normal_X,t_fit,"share of no-effect samples rejected at a nominal 0.05, t(3) errors, normal regressors",600,0.12,,posthoc-2026-12-25,2026-12-25T04:51:47Z
+dec9_read_c_rate_2023_on,dec9 (c),share of days on which the read (c) rule fires,756,0.04497354497354497,,posthoc-2026-12-25,2026-12-25T04:51:47Z
+dec9_read_c_rate_2003_on,dec9 (c),share of days on which the read (c) rule fires,5978,0.08464369354299096,,posthoc-2026-12-25,2026-12-25T04:51:47Z
