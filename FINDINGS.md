@@ -86,7 +86,7 @@ Status: complete | Run: 2026-12-25 | Source: domestic/quantitative/2026-11-peak-
 ```
 
 ## domestic/qualitative/2026-11-25-peak-hawk-debate.md
-Status: complete | Run: 2026-12-09 | Source: domestic/qualitative/2026-11-25-peak-hawk-debate.md
+Status: complete | Run: 2026-12-25 | Source: domestic/qualitative/2026-11-25-peak-hawk-debate.md
 ```yaml
 - id: fw-2026-11-25-peak-hawk-debate-2018-camp
   study: domestic/qualitative/2026-11-25-peak-hawk-debate.md
@@ -94,15 +94,15 @@ Status: complete | Run: 2026-12-09 | Source: domestic/qualitative/2026-11-25-pea
   region: US
   topic: equities
   hypothesis: "Hiking into falling stocks rhymes with December 2018, when a sharp low and strong rebound followed once the Fed turned."
-  verdict: killed
-  finding: "The pattern does not hold in general: rebounds after such hikes came mainly when the Fed later reversed, and nothing yet signals one."
+  verdict: inconclusive
+  finding: "Was killed, now inconclusive: this rests on the same 13 cases as the study's own test, not on separate evidence, and 5 of 13 is too few to settle it."
   key_stats:
-    - "quick bottom and rebound in 5 of 13 past cases"
-    - "rebound in 4 of 5 cases with a Fed reversal versus 1 of 8 without"
+    - "quick bottom and rebound in 5 of 13 past cases, 90% range 21% to 61%"
+    - "rebound in 4/5 cases with a Fed reversal versus 1/8 without"
   confidence: null
-  numbers: ["5/13", "45%", "4/5", "1/8"]
+  numbers: ["5 of 13", "21% to 61%", "90%", "4/5", "1/8"]
   source_file: domestic/qualitative/2026-11-25-peak-hawk-debate.md
-  run_date: 2026-12-09
+  run_date: 2026-12-25
   valid_until: null
   owner: fx-115
   links_to: [fw-2026-11-peak-hawk-or-2018-h3-2018-analogy]
@@ -121,7 +121,7 @@ Status: complete | Run: 2026-12-09 | Source: domestic/qualitative/2026-11-25-pea
   confidence: null
   numbers: ["+116bp"]
   source_file: domestic/qualitative/2026-11-25-peak-hawk-debate.md
-  run_date: 2026-12-09
+  run_date: 2026-12-25
   valid_until: 2027-01-27
   owner: fx-115
   links_to: [fw-2026-11-peak-hawk-or-2018-h4-credit-confirms, fw-2026-11-peak-hawk-or-2018-h2-behind-curve]
@@ -140,7 +140,7 @@ Status: complete | Run: 2026-12-09 | Source: domestic/qualitative/2026-11-25-pea
   confidence: null
   numbers: ["4.00-4.25%", "4.625%", "4.125%", "2027", "9"]
   source_file: domestic/qualitative/2026-11-25-peak-hawk-debate.md
-  run_date: 2026-12-09
+  run_date: 2026-12-25
   valid_until: 2027-01-27
   owner: fx-115
   links_to: [fw-2026-11-peak-hawk-or-2018-h1-peak-hawk]
@@ -159,7 +159,7 @@ Status: complete | Run: 2026-12-09 | Source: domestic/qualitative/2026-11-25-pea
   confidence: null
   numbers: ["3.18 / 4.20 / 7.38", "56 of 96", "58%", "4.125%", "90%"]
   source_file: domestic/qualitative/2026-11-25-peak-hawk-debate.md
-  run_date: 2026-12-09
+  run_date: 2026-12-25
   valid_until: 2027-01-27
   owner: fx-115
   links_to: [fw-2026-11-peak-hawk-or-2018-h2-behind-curve]

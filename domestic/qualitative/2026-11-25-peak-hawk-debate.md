@@ -1,9 +1,11 @@
+Version: v2, 2026-12-25
+
 # Peak hawk or 2018 replay? The Waller 50bp debate - 2026-11-25
 
 **Type:** qualitative | **Region:** US/Fed
 
 ## Summary
-Each camp's claim was tested in `domestic/quantitative/2026-11-peak-hawk-or-2018/`. The evidence rejects both "peak hawkishness" and an unconditional 2018 replay. It fits the credit/overshoot camp best: the equity drop is pocketed in AI and low-grade credit, while aggregate financial conditions stay loose.
+Each camp's claim was tested in `domestic/quantitative/2026-11-peak-hawk-or-2018/`. The evidence rejects "peak hawkishness". It does not settle the 2018 replay: v2 (25 Dec 2026) moves that camp's claim from KILLED to INCONCLUSIVE, because it rests on 13 cases. It fits the credit/overshoot camp best: the equity drop is pocketed in AI and low-grade credit, while aggregate financial conditions stay loose.
 
 ## Detail
 
@@ -11,7 +13,7 @@ The trigger: Governor Waller's 10 Nov 2026 speech said a 50bp hike "should be co
 
 | Camp | Claim (as summarised in the study brief) | Source | Tested by | Verdict |
 |---|---|---|---|---|
-| 2018 camp (e.g. Hugh Hendry) | This rhymes with the Dec 2018 hike into a falling tape, followed by a sharp low and a strong bounce once the Fed pivoted | Commentary as summarised in the brief; no primary link located or verified | H3, small-sample-truth: 13 events since 1954 of hikes into a >=10% drawdown | **KILLED** unconditionally (5/13 sharp low and bounce vs a 45% base rate). Conditional on a Fed reversal: 4/5 vs 1/8 without. Today's tape (-7.9%) is not yet in the event class. |
+| 2018 camp (e.g. Hugh Hendry) | This rhymes with the Dec 2018 hike into a falling tape, followed by a sharp low and a strong bounce once the Fed pivoted | Commentary as summarised in the brief; no primary link located or verified | H3, small-sample-truth: 13 events since 1954 of hikes into a >=10% drawdown | **INCONCLUSIVE** unconditionally (v1 said KILLED): 5/13 sharp low and bounce vs a 45% base rate, too few cases to rule out a modest edge. Conditional on a Fed reversal: 4/5 vs 1/8 without. Today's tape (-7.9%) is not yet in the event class. |
 | Credit / overshoot camp (e.g. Quoth the Raven, Craig Shapiro) | Watch credit; inflation has overshot for years; the Fed should work through the wealth channel, not deliver an early put | Commentary as summarised in the brief; no primary link located or verified | H4, symptom-evaluation; H2, reaction-function | H4 **WEAK** for "credit confirms broad transmission": credit stress is in CCC (+139bp vs BB) and AI names, while Baa-10y sits at its 5th percentile since 2000 and NFCI is unchanged. That supports their "watch credit" and "conditions still loose" points. H2 **INCONCLUSIVE**. |
 | Peak-hawk view | The minutes plus speaker comments are peak or near-peak hawkishness for a Warsh-led Fed | Commentary as summarised in the brief. Warsh as Chairman is **verified** (Oct 2026 minutes) | H1: fedspeak-score, fed-priced, statement-delta | **KILLED**: markets price 41bp of the 50bp floated by January, and the minutes escalated (+2 judgement score, two hawkish dissents). A keyword scorer reads the minutes as net dovish, which also fails "peak". |
 | Opposite view | The real risk is still insufficient restriction | Commentary as summarised in the brief | H2, reaction-function (96 rule variants) | **INCONCLUSIVE**: the rule band is 3.18 / 4.20 / 7.38, too wide to judge. 90% of variants and the market's 12-month path (~4.5%) sit above the 3.88% actual. |
@@ -34,3 +36,16 @@ Numbers from `domestic/quantitative/2026-11-peak-hawk-or-2018/RESULT.md` (refres
   - **56 of 96** rule variants (**58%**) sit above the new **4.125%** midpoint, down from 90% at 3.88%.
   - The rules still disagree too widely (3.18 / 4.20 / 7.38) to settle it.
 - **Credit camp:** still partly backed. The riskiest junk bonds have widened **+116bp** versus safer junk bonds since the October high, while broad spreads stay near historic lows.
+
+## 2018 camp recheck (added 25 Dec 2026; post-hoc)
+
+**The verdict moves from KILLED to INCONCLUSIVE.** This note copies its number from H3 of `domestic/quantitative/2026-11-peak-hawk-or-2018/` (now v2). It rests on the **same 13 cases** and is not separate evidence.
+
+- 5 of 13 gives a 90% range of **21% to 61%** for the true rate. That rules out "about two times in three", not "a bit more than half".
+- A true rate of 60% would have been found **35%** of the time. The 60% mark was chosen after the result was known.
+- The numbers come from `run/check_h3_power.py` in the study folder. No second script is kept here, because there is no second dataset.
+- Earlier version: [versions/v1](2026-11-25-peak-hawk-debate/versions/v1/2026-11-25-peak-hawk-debate.md). Changes: [REVISIONS.md](2026-11-25-peak-hawk-debate/REVISIONS.md).
+
+Kill basis: fw-2026-11-25-peak-hawk-debate-2018-camp | smallest effect that matters 60% true rate | 90% range 21% to 61% | chance of finding it 35%
+
+The line above does not support a kill, which is why the verdict is inconclusive.
