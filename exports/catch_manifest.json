@@ -1,35 +1,35 @@
 {
-  "generated_at": "2026-12-19T04:01:38Z",
-  "last_run": "2026-12-19T04:01:38Z",
+  "generated_at": "2026-12-24T02:11:10Z",
+  "last_run": "2026-12-24T02:11:10Z",
   "last_run_mode": "week",
   "tables": {
     "releases": {
       "path": "data/catch/releases.parquet",
-      "rows": 4826
+      "rows": 4827
     },
     "observations": {
       "path": "data/catch/observations.parquet",
-      "rows": 52042
+      "rows": 52065
     },
     "first_prints": {
       "path": "data/catch/first_prints.parquet",
-      "rows": 4561
+      "rows": 4562
     },
     "revisions": {
       "path": "data/catch/revisions.parquet",
-      "rows": 5
+      "rows": 9
     },
     "reactions": {
       "path": "data/catch/reactions.parquet",
-      "rows": 4063
+      "rows": 4066
     },
     "surprises": {
       "path": "data/catch/surprises.parquet",
-      "rows": 3
+      "rows": 5
     },
     "run_log": {
       "path": "data/catch/run_log.parquet",
-      "rows": 6
+      "rows": 7
     }
   },
   "consensus_csv": "catch/consensus/consensus.csv",
