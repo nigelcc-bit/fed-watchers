@@ -54,3 +54,11 @@ H5_chance_ols,H5,"chance of finding the smallest effect that matters (-0.02 per 
 H5_chance_fat_tail_fit,H5,"chance of finding the smallest effect that matters (-0.02 per bp), random-sign test",262,0.26515,,posthoc-2026-12-25-tfit,2026-12-25T07:31:25Z
 H8_chance_ols,H8,"chance of finding the smallest effect that matters (1.5 per bp), OLS-HAC",238,0.4077,,posthoc-2026-12-25-tfit,2026-12-25T07:31:25Z
 H8_chance_fat_tail_fit,H8,"chance of finding the smallest effect that matters (1.5 per bp), random-sign test",238,0.8864000000000001,,posthoc-2026-12-25-tfit,2026-12-25T07:31:25Z
+H5_sign_block_2,H5,"H5 2y surprise slope: random-sign test, 2 meetings per sign, average over starts",262,0.051,,posthoc-2026-12-25-kill-rule,2026-12-25T14:45:00Z
+H5_sign_block_4,H5,"H5 2y surprise slope: random-sign test, 4 meetings per sign, average over starts",262,0.083,,posthoc-2026-12-25-kill-rule,2026-12-25T14:45:00Z
+H5_sign_block_8,H5,"H5 2y surprise slope: random-sign test, 8 meetings per sign, average over starts",262,0.1163,,posthoc-2026-12-25-kill-rule,2026-12-25T14:45:00Z
+H6_sign_block_2,H6,"H6 gap: random-sign test, 2 meetings per sign, average over starts",190,0.043,,posthoc-2026-12-25-kill-rule,2026-12-25T14:45:00Z
+H6_sign_block_4,H6,"H6 gap: random-sign test, 4 meetings per sign, average over starts",190,0.0458,,posthoc-2026-12-25-kill-rule,2026-12-25T14:45:00Z
+H6_sign_block_8,H6,"H6 gap: random-sign test, 8 meetings per sign, average over starts",190,0.0527,,posthoc-2026-12-25-kill-rule,2026-12-25T14:45:00Z
+S4_payrolls_vs_3bp_ols,S4,"payrolls change in slope against +3bp, OLS-HAC calibrated with random signs",71,0.0067,,posthoc-2026-12-25-kill-rule,2026-12-25T14:45:00Z
+S4_payrolls_vs_3bp_fat_tail,S4,"payrolls change in slope against +3bp, fat-tail fit, random-sign test",71,0.0059,,posthoc-2026-12-25-kill-rule,2026-12-25T14:45:00Z

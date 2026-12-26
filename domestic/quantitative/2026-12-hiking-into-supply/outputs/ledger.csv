@@ -34,3 +34,5 @@ H3_a_d2y_x_share_sign,H3-a,"H3-a d2y x share: t-fit slope, random-sign test (rep
 H3_b_dreal_sign,H3-b,"H3-b dreal: t-fit slope, random-sign test (replaces the t-fit p)",190,0.0602,,posthoc-2026-12-25-tfit,2026-12-25T07:31:25Z
 H4_hikes_nfci4_sign,H4,"H4 hikes nfci4: t-fit slope, random-sign test (replaces the t-fit p)",52,0.10275,,posthoc-2026-12-25-tfit,2026-12-25T07:31:25Z
 H4_hikes_nfci8_sign,H4,"H4 hikes nfci8: t-fit slope, random-sign test (replaces the t-fit p)",52,0.17485,,posthoc-2026-12-25-tfit,2026-12-25T07:31:25Z
+H3a_ex_2008_09_ols,H3,"interaction without 2008-09, OLS-HAC: 90% range -0.111 to +0.123",246,0.932,,posthoc-2026-12-25-kill-rule,2026-12-25T14:45:00Z
+H3a_ex_2008_09_fat_tail,H3,"interaction without 2008-09, fat-tail fit: 90% range -0.148 to +0.097",246,0.878,,posthoc-2026-12-25-kill-rule,2026-12-25T14:45:00Z

@@ -1,0 +1,54 @@
+{
+ "fed_squeeze": 0.7492588535538875,
+ "forecasters_2026": 27,
+ "standard deviation (as tested)": {
+  "ratio_2026": 1.5599497347114082,
+  "range90": [
+   1.1121598592996818,
+   2.2437465767785034
+  ],
+  "median_2012_2025": 1.2428210362270142,
+  "same_squeeze": 0.9311946647761072,
+  "ruled_out": true
+ },
+ "mean distance from the median": {
+  "ratio_2026": 1.637419086128803,
+  "range90": [
+   1.0797164513421278,
+   2.5353742255143485
+  ],
+  "median_2012_2025": 1.3321645669626154,
+  "same_squeeze": 0.9981360961875203,
+  "ruled_out": true
+ },
+ "standard deviation, two highest and two lowest dropped": {
+  "ratio_2026": 1.7806544457964404,
+  "range90": [
+   0.9999348377223188,
+   3.0340004532378613
+  ],
+  "median_2012_2025": 1.4350680852508337,
+  "same_squeeze": 1.0752374683268122,
+  "ruled_out": false
+ },
+ "interquartile range": {
+  "ratio_2026": 2.279130434782609,
+  "range90": [
+   0.8076353502282732,
+   4.168949656598638
+  ],
+  "median_2012_2025": 1.4356142181547376,
+  "same_squeeze": 1.0756466632402792,
+  "ruled_out": false
+ },
+ "median distance from the median": {
+  "ratio_2026": 2.587646076794659,
+  "range90": [
+   0.6503089044522257,
+   4.508196721311483
+  ],
+  "median_2012_2025": 1.4124078050721223,
+  "same_squeeze": 1.058259052778901,
+  "ruled_out": false
+ }
+}

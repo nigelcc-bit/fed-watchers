@@ -52,7 +52,7 @@ As of 2026-12-12 (SF Fed data through Oct 2026).
 
 ![Exhibit 4: Stocks do not take hawkish surprises worse when inflation is supply-driven](charts/04-h3-spx-by-regime.svg)
 
-- **Takeaway:** Interaction +0.041 (90% CI -0.084 to +0.165); t-fit flips sign. H3 KILLED.
+- **Takeaway:** Interaction +0.041 (90% CI -0.084 to +0.165); t-fit flips sign and does not rule out a doubling. H3 INCONCLUSIVE (v4; was KILLED). The chart title is the v1 wording and is stronger than the evidence.
 - **Method:** FOMC-day regression with interaction, OLS-HAC 90% CI
 - **Sources:** hike-and-equities event panel (Yahoo ^GSPC, FRED DGS2); SF Fed supply/demand PCE (latest vintage)
 - **Data:** [04-h3-spx-by-regime.csv](charts/04-h3-spx-by-regime.csv)

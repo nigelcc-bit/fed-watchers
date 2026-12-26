@@ -1,13 +1,17 @@
-Version: v3, 2026-12-25
+Version: v4, 2026-12-25
 
 # Does the hike hurt stocks? Results
 
 Run 2026-12-01. Pre-registration: `PREREGISTRATION.md`, commit **7470295**, made before any H5-H8 outcome was computed. This is a follow-on to `domestic/quantitative/2026-11-peak-hawk-or-2018/`. Status: **interim**; the 9 Dec read-out and the 4- and 8-week checks are pending.
 
-**What v3 changes** (v2 is frozen at [versions/v2/RESULT.md](versions/v2/RESULT.md); reasons in [REVISIONS.md](REVISIONS.md) and [the last section](#the-fat-tail-fit-fixed-added-25-dec-2026-post-hoc)):
+**What v4 changes** (v3 is frozen at [versions/v3/RESULT.md](versions/v3/RESULT.md); reasons in [REVISIONS.md](REVISIONS.md) and [the last section](#related-meetings-and-the-payrolls-kill-added-25-dec-2026-post-hoc)):
+- **H5: WEAK -> INCONCLUSIVE.** Its one significant p-value, 0.040, assumed that Fed meetings are unrelated to each other. Letting neighbours be related gives 0.05 to 0.12.
+- **"Payrolls matter more now" stays KILLED.** Both fits rule out a rise of 3bp, checked with the corrected test.
+
+**What v3 changed** (v2 is frozen at [versions/v2/RESULT.md](versions/v2/RESULT.md); reasons in [REVISIONS.md](REVISIONS.md) and [the fat-tail section](#the-fat-tail-fit-fixed-added-25-dec-2026-post-hoc)):
 - **The fat-tail p-values are fixed.** Putting the missing factor back was not enough, which corrects v2's reading. Every t-fit p below now comes from a random-sign test; the old value is shown beside it.
 - **H8: WEAK -> INCONCLUSIVE.** Its WEAK needed one significant fit, and now neither is (0.12 and 0.064).
-- **H5 stays WEAK.** Its slope is still significant in the fat-tailed fit, but at 0.040, not below 0.001.
+- **H5 stayed WEAK in v3.** Its slope was still significant in the fat-tailed fit, but at 0.040, not below 0.001.
 
 **What v2 changed** (v1 is frozen at [versions/v1/RESULT.md](versions/v1/RESULT.md); reasons in [REVISIONS.md](REVISIONS.md)):
 - **H6: HOLDS -> WEAK.** The gap between real yields and breakevens is not a Fed-day effect, and its pass does not survive a calibrated p.
@@ -21,7 +25,7 @@ Run 2026-12-01. Pre-registration: `PREREGISTRATION.md`, commit **7470295**, made
 ## H5 Surprise, not hike
 
 ```
-VERDICT: WEAK | confidence 55%
+VERDICT: INCONCLUSIVE (v4, 25 Dec 2026; v1 to v3 said WEAK, confidence 55%)
 Claim: on FOMC days the S&P reacts to the path surprise (2y move), and the hike itself adds nothing
 Method: fomc-reaction framing; OLS-HAC r_SPX = a + b d2y + c Hike + d Hike x d2y; tail-audit (t-fit)
 Data: 262 scheduled FOMC decision days 1994-02-04 to 2026-10-28 (51 hikes), FRED DGS2, Yahoo ^GSPC, run 2026-12-01 | Trials counted: 27 (ledger)
@@ -33,7 +37,7 @@ Data: 262 scheduled FOMC decision days 1994-02-04 to 2026-10-28 (51 hikes), FRED
 | c, Hike dummy (%) | -0.054 (0.79) | -0.103 (0.41; was 0.37) | 0.79 | WEAK |
 | d, Hike x d2y | -0.035 (0.28) | -0.033 (0.074; was 0.03) | 0.56 | WEAK; v3: no effect found in either fit |
 
-- **Conclusion:** the hike itself adds nothing measurable. The Hike dummy is about **-0.05%** and far from significant in both fits. The surprise slope is negative in both fits but significant only once fat tails are modelled (nu = **2.9**, so tails are very heavy), and then only just (p **0.040** in v3). On the pre-registered rule that is WEAK, not HOLDS.
+- **Conclusion:** the hike itself adds nothing measurable. The Hike dummy is about **-0.05%** and far from significant in both fits. The surprise slope is negative in both fits but significant only once fat tails are modelled (nu = **2.9**, so tails are very heavy), and then only just (p **0.040** in v3). On the pre-registered rule that was WEAK, not HOLDS. **v4: INCONCLUSIVE.** With related meetings allowed for, neither fit is significant ([details](#related-meetings-and-the-payrolls-kill-added-25-dec-2026-post-hoc)).
 - **Sizing number for 9 Dec:**
   - **About -0.16% of S&P per +10bp of 2y surprise** (OLS; 90% interval -0.53% to +0.20%), or **-0.34%** in the t-fit.
   - On hike days the slope is steeper: about **-0.52%** per +10bp (OLS) and **-0.67%** (t-fit). The interaction is not significant after BH, so this is descriptive.
@@ -250,7 +254,7 @@ End-2027 implied: 4.600 (4.465 on 25 Nov). Pricing has drifted hawkish since the
 
 ## Ledger and deviations
 
-`outputs/ledger.csv`: 27 rows at the 1 Dec run (v2 adds 11 post-hoc rows, v3 adds 14). These are the H5-H8 tests and tail-audits, the superseded first H7 run, the nine release tests, the two joint fits and the beta. Killed: CCC-BB transmission (sign flip in the t-fit), "payrolls matter more now", "core CPI y/y matters more now".
+`outputs/ledger.csv`: 27 rows at the 1 Dec run (v2 adds 11 post-hoc rows, v3 adds 14, v4 adds 8). These are the H5-H8 tests and tail-audits, the superseded first H7 run, the nine release tests, the two joint fits and the beta. Killed: CCC-BB transmission (sign flip in the t-fit), "payrolls matter more now", "core CPI y/y matters more now".
 
 **Deviations from PREREGISTRATION.md**
 1. **H7 input rebuilt.** The pack's `fwd_12m_eps` is **0% filled from 2018 to 2023**. The first H7 run used it as provided, which gave momentum of exactly 0 for 12 of 17 events and a false +99% jump. That run is invalid; it is kept in the ledger as superseded (it was INCONCLUSIVE with groups 2 / 15).
@@ -597,7 +601,7 @@ Read (e) was a MISS either way.
 
 | Study | Test | OLS p | t-fit p as published | t-fit p, factor put back | Rests on it |
 |---|---|---|---|---|---|
-| hike-and-equities | H5, 2y surprise slope | 0.46 | <0.001 | <0.001 | **The H5 verdict:** WEAK, not KILLED |
+| hike-and-equities | H5, 2y surprise slope | 0.46 | <0.001 | <0.001 | **The H5 verdict:** WEAK, not KILLED (v4: INCONCLUSIVE) |
 | hike-and-equities | H5, hike x surprise | 0.28 | 0.031 | **0.080** | Its WEAK label only; it would read HOLDS as "no effect in either fit" |
 | hike-and-equities | H6, real yield slope | 0.20 | 0.002 | 0.012 | Its WEAK label |
 | hike-and-equities | H6, breakeven slope | 0.11 | 0.035 | **0.083** | Its WEAK label; it stays WEAK because the slope moves more than 25% |
@@ -680,7 +684,7 @@ Read (e) was a MISS either way.
 - **A second method agrees:** refitting on 20,000 random-sign samples gives p 0.080. Dropping any one meeting gives 0.026 to 0.103.
 - **Honest limit:** a leverage-corrected error gives p 0.036, but that method failed the false-alarm rule.
 
-**H5 stays WEAK.** The smallest effect that matters is -0.20% on the S&P per +10bp, half the size in Bernanke and Kuttner (about 1% per 25bp; abstract at https://www.federalreserve.gov/pubs/feds/2004/200416/200416abs.html). Their surprise is in the fed funds rate and this one is in the 2-year, so the comparison is rough.
+**H5 stayed WEAK in v3** (v4 moves it to INCONCLUSIVE, see the next section). The smallest effect that matters is -0.20% on the S&P per +10bp, half the size in Bernanke and Kuttner (about 1% per 25bp; abstract at https://www.federalreserve.gov/pubs/feds/2004/200416/200416abs.html). Their surprise is in the fed funds rate and this one is in the 2-year, so the comparison is rough.
 - **Ranges per +10bp:** OLS -0.53% to +0.20%, fat-tail -0.50% to -0.09%. Both contain -0.20%.
 - **Chance of finding it:** 26% with OLS and 27% with the fat-tail fit (19% the desk's way). The study could not have killed it.
 - **A second method agrees:** p 0.037. Dropping any one meeting gives 0.018 to 0.069, and 5% of drops push it above 0.05.
@@ -692,3 +696,41 @@ Read (e) was a MISS either way.
 Kill basis: fw-2026-12-hike-and-equities-h8-credit | smallest effect that matters +1.5bp per bp of surprise | 90% range -0.09 to +3.33 (OLS, pre-registered) | chance of finding it 41%
 
 The line above does not support a kill, which is why the verdict is inconclusive. The smallest effects that matter were chosen after the results were known.
+
+## Related meetings and the payrolls kill (added 25 Dec 2026; post-hoc)
+
+**H5 moves from WEAK to INCONCLUSIVE. "Payrolls matter more now" stays KILLED.** Cora, the critic bot, pointed out that the random-sign test treats every meeting as unrelated to the next. That was never tested.
+
+**The check:** give 2, 4 or 8 meetings in a row the same random sign, instead of one sign each. A block can start at any meeting, so the table shows the average over every start (`run/check_sign_blocks.py`, `outputs/posthoc_sign_blocks.json`).
+
+| Slope | 1 meeting (rerun; v3 published 0.040, 0.023, 0.007 and 0.064) | 2 | 4 | 8 |
+|---|---|---|---|---|
+| **H5, 2y surprise slope** | **0.039** | **0.051** | **0.083** | **0.116** |
+| H6, gap | 0.022 | 0.043 | 0.046 | 0.053 |
+| H6, gap without 2008-09 | 0.008 | 0.012 | 0.016 | 0.037 |
+| H8, HY spread | 0.061 | 0.065 | 0.072 | 0.061 |
+
+- **The start matters.** With the usual start, H5 gives 0.043, 0.064 and 0.078. Cora's 0.065 is the 4-meeting version of this.
+- **How bad the problem can be:** with a neighbour correlation of about 0.1, the one-sign test gives false alarms **8% to 9%** of the time instead of 5%. At about 0.2 it is **16% to 18%**. Blocks of 4 bring these to about 6% and 9% to 10%, so blocks reduce the fault and do not remove it.
+- **Is it there in H5?** Not shown. The neighbour correlation is **0.13** (p 0.16), and **0.08** (p 0.31) once the fitted slope is taken out. In H6 it is clearer: 0.25 (p 0.007).
+- **Why H5 moves anyway:** its label rested on one p-value of 0.039. Every average over starts misses 0.05 (one single start, blocks of 2, gives 0.043), and the pre-registered plain fit is at 0.46. It is not a kill: both 90% ranges contain the -0.02 that matters.
+- **H6 stays WEAK.** Its pre-registered p is 0.012 in the plain fit, which already allows for related neighbours. Its gap was never shown to be a Fed-day effect.
+- **H8 stays INCONCLUSIVE.**
+
+**Payrolls.** The claim is that payrolls move the 2-year more now than in the prior three years. The smallest rise that matters is **+3bp** per typical surprise.
+
+| Version | Change | 90% range | p against +3bp |
+|---|---|---|---|
+| Plain fit | -10.0bp | -19.0 to -0.9 | 0.007 (calibrated with random signs) |
+| Fat-tail fit | -8.4bp | top end -2.4 | 0.006 |
+| Fat-tail fit, each window with its own noise | | top end about -0.3 | 0.024 |
+| Largest surprise in each window dropped, plain fit | -17.7bp | -36.3 to +0.8 | 0.065 |
+| The same, each window with its own noise | | top end about +2.5 | 0.090 |
+
+- **Every version rules out +3bp,** and so do blocks of 2 and 4 releases (p 0.033 or less with all releases kept).
+- **An earlier desk note was wrong here.** It put the fat-tail range at about -12 to +4bp, which would not rule out +3bp. It used the standard error from the old fat-tail formula.
+- **Limits:** only 35 and 36 releases. The plain range is too narrow (it misses the truth 21% of the time, not 10%), which is why its p is calibrated. The random-sign range misses 13% of the time.
+
+Kill basis: fw-2026-12-hike-and-equities-payrolls-matter-more | smallest effect that matters +3bp per typical surprise | 90% range -19.0 to -0.9 (plain fit), top end -2.4 (fat-tail fit) | chance of finding it 14%
+
+The smallest effects that matter were chosen after the results were known.

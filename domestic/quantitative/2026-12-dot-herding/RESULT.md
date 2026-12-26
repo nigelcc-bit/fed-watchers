@@ -1,4 +1,4 @@
-Version: v5, 2026-12-25
+Version: v6, 2026-12-25
 
 # Result: Dot herding
 
@@ -9,7 +9,7 @@ Run 2026-12-21.
 - **Per-SEP table:** [outputs/events.csv](outputs/events.csv).
 - **Charts:** [CHARTS.md](CHARTS.md).
 - **Code:** `run/parse_*.py`, `run/gates.py`, `run/analysis.py`, `run/charts.py`; follow-up checks in `run/t2b_rerun.py`, `run/t3_identification_check.py` and `scripts/trim_*.py`.
-- **Version history:** v1 issued 21 Dec 2026 (PR #25), frozen at [versions/v1/RESULT.md](versions/v1/RESULT.md). v2 adds corrections and disclosures, listed in [REVISIONS.md](REVISIONS.md) and in [the last section](#follow-up-corrections-and-disclosures-added-2026-12-21-post-results); it is frozen at [versions/v2/RESULT.md](versions/v2/RESULT.md). v3 changes wording and aligns the confidence to 55%; it is frozen at [versions/v3/RESULT.md](versions/v3/RESULT.md). No pre-registered number, verdict or test result changed in v2 or v3. **v4 withdraws T3a, T3b and T3c** as evidence of a pull toward the median: the test cannot identify it. The overall verdict (H0 not rejected) does not change. v4 is frozen at [versions/v4/RESULT.md](versions/v4/RESULT.md). **v5 moves H1 (herding) from KILLED to INCONCLUSIVE:** the test it was killed on had little chance of seeing a real squeeze. No test number changes, and H0 is still not rejected.
+- **Version history:** v1 issued 21 Dec 2026 (PR #25), frozen at [versions/v1/RESULT.md](versions/v1/RESULT.md). v2 adds corrections and disclosures, listed in [REVISIONS.md](REVISIONS.md) and in [the last section](#follow-up-corrections-and-disclosures-added-2026-12-21-post-results); it is frozen at [versions/v2/RESULT.md](versions/v2/RESULT.md). v3 changes wording and aligns the confidence to 55%; it is frozen at [versions/v3/RESULT.md](versions/v3/RESULT.md). No pre-registered number, verdict or test result changed in v2 or v3. **v4 withdraws T3a, T3b and T3c** as evidence of a pull toward the median: the test cannot identify it. The overall verdict (H0 not rejected) does not change. v4 is frozen at [versions/v4/RESULT.md](versions/v4/RESULT.md). **v6 moves H3 (private forecasters) from KILLED to INCONCLUSIVE:** see [the H3 recheck](#h3-recheck-what-does-the-range-rule-out-added-25-dec-2026-post-hoc). v5 is frozen at [versions/v5/RESULT.md](versions/v5/RESULT.md). **v5 moves H1 (herding) from KILLED to INCONCLUSIVE:** the test it was killed on had little chance of seeing a real squeeze. No test number changes, and H0 is still not rejected.
 
 ## Verdict: H0 not rejected; the study has low power at N=14
 
@@ -41,7 +41,7 @@ Run 2026-12-21.
 | **H0** no anomaly | **NOT REJECTED (verdict; low power at N=14)** | T1h t **-0.03**, p **0.97**; T1a and T1b BH p **0.78** and **0.67** |
 | **H1** herding | **INCONCLUSIVE** (v5; was KILLED) | It did not clear the pre-registered bar (T1b 36th percentile), but a 30% squeeze would have been seen about **15%** of the time. The rule could never have returned H1 as the verdict, because that needed a 2026 ratio below Dec 2020's 0.00. Herding is not ruled out. T1b rank **6 of 15**; T2c 2026 ratio **1.42** sits inside the 2012-2020 range. The revision-pull leg (T3) is **withdrawn**, not failed |
 | **H2** shared rule shift | Not reached (H0 wins first); not killed | Dots are **more** dispersed than the rule predicts (pooled **1.82**); 2026 projection **1.42** is not below every past December |
-| **H3** common information | **KILLED** | SPF 2026 rate/inflation ratio **1.56**, above its 2012-2025 median **1.24** (rank **12 of 15**) |
+| **H3** common information | **INCONCLUSIVE** (v6; was KILLED) | SPF 2026 rate/inflation ratio **1.56**, above its 2012-2025 median **1.24** (rank **12 of 15**). The range rules out the Fed's squeeze with the standard deviation, but not with three measures that lean less on far-out forecasts |
 
 **Confidence: 55%.**
 - No T1 measure comes near significance, but the tests could not have cleared the bar on rank alone (power note below). This is a failure to reject, not evidence for H0.
@@ -159,13 +159,13 @@ Data: 557 participant transitions, 35 consecutive SEP pairs, 34 people | Trials 
 ## T4 Non-Fed baseline (SPF)
 
 ```
-VERDICT: H3 KILLED | confidence 60%
+VERDICT: H3 INCONCLUSIVE (v6, 25 Dec 2026; v1 to v5 said KILLED, confidence 60%)
 Claim: private forecasters show the same compression in 2026 (common information).
 Method: Q4 SPF, SD of the next-year Q4 T-bill (TBILL6) over SD of next-year core PCE (COREPCEB); rank p.
 Data: Q4 SPF 2012-2026, 18 to 34 respondents | Trials counted: 2
 ```
 
-- **T4a:** the SPF 2026 ratio is **1.56**, rank 12 of 15 (p **0.80**), above its 2012-2025 median of **1.24**. Private forecasters are **not** tight on rates relative to inflation in 2026. **H3 kill condition met.**
+- **T4a:** the SPF 2026 ratio is **1.56**, rank 12 of 15 (p **0.80**), above its 2012-2025 median of **1.24**. Private forecasters are **not** tight on rates relative to inflation in 2026. **The pre-registered H3 kill condition was met.** v6 no longer treats that as a kill, because a rank does not say what is ruled out.
 - **T4b:** FOMC ratio / SPF ratio = **0.84**, rank 3 of 15 (p **0.20**, BH **0.59**). The FOMC is somewhat tighter than private forecasters this year, but not significantly so.
 - **Caveats:**
   - the T-bill is not the fed funds rate, and the SPF is surveyed about four weeks earlier;
@@ -302,9 +302,30 @@ Each past December was squeezed in turn and ranked against the others. Dec 2020 
 - **Even a 70% squeeze would be missed about four times in ten.** Failing this test says little.
 - **The rule could not have returned H1 in any case,** as v2 already disclosed.
 - **Where 2026 sits:** 5 of 14 past Decembers are at or below it. The 90% range for that share is 19% to 58%.
-- **What does not change:** no test number, H0 (not rejected, low power), H2 (not reached), H3 (KILLED). The per-test labels in the T1 and T2 tables are the pre-registered rule's own and are left as they were.
+- **What does not change:** no test number, H0 (not rejected, low power), H2 (not reached), H3 (KILLED in v5; INCONCLUSIVE from v6). The per-test labels in the T1 and T2 tables are the pre-registered rule's own and are left as they were.
 - **The 30% mark was chosen after the result was known.**
 
 Kill basis: fw-2026-12-dot-herding-h1-compression | smallest effect that matters 30% tighter than normal | 90% range 19% to 58% of past Decembers at or below 2026 | chance of finding it 15%
+
+The line above does not support a kill, which is why the verdict is inconclusive.
+
+## H3 recheck: what does the range rule out? (added 25 Dec 2026; post-hoc)
+
+**H3 moves from KILLED to INCONCLUSIVE.** H3 says private forecasters show the same squeeze as the Fed. The Fed's 2026 ratio is **0.75** of its usual level, so "the same squeeze" is 0.75 of the forecasters' own usual ratio. Each range resamples the **27** forecasters of 2026 (`run/spf_range_check.py`, `outputs/posthoc_h3_range.json`).
+
+| How spread is measured | 2026 ratio | 90% range | The same squeeze | Ruled out? |
+|---|---|---|---|---|
+| Standard deviation (as tested) | 1.56 | 1.11 to 2.24 | 0.93 | **Yes** |
+| Mean distance from the median | 1.64 | 1.08 to 2.54 | 1.00 | **Yes** |
+| Standard deviation, two highest and two lowest dropped | 1.78 | 1.00 to 3.03 | 1.08 | **No** |
+| Interquartile range | 2.28 | 0.81 to 4.17 | 1.08 | **No** |
+| Median distance from the median | 2.59 | 0.65 to 4.51 | 1.06 | **No** |
+
+- **Why it is not a kill:** the answer depends on how much weight a few far-out forecasts get, and 27 forecasters are too few to settle it.
+- **What still points against H3:** every measure puts 2026 **above** its usual level, not below it.
+- **It matters little either way.** The Fed squeeze that H3 would explain is itself unproven (H1 is inconclusive).
+- **The mark was chosen after the result was known.**
+
+Kill basis: fw-2026-12-dot-herding-h3-common-information | smallest effect that matters the same squeeze as the Fed (ratio 0.93) | 90% range 1.11 to 2.24 with the standard deviation, 0.81 to 4.17 with the interquartile range | chance of finding it 29%
 
 The line above does not support a kill, which is why the verdict is inconclusive.
