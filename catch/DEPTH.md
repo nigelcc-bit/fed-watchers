@@ -1,6 +1,6 @@
 # Data depth
 
-Verified from the stored tables on 2026-12-24 (run 2026-12-24T02:11:10Z). Dates are the earliest row actually held in `data/catch/`, not a source's claim.
+Verified from the stored tables on 2026-12-26 (run 2026-12-26T02:36:17Z). Dates are the earliest row actually held in `data/catch/`, not a source's claim.
 
 | Release | Current-vintage history from | First-print history from (period, released) | Release-date history from | Consensus | Reaction coverage |
 |---|---|---|---|---|---|
